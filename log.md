@@ -2,6 +2,13 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-11-29 (ikinci işə salma)
+**Sıra** (Search Console, son gün 2026-11-28): data səhər qeydi ilə eynidir (7g 6 klik, 167 göstərilmə, orta mövqe 31.5); sayt hazırlanması o gün 9.5, sayt yaratmaq 7g orta 33.5, sayt sifarişi 66.
+**Edildi:**
+- 7477c74: sayt-nece-yaradilir və onlayn satış yazısının title-ı qısaldıldı (71 → ≤60). seo-check: 0 xəta, 1 xəbərdarlıq (404.html).
+- Yeni yazı yazılmadı: bu gün artıq coxdilli-sayt yazısı əlavə olunub, data dəyişməyib.
+**Növbəti addım:** "saytın yenilənməsi" title/description-u; "sayt sifarişi" üçün köhnə URL datasının köçməsi; rəqib SERP müqayisəsi.
+
 ## 2026-11-29
 **Sıra** (Search Console, son gün 2026-11-28):
 - Sayt cəmi: 7 gün 6 klik (əvvəl 1), 167 göstərilmə (168), orta mövqe 31.5 (35.8).
