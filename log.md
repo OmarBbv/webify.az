@@ -2,6 +2,13 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-11-29 (üçüncü işə salma, həftə günü 7)
+**Sıra** (Search Console, son gün 2026-11-28): 7g 6 klik (əvvəl 1), 174 göstərilmə (168), orta mövqe 30.5 (35.8). sayt hazırlanması o gün 9.5 (7g orta 44.8); sayt yaratmaq 33.5; seo xidməti 42.5; sayt sifarişi 66. Fürsətlər: sayt hazirlanmasi 25.9, saytlarin yigilmasi 23.0 (2 səhifə), google biznes 8.9, meta reklam 9.0.
+**Edildi:**
+- db7ccb2: /sayt-hazirlanmasi gücləndirildi (28g ən çox göstərilmə: 123, orta mövqe 50.5). 2 yeni FAQ ("saytların yığılması" fərqi, veb saytların hazırlanma mərhələləri; JSON-LD ilə), Terminlər bölməsinə 3 daxili link (wordpress-yoxsa-ferdi-sayt, sayt-sifarisi-zamani-nelere-diqqet-etmeli, /sayt-qiymetleri). Hədəf: sayt hazirlanmasi, saytlarin yigilmasi, veb saytların hazırlanması. seo-check: 0 xəta, 1 xəbərdarlıq (404.html).
+**Rəqiblər:** "sayt hazırlanması Bakı" üçün ilk nəticələr: gamidov.com, saytlarin-hazirlanmasi.az, codefly.az, nunkiwebdesign.com, deirvlon.com, profitech.az, ayvus.com. Çoxu "saytların hazırlanması Bakıda" formasını title-da işlədir, bəziləri başlanğıc qiymət göstərir (codefly 800 AZN-dən). Bizdə qiymət "başlayan" aralığı səhifədə varsa title/snippet-də istifadə namizəddir.
+**Növbəti addım:** /seo-xidmeti (28g 40 göstərilmə, orta 32.7) gücləndirilməsi; "saytların hazırlanması" forması üçün /sayt-hazirlanmasi mövqeyinin izlənməsi; Bazar ertəsi yeni bloq mövzusu: "saytın yenilənməsi" tələbi.
+
 ## 2026-11-29 (ikinci işə salma)
 **Sıra** (Search Console, son gün 2026-11-28): data səhər qeydi ilə eynidir (7g 6 klik, 167 göstərilmə, orta mövqe 31.5); sayt hazırlanması o gün 9.5, sayt yaratmaq 7g orta 33.5, sayt sifarişi 66.
 **Edildi:**
