@@ -2,6 +2,17 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-11-29
+**Sıra** (Search Console, son gün 2026-11-28):
+- Sayt cəmi: 7 gün 6 klik (əvvəl 1), 167 göstərilmə (168), orta mövqe 31.5 (35.8).
+- sayt hazırlanması: 9.5 (o gün, /sayt-hazirlanmasi; 7g orta 44.8, 28g 37.4, ↑); sayt yaratmaq 7g orta 33.5 (28g 61.1, ↑); seo xidməti 42.5 (28g 34.4); sayt sifarişi 66 (göstərilmə az); webify 1.0.
+- Fürsətlər: sayt hazirlanmasi 25.9 (3 klik), saytlarin yigilmasi 23.0 (2 səhifə), alal.az 6.9, google biznes 8.9, meta reklam 9.0, sayt sifarisi 19.9 (4 səhifə, köhnə URL data).
+- Yeni sorğular: saytın yenilənməsi (7), onlayn mağaza hazırlanması (4), разработка сайтов баку (2).
+**Edildi:**
+- dd90ae0: yeni yazı /bloq/coxdilli-sayt-nece-hazirlanir (hədəf: çoxdilli sayt, uzun-quyruq; /sayt-sifarisi, /korporativ-sayt, /turizm-sayti-sifarisi, /bloq/seo-nedir-ə link); sayt-ucun-metn yazısından ona link; ru-korporativnyy-sayt və ru-mobilnoe-prilozhenie title-ları qısaldıldı. seo-check: 0 xəta, 3 xəbərdarlıq.
+- Rəqib SERP yoxlaması bu gün aparılmadı.
+**Növbəti addım:** "saytın yenilənməsi" yazısının title/description-u; qalan uzun title-lar (sayt-nece-yaradilir 71, onlayn satış yazısı 71); "sayt hazırlanması" mövqeyinin davamlılığı; rəqib SERP müqayisəsi.
+
 ## 2026-11-27
 **Sıra** (Search Console, son gün 2026-11-26):
 - Sayt cəmi: 7 gün 5 klik (əvvəl 2), 144 göstərilmə (181), orta mövqe 32.8 (33.0).
