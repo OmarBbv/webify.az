@@ -57,7 +57,8 @@
       "h2": "Hər səhifə bir addımla bitsin",
       "paras": [
         "Oxucu mətni bitirəndə nə edəcəyini bilməlidir: zəng etmək, forma doldurmaq, WhatsApp-a yazmaq. Bir səhifədə bir əsas çağırış olsun, onu isə bir neçə yerdə təkrarlayın.",
-        "Çağırış konkret olsun: \"Göndər\" yerinə \"Pulsuz qiymət təklifi al\"."
+        "Çağırış konkret olsun: \"Göndər\" yerinə \"Pulsuz qiymət təklifi al\".",
+        "Saytınız bir neçə dildə olacaqsa, mətni hər dil üçün ayrıca yazdırın: bu barədə <a href=\"/bloq/coxdilli-sayt-nece-hazirlanir\">çoxdilli sayt necə hazırlanır</a> yazısında danışırıq."
       ]
     }
   ],
