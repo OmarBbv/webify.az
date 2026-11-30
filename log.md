@@ -2,6 +2,13 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-11-30
+**Sıra** (Search Console, son gün 2026-11-29): 7g 9 klik (əvvəl 1), 174 göstərilmə (171), orta mövqe 26.8 (40.7). sayt hazirlanmasi 14.5 (o gün, 7g 40.4); sayt hazırlanması 129 (o gün, 7g 72.8, dalğalanır); saytlarin yigilmasi 7g 9.3 (14 göstərilmə); sayt yaratmaq 7g 29.0; seo xidməti 33.4; sayt sifarisi 23.0; sayt sifarişi 66. Fürsətlər: sayt hazirlanmasi 24.5, saytlarin yigilmasi 23.0 (2 səhifə), alal.az 6.9, google biznes 8.9, meta reklam 9.6. Yeni: разработка сайтов баку, web saytlarin sifarisi, onlayn mağaza.
+**Edildi:**
+- eb15496: yeni yazı /bloq/sayt-yedekleme-nedir (hədəf: "yedəkləmə nədir", 28g 11 göstərilmə, /bloq/saytin-tehlukesizliyi-də mövqe 7-9; /sayt-hazirlanmasi, /onlayn-magaza-yaradilmasi və 3 bloq yazısına link); saytin-tehlukesizliyi yazısından ona link. seo-check: 0 xəta, 1 xəbərdarlıq (404.html).
+**Rəqiblər:** "sayt hazırlanması Bakı": gamidov.com, saytlarin-hazirlanmasi.az, codefly.az, nunkiwebdesign.com, deirvlon.com, profitech.az, ayvus.com. "sayt sifarişi qiymət": codefly (korporativ 800 AZN-dən, e-ticarət 2500-dən, 1 il hosting hədiyyə), godigital.az (paket səhifələri 1700/2500/3200/4500-dən), saytplus.az (səhifə sayına görə qiymət: landing 500, orta sayt 1500), one.az. Rəqiblər qiyməti başlayan aralıqla açıq göstərir; /sayt-qiymetleri və /sayt-sifarisi-də paket/səhifə sayına görə aydın cədvəl namizəddir (yalnız bizdə mövcud faktlarla).
+**Növbəti addım:** /seo-xidmeti gücləndirilməsi (3b); "saytlarin yigilmasi" üçün 2 səhifə kannibalizasiyasına baxmaq; sayt hazırlanması mövqeyinin davamlılığı.
+
 ## 2026-11-29 (üçüncü işə salma, həftə günü 7)
 **Sıra** (Search Console, son gün 2026-11-28): 7g 6 klik (əvvəl 1), 174 göstərilmə (168), orta mövqe 30.5 (35.8). sayt hazırlanması o gün 9.5 (7g orta 44.8); sayt yaratmaq 33.5; seo xidməti 42.5; sayt sifarişi 66. Fürsətlər: sayt hazirlanmasi 25.9, saytlarin yigilmasi 23.0 (2 səhifə), google biznes 8.9, meta reklam 9.0.
 **Edildi:**
