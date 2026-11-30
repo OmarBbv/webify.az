@@ -1,0 +1,121 @@
+{
+  "slug": "sayt-yedekleme-nedir",
+  "title": "Yedəkləmə nədir? Sayt üçün yedək nüsxə (backup) necə qurulur",
+  "h1": "Sayt üçün <span>yedəkləmə</span> nədir?",
+  "metaTitle": "Yedəkləmə Nədir? Sayt Backup Qaydaları | Webify",
+  "description": "Yedəkləmə nədir, saytın yedək nüsxəsi nədən ibarət olmalıdır, nə qədər tez-tez alınmalı və harada saxlanmalıdır? 3-2-1 qaydası və bərpa yoxlaması.",
+  "date": "2026-11-30",
+  "cta": "Saytınızın yedəkləməsi qurulubmu?",
+  "sections": [
+    {
+      "paras": [
+        "Yedəkləmə (ingiliscə backup) saytın və ya verilənlərin ehtiyat nüsxəsinin ayrıca yerdə saxlanılmasıdır. Əsas fayl itəndə, sayt sındırılanda, səhvən silinəndə və ya yeniləmədən sonra sayt çökəndə məhz bu nüsxə saytı əvvəlki vəziyyətinə qaytarır.",
+        "Çoxları yedəyin olduğunu düşünür, amma bərpa lazım olanda məlum olur ki, nüsxə ya köhnədir, ya yarımçıqdır, ya da elə həmin serverdə saxlanıb və o da itib. Bu yazıda yedəkləmənin nədən ibarət olduğunu, nə qədər tez-tez alınmalı olduğunu və düzgün qurulmasını izah edirik."
+      ]
+    },
+    {
+      "h2": "Saytın yedəyi nədən ibarət olmalıdır?",
+      "paras": [
+        "Sayt tipindən asılı olaraq yedək bir neçə hissədən ibarət olur. Yalnız fayllarla kifayətlənmək ən çox rast gəlinən səhvdir."
+      ],
+      "list": [
+        "Saytın faylları: kod, şablon, şəkillər və yüklənmiş sənədlər.",
+        "Verilənlər bazası: məqalələr, məhsullar, sifarişlər, istifadəçi hesabları. Dinamik saytlarda ən qiymətli hissə budur.",
+        "Konfiqurasiya: .htaccess, yönləndirmə qaydaları, mühit parametrləri.",
+        "E-poçt və domen DNS qeydləri: bərpa zamanı lazım olur, amma tez-tez unudulur."
+      ]
+    },
+    {
+      "h2": "Nə qədər tez-tez yedək almaq lazımdır?",
+      "paras": [
+        "Qayda sadədir: məzmun nə qədər tez dəyişirsə, yedək də o qədər tez-tez alınmalıdır. Sual belə qoyulur: ən pis halda nə qədər dəyişikliyi itirməyə hazırsınız?"
+      ],
+      "list": [
+        "Onlayn mağaza: hər gün, sifariş çox olarsa daha tez-tez. Bir günlük sifariş itkisi birbaşa gəlir itkisidir.",
+        "Bloq və ya xəbər saytı: hər gün və ya hər dəyişiklikdən əvvəl.",
+        "Tanıtım və korporativ sayt: həftəlik, hər böyük dəyişiklikdən əvvəl əlavə nüsxə.",
+        "Statik sayt: kod ayrıca versiya sistemində saxlanılırsa, ayrıca yedək tələbi azalır."
+      ]
+    },
+    {
+      "h2": "Yedək harada saxlanmalıdır? 3-2-1 qaydası",
+      "paras": [
+        "Yedək saytla eyni serverdə saxlanılırsa, server problemində hər ikisi birlikdə itir. Peşəkarların tətbiq etdiyi sadə qayda belədir: 3 nüsxə, 2 fərqli saxlama mühiti, 1 nüsxə başqa məkanda.",
+        "Praktikada bu, saytın özü, hostinqin yedəyi və ayrıca bulud saxlancında və ya yerli kompüterdə üçüncü nüsxə deməkdir. Hostinqin yedəyinə təkbaşına güvənməyin: onun şərtləri, saxlama müddəti və bərpa imkanları hostinq paketindən asılıdır. Hostinqin nə olduğunu <a href=\"/bloq/domen-ve-hostinq-nedir\">domen və hostinq</a> yazısında izah etmişik."
+      ]
+    },
+    {
+      "h2": "Yedək işləyirmi? Bərpanı sınayın",
+      "paras": [
+        "İşləmədiyi məlum olan yedək, yedək sayılmır. Nüsxənin açıla bildiyini yalnız bərpa sınağı göstərir.",
+        "Ən azı ildə bir dəfə, mümkünsə hər ciddi dəyişiklikdən sonra yedəyi ayrıca test mühitində bərpa edin. Yoxlayın ki, səhifələr açılır, şəkillər görünür, forma işləyir və verilənlər bazası tam bərpa olunub. Bərpanın nə qədər çəkdiyini də qeyd edin: sayt bağlı olan hər saat müştəri itkisidir."
+      ]
+    },
+    {
+      "h2": "Ən çox buraxılan yedəkləmə səhvləri",
+      "paras": [
+        "Yedəkləmə problemləri adətən texniki deyil, təşkilati səbəblərdən yaranır: kimsə bu işə məsul deyil, ya da yedək \"quraşdırılıb\" deyə fikir verilmir. Ən çox rast gəlinən halları sadalayaq."
+      ],
+      "list": [
+        "Yedək yalnız saytla eyni serverdə saxlanır və server problemində hamısı itir.",
+        "Yalnız fayllar yedəklənir, verilənlər bazası isə unudulur. Nəticədə məhsullar, sifarişlər və məqalələr bərpa olunmur.",
+        "Yedək alınır, amma heç vaxt açılıb yoxlanılmır.",
+        "Avtomatik yedək qurulub, lakin dolu disk və ya xəta səbəbindən aylardır işləmir və heç kim bilmir.",
+        "Giriş məlumatları yalnız bir nəfərdədir və o şəxs əlçatan deyil."
+      ]
+    },
+    {
+      "h2": "Hazır sistem, yoxsa fərdi sayt: fərq nədir?",
+      "paras": [
+        "Hazır sistemlərdə (məsələn, WordPress) yedəkləmə plaginlə və ya hostinq panelindən qurula bilər, amma plagin dəyişikliklərdən sonra yedəyin tam olduğunu yoxlamaq lazımdır. Verilənlər bazası böyüdükcə yedək ölçüsü də artır, saxlama müddətini buna görə planlayın.",
+        "Fərdi hazırlanmış və verilənlər bazası olmayan saytlarda isə kod versiya nəzarəti ilə saxlanılır, ona görə bərpa daha sürətli və sadədir. Bu cür saytda əsas yedəyə şəkillər, sənədlər və formanın göndərdiyi məlumatlar daxildir. Hansı variantın sizə uyğun olduğunu seçərkən <a href=\"/bloq/wordpress-yoxsa-ferdi-sayt\">WordPress yoxsa fərdi sayt</a> yazısı kömək edər."
+      ]
+    },
+    {
+      "h2": "Yedəkləmə və təhlükəsizlik",
+      "paras": [
+        "Yedəkləmə təhlükəsizliyi əvəz etmir, amma onun son müdafiə xəttidir. Sayt sındırılıbsa, təmiz yedəkdən bərpa ən sürətli yoldur. Bu halda yedəyin sındırılmadan əvvəlki tarixə aid olduğuna əmin olun, əks halda zərərli kod da bərpa olunur.",
+        "SSL, parol siyasəti və yeniləmələr barədə ətraflı <a href=\"/bloq/saytin-tehlukesizliyi\">saytın təhlükəsizliyi</a> yazısında yazmışıq. Yeniləmə və yedəkləmənin kim tərəfindən aparılacağını isə <a href=\"/bloq/saytin-texniki-desteyi\">saytın texniki dəstəyi</a> hissəsi izah edir."
+      ]
+    },
+    {
+      "h2": "Yedəkləmə planı: sadə yoxlama siyahısı",
+      "list": [
+        "Hansı hissələrin yedəkləndiyini yazılı qeyd edin: fayllar, verilənlər bazası, konfiqurasiya.",
+        "Avtomatik yedəkləmə qurun, əl ilə xatırlamağa güvənməyin.",
+        "Nüsxəni ən azı bir ayrı məkanda saxlayın.",
+        "Neçə nüsxənin və nə qədər müddət saxlanıldığını müəyyən edin.",
+        "Yedəyə giriş yalnız məsul şəxslərdə olsun, giriş məlumatları sahibdə qalsın.",
+        "Bərpanı ildə ən azı bir dəfə sınayın."
+      ]
+    },
+    {
+      "h2": "Sayt sifariş edərkən yedəkləmədən soruşun",
+      "paras": [
+        "Saytı sifariş edən zaman yedəkləmənin xidmətə daxil olub-olmadığını, nə qədər tez-tez aparıldığını və bərpanın kim tərəfindən, nə qədər müddətdə edildiyini əvvəlcədən soruşun. Bu, <a href=\"/sayt-hazirlanmasi\">sayt hazırlanması</a> mərhələsində danışılmalı məsələlərdəndir. Onlayn satış planlayırsınızsa, <a href=\"/onlayn-magaza-yaradilmasi\">onlayn mağaza</a> üçün gündəlik yedək demək olar ki, məcburidir."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Yedəkləmə nədir?",
+      "a": "Saytın fayllarının və verilənlər bazasının ehtiyat nüsxəsinin ayrıca yerdə saxlanmasıdır. Problem olduqda sayt bu nüsxədən bərpa edilir."
+    },
+    {
+      "q": "Hostinq özü yedək alırmı?",
+      "a": "Bəzi hostinqlər avtomatik yedək verir, bəziləri isə yalnız ödənişli paketdə. Saxlama müddəti və bərpa şərtləri fərqlidir, ona görə müqaviləni yoxlayın və tək buna güvənməyin."
+    },
+    {
+      "q": "Yedək nüsxəni harada saxlamaq daha yaxşıdır?",
+      "a": "Saytın olduğu serverdən kənarda: ayrıca bulud saxlancında və ya yerli kompüterdə. İdeal variant 3-2-1 qaydasıdır: üç nüsxə, iki fərqli mühit, bir nüsxə başqa məkanda."
+    },
+    {
+      "q": "Statik saytı da yedəkləmək lazımdırmı?",
+      "a": "Bəli, amma daha sadədir. Kod versiya sistemində saxlanılırsa, əsas nüsxə artıq mövcuddur. Yenə də şəkillərin və sənədlərin nüsxəsini ayrıca saxlamaq məsləhətdir."
+    }
+  ],
+  "service": {
+    "url": "/sayt-hazirlanmasi",
+    "text": "Sayt hazırlanması xidmətimiz"
+  }
+}
