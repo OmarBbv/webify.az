@@ -2,6 +2,13 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-12-01
+**Sıra** (Search Console, son gün 2026-11-30): 7g 8 klik (əvvəl 2), 234 göstərilmə (169), orta mövqe 22.8 (42.2). sayt hazirlanmasi 7.5 (o gün, 7g 25.7); sayt hazırlanması 18.3; sayt yaratmaq 8.5 (7g 18.8, ↑); seo xidmeti 17.0; onlayn mağaza hazırlanması 18.3; saytlarin yigilmasi 7g 9.3 (14 göstərilmə, səhifəsi yoxdur/2 səhifə); sayt sifarişi göstərilmə yox. Fürsətlər: google biznes 8.7, meta reklam 9.7, alal.az 6.9. Yeni sorğular: internet mağaza sifarişi, bir səhifəli sayt hazırlanması, biznes.google.com.
+**Edildi:**
+- 44a602d: /onlayn-magaza-yaradilmasi gücləndirildi (28g 38 göstərilmə, orta mövqe 59; /sayt-hazirlanmasi 7 gün qaydası ilə atlandı). 2 yeni FAQ ("internet mağaza sifarişi", "onlayn mağaza hazırlanması mərhələləri"; JSON-LD ilə, /sayt-qiymetleri və /sayt-nece-yaradilir linkləri). seo-check: 0 xəta, 1 xəbərdarlıq (404.html).
+**Rəqiblər:** "onlayn mağaza yaradılması Bakı": saytpro.az (başlanğıc qiymət title-da, 20–30 iş günü), interactivemedia.az, mediadesign.az, sayt.az (e-ticarət ~2 həftə), storera.az, proweb.az. Rəqiblər başlanğıc qiymət və müddəti title/snippet-də göstərir; bizdə yalnız mövcud faktlarla belə bölmə namizəddir.
+**Növbəti addım:** /seo-xidmeti gücləndirilməsi (28g 37 göstərilmə, orta 34.6); "saytlarin yigilmasi" 2 səhifə kannibalizasiyası; "bir səhifəli sayt hazırlanması" üçün /bloq/landing-page-nedir title-ına baxmaq; Cümə yeni yazı üçün tələb yoxlanışı.
+
 ## 2026-11-30
 **Sıra** (Search Console, son gün 2026-11-29): 7g 9 klik (əvvəl 1), 174 göstərilmə (171), orta mövqe 26.8 (40.7). sayt hazirlanmasi 14.5 (o gün, 7g 40.4); sayt hazırlanması 129 (o gün, 7g 72.8, dalğalanır); saytlarin yigilmasi 7g 9.3 (14 göstərilmə); sayt yaratmaq 7g 29.0; seo xidməti 33.4; sayt sifarisi 23.0; sayt sifarişi 66. Fürsətlər: sayt hazirlanmasi 24.5, saytlarin yigilmasi 23.0 (2 səhifə), alal.az 6.9, google biznes 8.9, meta reklam 9.6. Yeni: разработка сайтов баку, web saytlarin sifarisi, onlayn mağaza.
 **Edildi:**
