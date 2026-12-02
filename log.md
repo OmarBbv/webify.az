@@ -2,6 +2,13 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-12-02
+**Sıra** (Search Console, son gün 2026-12-01): 7g 8 klik (əvvəl 3), 294 göstərilmə (144), orta mövqe 18.6 (35.7). sayt hazırlanması 17.8, sayt hazirlanmasi 13.8 (o gün); sayt sifarisi 9.3 (/korporativ-sayt); sayt yaratmaq 8.5 (↑, /bloq/sayt-yaratmaq-neceye-basa-gelir); seo xidməti 14.3, seo xidmətləri 11.0; online magaza 11.0; magaza yaratmaq 13.0; saytlarin yaradilmasi 6.0; saytlarin yigilmasi 34 (7g orta 12.4); sayt sifarişi göstərilmə yox. Yeni sorğular: biznes.google.com, reklam meta, shopify baki (3 göstərilmə, mövqe 23.7, ana səhifə), instagram səhifə satışı, veb sayt sifarişi.
+**Edildi:**
+- 3c9b0e5: yeni yazı /bloq/shopify-woocommerce-ferdi-magaza (hədəf: "shopify baki", platforma seçimi; saytda Shopify mövzusu yox idi; /onlayn-magaza-yaradilmasi, /sayt-qiymetleri, /seo-xidmeti, /mobil-tetbiq-hazirlanmasi və 5 bloq yazısına link; /bloq/onlayn-magaza-nece-acilir-dən yeni yazıya link). ~840 söz, 5 FAQ. seo-check: 0 xəta, 1 xəbərdarlıq (404.html).
+**Rəqiblər:** "sayt sifarişi Bakı" / "sayt yaratmaq Bakı": saytpro (korporativ sayt 1300 AZN-dən, kataloq profillərində güclü), Markup Agency, ayvus, lalafo freeləncer elanları, hostragons.com bloqları ("veb saytın yaradılması dəyəri"). Qiymət "başlayan" formada açıq göstərilir və kataloqlarda (Clutch, GoodFirms) profil var; bizdə yalnız mövcud faktlarla qiymət bölməsi namizəddir.
+**Növbəti addım:** Cümə: /seo-xidmeti (28g 37 göstərilmə, orta 27) gücləndirilməsi və ya yeni yazı üçün tələb yoxlanışı; "saytın yenilənməsi" (14 göstərilmə, mövqe 48) title/description; "saytlarin yigilmasi" kannibalizasiyası; Shopify yazısının indekslənməsini izləmək.
+
 ## 2026-12-01
 **Sıra** (Search Console, son gün 2026-11-30): 7g 8 klik (əvvəl 2), 234 göstərilmə (169), orta mövqe 22.8 (42.2). sayt hazirlanmasi 7.5 (o gün, 7g 25.7); sayt hazırlanması 18.3; sayt yaratmaq 8.5 (7g 18.8, ↑); seo xidmeti 17.0; onlayn mağaza hazırlanması 18.3; saytlarin yigilmasi 7g 9.3 (14 göstərilmə, səhifəsi yoxdur/2 səhifə); sayt sifarişi göstərilmə yox. Fürsətlər: google biznes 8.7, meta reklam 9.7, alal.az 6.9. Yeni sorğular: internet mağaza sifarişi, bir səhifəli sayt hazırlanması, biznes.google.com.
 **Edildi:**
