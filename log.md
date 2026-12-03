@@ -2,6 +2,14 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-12-03
+**Sıra** (Search Console, son gün 2026-12-02): 7g 7 klik (əvvəl 5), 308 göstərilmə (156), orta mövqe 17.3 (33.3). sayt sifarisi 1.0 (/korporativ-sayt, ↑), sayt yaratmaq 8.0 (/sayt-nece-yaradilir), seo xidməti 35 (7g orta 16.6), saytlarin yigilmasi 7g 12.5, sayt hazirlanmasi 7g 11.1. Fürsətlər: sayt hazirlanmasi 22.1 (37 göstərilmə), google biznes 8.8, meta reklam 9.4. Yeni: biznes.google.com, shopify baki, instagram səhifə satışı, veb sayt sifarişi.
+**Edildi:**
+- 2db944f: /seo-xidmeti gücləndirildi (28g 39 göstərilmə, orta mövqe 27.4; sayt-hazirlanmasi 7 gün qaydasına görə atlandı). Title 63 → ≤60, yeni "SEO xidmətləri hansı hallarda lazım olur?" bölməsi (/sayt-hazirlanmasi, saytın sürəti və texniki dəstək yazılarına link), 2 yeni FAQ (JSON-LD ilə). seo-check: 0 xəta, 1 xəbərdarlıq (404.html).
+**Rəqiblər:** "seo xidməti Bakı": elseo.az (yalnız SEO), Markup Agency, Mosaic Lab, kataloqlar (Clutch, Sortlist, workspace.ru). "sayt sifarişi Bakı": Sayt Pro (Clutch/Manifest profilləri), Markup Agency, ayvus, My Digital Home. Kataloq profilləri rəqiblərin üstünlüyüdür.
+**Sahibin qərarı lazımdır:** Clutch/Sortlist kimi kataloqlarda Webify profili (xarici backlink üçün).
+**Növbəti addım:** Cümə: yeni yazı üçün tələb yoxlanışı ("saytın yenilənməsi", "google biznes"); sonra /sayt-sifarisi (28g 22 göstərilmə, orta 52.8) gücləndirilməsi; /seo-xidmeti mövqeyini izləmək.
+
 ## 2026-12-02
 **Sıra** (Search Console, son gün 2026-12-01): 7g 8 klik (əvvəl 3), 294 göstərilmə (144), orta mövqe 18.6 (35.7). sayt hazırlanması 17.8, sayt hazirlanmasi 13.8 (o gün); sayt sifarisi 9.3 (/korporativ-sayt); sayt yaratmaq 8.5 (↑, /bloq/sayt-yaratmaq-neceye-basa-gelir); seo xidməti 14.3, seo xidmətləri 11.0; online magaza 11.0; magaza yaratmaq 13.0; saytlarin yaradilmasi 6.0; saytlarin yigilmasi 34 (7g orta 12.4); sayt sifarişi göstərilmə yox. Yeni sorğular: biznes.google.com, reklam meta, shopify baki (3 göstərilmə, mövqe 23.7, ana səhifə), instagram səhifə satışı, veb sayt sifarişi.
 **Edildi:**
