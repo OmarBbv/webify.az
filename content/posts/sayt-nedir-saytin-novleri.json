@@ -1,0 +1,104 @@
+{
+  "slug": "sayt-nedir-saytin-novleri",
+  "title": "Sayt nədir? Veb saytın növləri və biznes üçün hansının lazım olduğu",
+  "h1": "<span>Sayt</span> nədir?",
+  "metaTitle": "Sayt Nədir? Veb Saytın Növləri və Seçimi | Webify",
+  "description": "Sayt nədir, veb sayt necə işləyir və hansı növləri var? Tanıtım saytı, onlayn mağaza, landing page və bloq arasında biznesiniz üçün düzgün seçim.",
+  "date": "2026-12-04",
+  "cta": "Biznesinizə hansı sayt lazımdır?",
+  "sections": [
+    {
+      "paras": [
+        "Sayt (veb sayt) internetdə ünvanı olan və brauzerdə açılan bir-biri ilə əlaqəli səhifələr toplusudur. Hər sayt bir domen adı ilə tapılır, məsələn webify.az, və məlumatı istifadəçiyə təqdim etmək, onunla əlaqə qurmaq və ya ona nəsə satmaq üçün istifadə olunur.",
+        "Sosial şəbəkə səhifəsindən fərqli olaraq, sayt sizə məxsusdur: dizaynı, strukturu, məzmunu və müştərinin gedəcəyi yolu siz müəyyən edirsiniz. Bu yazıda saytın nədən ibarət olduğunu, əsas növlərini və biznesiniz üçün hansının uyğun olduğunu izah edirik."
+      ]
+    },
+    {
+      "h2": "Sayt nədən ibarətdir?",
+      "paras": [
+        "Ziyarətçi ünvanı brauzerə yazanda arxa planda bir neçə hissə birlikdə işləyir. Bunları bilmək sifariş verərkən nəyin üçün ödəniş etdiyinizi anlamağa kömək edir."
+      ],
+      "list": [
+        "Domen: saytın ünvanı. Onun nə olduğunu və necə seçildiyini <a href=\"/bloq/domen-ve-hostinq-nedir\">domen və hostinq</a> yazısında ətraflı izah etmişik.",
+        "Hostinq (server): saytın fayllarının saxlandığı və ziyarətçiyə göndərildiyi yer.",
+        "Dizayn və məzmun: ziyarətçinin gördüyü səhifələr, mətnlər, şəkillər və düymələr.",
+        "Kod: səhifələrin düzgün göstərilməsini və telefonda rahat açılmasını təmin edən texniki hissə.",
+        "Təhlükəsizlik: SSL sertifikatı (ünvandakı https) və yedək nüsxə. Bu barədə <a href=\"/bloq/saytin-tehlukesizliyi\">saytın təhlükəsizliyi</a> yazısında yazmışıq."
+      ]
+    },
+    {
+      "h2": "Saytın əsas növləri",
+      "paras": [
+        "Saytlar məqsədinə görə fərqlənir. Düzgün növü seçmək həm büdcəni, həm də nəticəni birbaşa müəyyən edir."
+      ],
+      "list": [
+        "Tanıtım (vizit kart) saytı: şirkət, xidmətlər və əlaqə haqqında məlumat verir. Kiçik biznes üçün ən sadə başlanğıcdır.",
+        "Korporativ sayt: daha çox bölməsi olan, şirkətin əhatəsini, komandasını, işlərini və xidmətlərini təqdim edən sayt. Ətraflı: <a href=\"/korporativ-sayt\">korporativ sayt</a>.",
+        "Onlayn mağaza: məhsulları kataloqda göstərir, səbət və sifariş qəbul edir. Ətraflı: <a href=\"/onlayn-magaza-yaradilmasi\">onlayn mağaza yaradılması</a>.",
+        "Landing page: bir məqsədə, məsələn sorğu toplamağa yönəlmiş tək səhifə. Fərqləri <a href=\"/bloq/landing-page-nedir\">landing page nədir</a> yazısında açıqlamışıq.",
+        "Bloq və xəbər saytı: müntəzəm məqalə dərc edir və axtarışdan trafik toplayır.",
+        "Portfolio saytı: dizayner, fotoqraf, memar kimi mütəxəssislərin işlərini göstərir."
+      ]
+    },
+    {
+      "h2": "Statik və dinamik sayt arasında fərq",
+      "paras": [
+        "Texniki baxımdan saytlar iki yerə bölünür. Statik saytın səhifələri əvvəlcədən hazır olur və hər ziyarətçiyə eyni şəkildə göstərilir. Belə saytlar sürətli, sadə və təhlükəsizdir, tanıtım və korporativ saytlar üçün çox vaxt kifayət edir.",
+        "Dinamik saytda məzmun verilənlər bazasından gəlir: məhsullar, istifadəçi hesabları, sifarişlər, filtrlər. Onlayn mağaza və tez-tez yenilənən portal üçün bu lazımdır, amma saytın qurulması və saxlanması da daha mürəkkəbdir. Platforma seçimi barədə <a href=\"/bloq/wordpress-yoxsa-ferdi-sayt\">WordPress yoxsa fərdi sayt</a> yazısına baxın."
+      ]
+    },
+    {
+      "h2": "Biznesiniz üçün hansı sayt lazımdır?",
+      "paras": [
+        "Seçimi saytın nə iş görəcəyi müəyyən edir. Özünüzə bir sual verin: ziyarətçi saytda hansı əməli etməlidir?"
+      ],
+      "list": [
+        "Müştəri sizi tapıb zəng etməlidir: tanıtım və ya korporativ sayt.",
+        "Müştəri birbaşa məhsul almalıdır: onlayn mağaza.",
+        "Bir kampaniya və ya tək xidmət satırsınız: landing page.",
+        "Etibar yaratmaq və axtarışdan müştəri çəkmək istəyirsiniz: xidmət səhifələri və bloqu olan sayt.",
+        "Hələlik yalnız sosial şəbəkədəsiniz: sayt müştərini Instagramdan öz platformanıza gətirməyə imkan verir. Bu mövzuya <a href=\"/bloq/instagramdan-sayta-kecid\">Instagramdan sayta keçid</a> yazısında baxmışıq."
+      ]
+    },
+    {
+      "h2": "Yaxşı saytı pis saytdan nə ayırır?",
+      "paras": [
+        "Yaxşı sayt gözəl olmaqdan çox işlək olmalıdır. Ziyarətçi nə təklif etdiyinizi bir neçə saniyədə anlamalı, lazım olan məlumatı tapmalı və əlaqə yolunu görməlidir.",
+        "Əsas meyarlar bunlardır: telefonda rahat açılması (<a href=\"/bloq/mobil-uygun-sayt\">mobil uyğun sayt</a>), səhifənin tez yüklənməsi (<a href=\"/bloq/saytin-sureti-niye-vacibdir\">saytın sürəti</a>), aydın mətn, nəzərə çarpan əlaqə düyməsi və Google-un saytı tapıb göstərə bilməsi. Axtarış üçün optimallaşdırma barədə <a href=\"/seo-xidmeti\">SEO xidməti</a> səhifəsində yazırıq."
+      ]
+    },
+    {
+      "h2": "Sayt necə yaradılır və nə qədər vaxt aparır?",
+      "paras": [
+        "Proses adətən məqsədin və strukturun müəyyənləşdirilməsi, dizayn, hazırlanma, test və yayımdan ibarətdir. Mərhələləri <a href=\"/sayt-nece-yaradilir\">sayt necə yaradılır</a> səhifəsində addım-addım izah etmişik.",
+        "Büdcə saytın növündən, səhifə sayından və funksiyalardan asılıdır. Mövcud paketlər və hər birinə nələrin daxil olduğu <a href=\"/sayt-qiymetleri\">sayt qiymətləri</a> səhifəsindədir. Hazır sorğu ilə sifariş vermək istəyirsinizsə, <a href=\"/sayt-hazirlanmasi\">sayt hazırlanması</a> səhifəsinə baxın."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Sayt nədir?",
+      "a": "Sayt (veb sayt) domen adı ilə internetdə açılan, bir-biri ilə əlaqəli səhifələr toplusudur. Şirkəti tanıtmaq, məlumat vermək, müştəri sorğusu toplamaq və ya məhsul satmaq üçün istifadə olunur."
+    },
+    {
+      "q": "Sayt ilə veb səhifə eyni şeydirmi?",
+      "a": "Xeyr. Veb səhifə tək bir ünvanda açılan bir səhifədir, sayt isə bir domen altında birləşən bir neçə səhifənin toplusudur. Tək səhifəli saytlar da mövcuddur, onlara landing page deyilir."
+    },
+    {
+      "q": "Sosial şəbəkə səhifəsi sayt əvəzinə kifayət edirmi?",
+      "a": "Sosial şəbəkə tanıtım üçün yaxşıdır, amma platformanın qaydaları və alqoritmi sizin nəzarətinizdə deyil. Öz saytınız ünvanı, dizaynı və məlumatı sizə məxsus saxlayır, həm də Google axtarışından müştəri gəlməsinə imkan verir."
+    },
+    {
+      "q": "Sayt açmaq üçün nələr lazımdır?",
+      "a": "Domen adı, hostinq, dizayn və məzmun, texniki hazırlıq və təhlükəsizlik lazımdır. Bunların hamısını hazırlıq mərhələsində bir yerdə həll etmək olar. Ətraflı: sayt necə yaradılır səhifəsi."
+    },
+    {
+      "q": "Kiçik biznes üçün hansı sayt növü uyğundur?",
+      "a": "Əksər kiçik biznes üçün aydın xidmət təsviri, əlaqə məlumatı və nümunə işləri olan tanıtım saytı kifayətdir. Məhsul satırsınızsa, onlayn mağaza, tək kampaniya üçünsə landing page daha uyğundur."
+    }
+  ],
+  "service": {
+    "url": "/sayt-hazirlanmasi",
+    "text": "Sayt hazırlanması xidmətimiz"
+  }
+}
