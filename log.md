@@ -2,6 +2,13 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-12-04
+**Sıra** (Search Console, son gün 2026-12-03): 7g 9 klik (əvvəl 5), 357 göstərilmə (151), orta mövqe 15.7 (31.9). sayt hazirlanmasi 10.0 (7g 10.0, 28g 27.2 ↑), sayt yaratmaq 9.3 (7g 8.4), seo xidməti 7.6 (↑, 7g 12.9), seo xidmətləri 14.0, saytlarin yigilmasi 7g 14.0, sayt sifarisi 7g 5.1 (4 səhifə kannibalizasiyası: /korporativ-sayt, /sayt-sifarisi və s.), sayt hazırlanması 46.0 (7g 41.3), создание сайтов баку 6.0. Yeni: onlayn mağaza, bir səhifəli sayt hazırlanması, internet mağaza sifarişi, veb sayt sifarişi.
+**Edildi:**
+- 005e6cd: yeni yazı /bloq/sayt-nedir-saytin-novleri (hədəf: "sayt nədir", 28g 4 göstərilmə, mövqe ~68, mövcud səhifə yox idi; /sayt-hazirlanmasi, /sayt-nece-yaradilir, /sayt-qiymetleri, /korporativ-sayt, /onlayn-magaza-yaradilmasi, /seo-xidmeti və 6 bloq yazısına link); /bloq/sayt-yaratmaq-neceye-basa-gelir yazısından yeniyə link. ~860 söz, 5 FAQ. seo-check: 0 xəta, 1 xəbərdarlıq (404.html). Qeyd: informativ tələb zəifdir (bir neçə göstərilmə), qalan mövzular artıq mövcuddur.
+**Rəqiblər:** "sayt nədir / veb sayt növləri": hostragons.com/az (statik və dinamik saytlar), qlobal bələdçilər (Shopify, GoDaddy, IONOS). Azərbaycan dilində güclü rəqib az; hostragons statik/dinamik və CMS/qurucu fərqini ayrıca yazılarla əhatə edir (bizdə qurucu vs. CMS müqayisəsi yazısı namizəddir).
+**Növbəti addım:** Şənbə: /sayt-sifarisi (sayt sifarişi kannibalizasiyası: 4 səhifə, /korporativ-sayt öndədir) gücləndirilməsi və ya /sayt-hazirlanmasi (son 7 gündə 29-da idi, 7 gün qaydasına bax); "alal.az" (182 göstərilmə) portfolio səhifəsinə baxmaq; yeni yazının indekslənməsini izləmək.
+
 ## 2026-12-03
 **Sıra** (Search Console, son gün 2026-12-02): 7g 7 klik (əvvəl 5), 308 göstərilmə (156), orta mövqe 17.3 (33.3). sayt sifarisi 1.0 (/korporativ-sayt, ↑), sayt yaratmaq 8.0 (/sayt-nece-yaradilir), seo xidməti 35 (7g orta 16.6), saytlarin yigilmasi 7g 12.5, sayt hazirlanmasi 7g 11.1. Fürsətlər: sayt hazirlanmasi 22.1 (37 göstərilmə), google biznes 8.8, meta reklam 9.4. Yeni: biznes.google.com, shopify baki, instagram səhifə satışı, veb sayt sifarişi.
 **Edildi:**
