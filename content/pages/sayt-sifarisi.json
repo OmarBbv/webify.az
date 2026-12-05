@@ -109,6 +109,15 @@
       ]
     },
     {
+      "eyebrow": "Sifariş variantları",
+      "h2": "Veb sayt sifarişi: <span>kimdən</span> və necə sifariş etməli?",
+      "paras": [
+        "Veb sayt sifarişi verənlər adətən üç yoldan birini seçir: şablon qurucu ilə özləri hazırlayır, frilanser tapır və ya agentliyə müraciət edirlər. Qurucu ilə kiçik vizit kartı sayt etmək mümkündür, amma biznes böyüdükcə dizayn, sürət və SEO məhdudiyyətləri çıxır. Frilanserdə risk işin bir nəfərdən asılı olmasıdır: o əlçatmaz olsa, sayt yarımçıq qalır.",
+        "Agentliyə sifariş verdikdə layihə üzrə dizayner, proqramçı və SEO mütəxəssisi bir komandada işləyir, şərtlər isə təklif və müqavilədə yazılır. Seçim edərkən nümunə işlərə baxın, təhvil şərtlərini və təhvildən sonrakı dəstəyi əvvəlcədən soruşun. Bu məqamları <a href=\"/bloq/sayt-sifarisi-zamani-nelere-diqqet-etmeli\">sayt sifarişi zamanı nələrə diqqət etməli</a> yazısında ətraflı yazmışıq.",
+        "Əgər sifarişdən əvvəl platformanı seçirsinizsə, <a href=\"/bloq/wordpress-yoxsa-ferdi-sayt\">WordPress yoxsa fərdi sayt</a> müqayisəsi, onlayn satış nəzərdə tutulursa <a href=\"/bloq/onlayn-magaza-nece-acilir\">onlayn mağaza necə açılır</a> yazısı qərar verməyə kömək edər. Sayt sifarişinin ümumi qiymət çərçivəsini isə <a href=\"/bloq/sayt-yaratmaq-neceye-basa-gelir\">sayt yaratmaq neçəyə başa gəlir</a> yazısında görə bilərsiniz."
+      ]
+    },
+    {
       "eyebrow": "Təhvil",
       "h2": "Sifarişin sonunda <span>nə alırsınız?</span>",
       "list": [
@@ -145,6 +154,14 @@
     {
       "q": "Köhnə saytım var, yenisini sifariş edə bilərəm?",
       "a": "Bəli. Köhnə saytı yeni dizayn və texnologiya ilə yenidən qururuq, Google-dakı mövqeyi itirməmək üçün köhnə ünvanları yeni səhifələrə yönləndiririk."
+    },
+    {
+      "q": "Veb sayt sifarişi ilə sayt sifarişi arasında fərq varmı?",
+      "a": "Xeyr, bunlar eyni xidmətin fərqli yazılış formalarıdır: biznes üçün sayt layihələndirilir, hazırlanır və təhvil verilir. Ardıcıllıq eynidir: müraciət, təklif, dizayn, hazırlanma və təhvil."
+    },
+    {
+      "q": "Sayt sifarişi üçün hansı məlumatları göndərməliyəm?",
+      "a": "Biznesinizin adı və fəaliyyət sahəsi, saytda olmasını istədiyiniz səhifələr, loqo və varsa mətn və şəkillər kifayətdir. Bəyəndiyiniz saytların nümunələrini göndərmək də işi sürətləndirir. Çatışmayan hissələri birlikdə tamamlayırıq."
     }
   ]
 }
