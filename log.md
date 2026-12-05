@@ -2,6 +2,13 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-12-05
+**Sıra** (Search Console, son gün 2026-12-04): 7g 12 klik (əvvəl 6), 389 göstərilmə (167), orta mövqe 14.2 (31.4). sayt hazirlanmasi 6.0 (↑, 7g 9.0, 28g 26.0), sayt yaratmaq 6.0 (7g 8.0), seo xidməti 7.0 (↑, 7g 12.1), sayt acmaq 10.0 (yeni görünür), sayt sifarisi 7g 5.1, saytlarin yigilmasi 7g 17.5, sayt hazırlanması 7g 41.3. Yeni: biznes.google.com, instagram səhifə satışı, internet mağaza sifarişi, veb sayt sifarişi.
+**Edildi:**
+- f4d71e2: /sayt-sifarisi gücləndirildi (28g 25 göstərilmə, orta 47.9; /sayt-hazirlanmasi 7 gün qaydasına görə atlandı). "Veb sayt sifarişi: kimdən və necə sifariş etməli?" bölməsi (qurucu/frilanser/agentlik, 4 daxili bloq linki), 2 yeni FAQ ("veb sayt sifarişi" fərqi, sifariş üçün lazım olan məlumatlar). Hədəf: veb sayt sifarişi, vebsayt sifarişi, sayt sifarişi. seo-check: 0 xəta, 1 xəbərdarlıq (404.html).
+**Rəqiblər:** "sayt sifarişi Bakı": saytsifarisi.az (domen sorğuya uyğundur, Start 299–499 AZN), modernroot.az (299 AZN-dən, 7–10 iş günü), gamidov.com, codefly.az, ibrahimov.az ($500-dən), birsayt.az, saytup.digital. "sayt yaratmaq Bakı": tap.az/lalafo elanları, creativegroup.az, shaftali.az (sayt yaratmaq 2026 bələdçisi, qiymət cədvəli). Rəqiblər başlanğıc qiyməti və müddəti title-da göstərir.
+**Növbəti addım:** Bazar: /sayt-nece-yaradilir (28g 51 göstərilmə, orta 24.4; "sayt yaratmaq") və ya /onlayn-magaza-yaradilmasi (orta 54.7); "sayt açmaq" üçün yazı tələbi; "alal.az" portfolio səhifəsi; /sayt-sifarisi mövqeyini izləmək.
+
 ## 2026-12-04
 **Sıra** (Search Console, son gün 2026-12-03): 7g 9 klik (əvvəl 5), 357 göstərilmə (151), orta mövqe 15.7 (31.9). sayt hazirlanmasi 10.0 (7g 10.0, 28g 27.2 ↑), sayt yaratmaq 9.3 (7g 8.4), seo xidməti 7.6 (↑, 7g 12.9), seo xidmətləri 14.0, saytlarin yigilmasi 7g 14.0, sayt sifarisi 7g 5.1 (4 səhifə kannibalizasiyası: /korporativ-sayt, /sayt-sifarisi və s.), sayt hazırlanması 46.0 (7g 41.3), создание сайтов баку 6.0. Yeni: onlayn mağaza, bir səhifəli sayt hazırlanması, internet mağaza sifarişi, veb sayt sifarişi.
 **Edildi:**
