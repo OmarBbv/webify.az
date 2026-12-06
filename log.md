@@ -2,6 +2,13 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-12-06
+**Sıra** (Search Console, son gün 2026-12-05): 7g 14 klik (əvvəl 6), 438 göstərilmə (180), orta mövqe 12.9 (29.6). sayt hazirlanmasi 6.0 (7g 9.2, 28g 25.0), sayt yaratmaq 6.7 (↑, 7g 8.1, 37 göstərilmə), sayt sifarisi 7g 5.1, saytlarin yaradilmasi 7g 3.5, sayt acmaq 7g 10.0, onlayn magaza 7g 8.0, seo xidməti 7g 13.8 (bu gün göstərilmə yox), saytların hazırlanması 29.0, saytlarin hazirlanmasi 7g 55 (zəif). Yeni: biznes.google.com, instagram səhifə satışı.
+**Edildi:**
+- 58ec5dd: /sayt-nece-yaradilir gücləndirildi (28g 54 göstərilmə, orta 23.4; "sayt yaratmaq" 17.9). Yeni "Sayt yaradılandan sonra nə etməli?" bölməsi (Search Console, Google Business Profile, mobil, yedək, texniki dəstək və /seo-xidmeti linkləri), 2 yeni FAQ (JSON-LD ilə): "sayt açmaq üçün nələr lazımdır", "Google-da görünməsi nə qədər çəkir". seo-check: 0 xəta, 1 xəbərdarlıq (404.html). /sayt-hazirlanmasi (28g 166 göstərilmə, orta 40.7) artıq 16 FAQ-dır, ona görə sonraya saxlandı.
+**Rəqiblər:** "sayt yaratmaq Bakı": hostragons.com/az (sayt qurucusu vs CMS müqayisəsi, veb saytın yaradılması dəyəri), lalafo elanları, Markup Agency. Bizdə yoxdur: qurucu vs CMS ayrıca müqayisə yazısı (wordpress-yoxsa-ferdi-sayt qismən əhatə edir).
+**Növbəti addım:** Bazar ertəsi: yeni yazı üçün tələb yoxlanışı ("biznes.google.com", "instagram səhifə satışı" artıq yazılarla əhatə olunub; "saytların hazırlanması" variantları /sayt-hazirlanmasi üçün); /sayt-hazirlanmasi-də "saytların hazırlanması/veb saytların hazırlanması" cəm formaları üçün qısa bölmə; /onlayn-magaza-yaradilmasi (orta 52).
+
 ## 2026-12-05
 **Sıra** (Search Console, son gün 2026-12-04): 7g 12 klik (əvvəl 6), 389 göstərilmə (167), orta mövqe 14.2 (31.4). sayt hazirlanmasi 6.0 (↑, 7g 9.0, 28g 26.0), sayt yaratmaq 6.0 (7g 8.0), seo xidməti 7.0 (↑, 7g 12.1), sayt acmaq 10.0 (yeni görünür), sayt sifarisi 7g 5.1, saytlarin yigilmasi 7g 17.5, sayt hazırlanması 7g 41.3. Yeni: biznes.google.com, instagram səhifə satışı, internet mağaza sifarişi, veb sayt sifarişi.
 **Edildi:**
