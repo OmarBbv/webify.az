@@ -2,6 +2,15 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-12-07
+**Sıra** (Search Console, son gün 2026-12-06): 7g 13 klik (əvvəl 9), 444 göstərilmə (189), orta mövqe 12.4 (25.3). sayt hazırlanması 1.0 (/sayt-hazirlanmasi, o gün; 7g 20.9, dalğalanır), sayt hazirlanmasi 1.0 (ana səhifə; 7g 7.3, 28g 23.9), sayt yaratmaq 9.5 (7g 8.3, 41 göstərilmə), sayt sifarisi 7g 5.1, sayt acmaq 7g 10.0, onlayn mağaza hazırlanması 14.0, seo xidməti 7g 13.8. Zəif: saytların hazırlanması 33, saytlarin hazirlanmasi 7g 27, sayt sifarişi göstərilmə yox. Yeni: sayt redizaynı, sayt yarat, sayt nədir. Fürsətlər: saytın yenilənməsi (25 göstərilmə, orta 30, /bloq/saytin-yenilenmesi-redizayn).
+**Edildi:**
+- 15a0537: /sayt-hazirlanmasi gücləndirildi (28g ən çox göstərilmə). Title 66 → ~57 simvol ("Sayt Hazırlanması Bakıda: 5–30 Günə, Fərdi Dizayn | Webify", og:title də), yeni "Sayt hazırlanmasına başlamazdan əvvəl nələr lazımdır?" bölməsi (domen-ve-hostinq-nedir, sayt-ucun-metn-nece-yazilir, saytin-texniki-desteyi, saytin-tehlukesizliyi, /contact linkləri), 17-ci FAQ (JSON-LD ilə). seo-check: 0 xəta, 1 xəbərdarlıq (404.html).
+- Bazar ertəsi olsa da yeni yazı yazılmadı: yeni informativ sorğuların tələbi çox zəifdir (ssl 6, domen 3 göstərilmə, mövcud yazılarda mövqe ~9), mövzular artıq əhatə olunub.
+**Rəqiblər:** "sayt hazırlanması Bakı": lalafo elanları (Markup Agency, 120–250 AZN-dən "başlayan" qiymətlər), SaytPro (Clutch/GoodFirms/Manifest/TechBehemoths profilləri, korporativ 1300 AZN-dən, "120+ layihə" iddiası), workspace.ru kataloqu, hostragons.com/az. Əvvəlki günlərdəki nəticə təkrarlanır: kataloq profilləri və başlanğıc qiymət gücdür.
+**Sahibin qərarı lazımdır:** Clutch/GoodFirms/Sortlist kataloqlarında Webify profili (backlink + etibar).
+**Növbəti addım:** Çərşənbə: yeni yazı üçün tələb yoxlanışı ("saytın yenilənməsi" yazısının title/description-u CTR üçün; "sayt redizaynı"); əks halda /seo-xidmeti (28g orta ~33) və ya /onlayn-magaza-yaradilmasi (orta ~52) gücləndirilməsi. /sayt-hazirlanmasi 7 gün qaydasına görə 12-14-dək seçilmir.
+
 ## 2026-12-06
 **Sıra** (Search Console, son gün 2026-12-05): 7g 14 klik (əvvəl 6), 438 göstərilmə (180), orta mövqe 12.9 (29.6). sayt hazirlanmasi 6.0 (7g 9.2, 28g 25.0), sayt yaratmaq 6.7 (↑, 7g 8.1, 37 göstərilmə), sayt sifarisi 7g 5.1, saytlarin yaradilmasi 7g 3.5, sayt acmaq 7g 10.0, onlayn magaza 7g 8.0, seo xidməti 7g 13.8 (bu gün göstərilmə yox), saytların hazırlanması 29.0, saytlarin hazirlanmasi 7g 55 (zəif). Yeni: biznes.google.com, instagram səhifə satışı.
 **Edildi:**
