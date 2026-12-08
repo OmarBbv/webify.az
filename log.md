@@ -2,6 +2,13 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-12-08
+**Sıra** (Search Console, son gün 2026-12-07): 7g 13 klik (əvvəl 8), 429 göstərilmə (247), orta mövqe 11.5 (22.3). sayt sifarisi 2.0 (/sayt-hazirlanmasi, o gün; 7g 4.1), sayt hazirlanmasi 5.5 (7g 6.7, 28g 22.3 ↑), sayt hazırlanması 16.0 (28g 34.3 ↑), sayt yaratmaq 7.5 (7g 8.1, 43 göstərilmə), onlayn magaza 8.0, seo xidməti 7g 13.8 (o gün göstərilmə yox). Zəif: saytların hazırlanması 7g 33, onlayn mağaza hazırlanması 7g 13.1 / 28g 25.5, sayt sifarişi 7g 13. Fürsətlər: saytın yenilənməsi 28.2 (28 göstərilmə).
+**Edildi:**
+- 3df8e13: /onlayn-magaza-yaradilmasi gücləndirildi (28g 46 göstərilmə, orta 48.2; digər namizədlər 7 gün qaydasına görə atlandı). Title "Onlayn Mağaza Yaradılması Bakıda: 1.000 ₼-dən | Webify" (54), description-a 1.000–2.500 ₼ və 2–4 həftə (səhifədəki faktlar). Yeni "Mağaza yaratmaq üçün hansı yolu seçməli?" bölməsi (/bloq/shopify-woocommerce-ferdi-magaza, /seo-xidmeti linkləri), 2 yeni FAQ (JSON-LD ilə: mağaza aç, domen və hostinq). Hədəf: onlayn mağaza hazırlanması, mağaza aç, magaza yaratmaq. seo-check: 0 xəta, 1 xəbərdarlıq (404.html). 14 gün sonra mövqeni müqayisə et.
+**Rəqiblər:** "onlayn mağaza yaradılması Bakı": creativegroup.az (e-commerce: kataloq, səbət, ödəniş, anbar/çatdırılma inteqrasiyası), mediadesign.az, storera.az, codemark.az və ureb.com bələdçiləri, birmarket (marketplace alternativi), lineservices.az (WooCommerce bələdçisi). "sayt sifarişi Bakı": interactivemedia.az, saytsifarisi.az (299–499 AZN), modernroot.az (299 AZN, 7–10 gün), gamidov.com (korporativ 4–8 həftə), birsayt.az (pulsuz domen/hostinq vədi). Qiymət və müddət rəqiblərin title/snippet-indədir. Namizəd: marketplace (Birmarket) vs öz mağaza müqayisəsi, ödəniş/çatdırılma inteqrasiyası bölməsi.
+**Növbəti addım:** Çərşənbə: yeni yazı üçün tələb yoxlanışı ("saytın yenilənməsi" title/description CTR; informativ tələb zəifdirsə 3b); 3b: /seo-xidmeti (28g orta ~22, 45 göstərilmə, son gücləndirmə 12-03) və ya /sayt-sifarisi (45.6, son 12-05), /sayt-hazirlanmasi 12-14-dək seçilmir. "saytların hazırlanması" cəm formasının yalnız title-da olduğunu izləmək.
+
 ## 2026-12-07
 **Sıra** (Search Console, son gün 2026-12-06): 7g 13 klik (əvvəl 9), 444 göstərilmə (189), orta mövqe 12.4 (25.3). sayt hazırlanması 1.0 (/sayt-hazirlanmasi, o gün; 7g 20.9, dalğalanır), sayt hazirlanmasi 1.0 (ana səhifə; 7g 7.3, 28g 23.9), sayt yaratmaq 9.5 (7g 8.3, 41 göstərilmə), sayt sifarisi 7g 5.1, sayt acmaq 7g 10.0, onlayn mağaza hazırlanması 14.0, seo xidməti 7g 13.8. Zəif: saytların hazırlanması 33, saytlarin hazirlanmasi 7g 27, sayt sifarişi göstərilmə yox. Yeni: sayt redizaynı, sayt yarat, sayt nədir. Fürsətlər: saytın yenilənməsi (25 göstərilmə, orta 30, /bloq/saytin-yenilenmesi-redizayn).
 **Edildi:**
