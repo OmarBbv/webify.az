@@ -1,0 +1,591 @@
+/*
+ * Əlaqə widget-i (js/contact-widget.js): üzən düymələr, mobil alt panel,
+ * "Sizə zəng edək" pəncərəsi və xatırlatma kartı.
+ * Hover-də yalnız rəng/kölgə dəyişir (elementi yuxarı qaldıran effekt yoxdur).
+ */
+:root {
+  --wfy-accent: #a9cce3;
+  --wfy-accent-hover: #93bcd8;
+  --wfy-dark: #1c1c1c;
+  --wfy-wa: #25d366;
+  --wfy-text: #1c1c1c;
+  --wfy-muted: #5f6670;
+  --wfy-error: #d64545;
+  --wfy-line: rgba(28, 28, 28, 0.14);
+  --wfy-bar-h: 62px;
+}
+
+.wfy-dock,
+.wfy-bar,
+.wfy-overlay,
+.wfy-nudge {
+  font-family: var(--default-font, 'Montserrat', sans-serif);
+  -webkit-font-smoothing: antialiased;
+}
+
+.wfy-dock *,
+.wfy-bar *,
+.wfy-overlay *,
+.wfy-nudge * {
+  box-sizing: border-box;
+}
+
+/* ---------- Üzən düymələr (masaüstü) ---------- */
+.wfy-dock {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 90;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.wfy-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 48px;
+  padding: 0 20px 0 16px;
+  border: 0;
+  border-radius: 24px;
+  background: var(--wfy-accent);
+  color: var(--wfy-dark);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+  transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+.wfy-pill:hover {
+  background: var(--wfy-accent-hover);
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.26);
+}
+
+.wfy-fab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+  transition: filter 0.2s, box-shadow 0.2s;
+}
+
+.wfy-fab:hover {
+  filter: brightness(1.12);
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.3);
+}
+
+.wfy-fab-call {
+  background: var(--wfy-dark);
+  color: #fff;
+}
+
+.wfy-fab-wa {
+  background: var(--wfy-wa);
+}
+
+.wfy-fab-wa img {
+  width: 28px;
+  height: 28px;
+}
+
+.wfy-pill:focus-visible,
+.wfy-fab:focus-visible,
+.wfy-bar-btn:focus-visible,
+.wfy-nudge-cta:focus-visible,
+.wfy-nudge-x:focus-visible,
+.wfy-x:focus-visible,
+.wfy-submit:focus-visible,
+.wfy-alt-btn:focus-visible {
+  outline: 3px solid var(--wfy-dark);
+  outline-offset: 2px;
+}
+
+/* ---------- Mobil alt panel ---------- */
+.wfy-bar {
+  display: none;
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 90;
+  gap: 8px;
+  padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+  background: #fff;
+  border-top: 1px solid var(--wfy-line);
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.wfy-bar-btn {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 46px;
+  padding: 0 6px;
+  border: 0;
+  border-radius: 12px;
+  background: #eef3f7;
+  color: var(--wfy-dark);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: filter 0.2s;
+}
+
+.wfy-bar-btn:hover {
+  filter: brightness(0.95);
+}
+
+.wfy-bar-btn svg,
+.wfy-bar-btn img {
+  flex: none;
+  width: 20px;
+  height: 20px;
+}
+
+.wfy-bar-btn span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.wfy-bar-wa {
+  background: var(--wfy-wa);
+}
+
+.wfy-bar-primary {
+  background: var(--wfy-accent);
+}
+
+@media (max-width: 767.98px) {
+  .wfy-dock {
+    display: none;
+  }
+
+  .wfy-bar {
+    display: flex;
+  }
+
+  body.wfy-has-bar {
+    padding-bottom: calc(var(--wfy-bar-h) + env(safe-area-inset-bottom));
+  }
+}
+
+/* ---------- "Sizə zəng edək" pəncərəsi ---------- */
+html.wfy-lock,
+html.wfy-lock body {
+  overflow: hidden;
+}
+
+.wfy-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.wfy-overlay[hidden] {
+  display: none;
+}
+
+.wfy-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(10, 12, 16, 0.55);
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+
+.wfy-overlay.is-open .wfy-backdrop {
+  opacity: 1;
+}
+
+.wfy-sheet {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+  max-height: 92vh;
+  max-height: 92dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 22px calc(22px + env(safe-area-inset-bottom));
+  border-radius: 22px 22px 0 0;
+  background: #fff;
+  color: var(--wfy-text);
+  box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.25);
+  transform: translateY(100%);
+  transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.wfy-overlay.is-open .wfy-sheet {
+  transform: translateY(0);
+}
+
+.wfy-sheet.is-dragging {
+  transition: none;
+}
+
+.wfy-grab {
+  display: flex;
+  justify-content: center;
+  padding: 10px 0 14px;
+  cursor: grab;
+  touch-action: none;
+}
+
+.wfy-grab-bar {
+  width: 44px;
+  height: 5px;
+  border-radius: 3px;
+  background: rgba(28, 28, 28, 0.18);
+}
+
+.wfy-x {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #eef3f7;
+  color: var(--wfy-dark);
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.wfy-x:hover {
+  background: #dde7ee;
+}
+
+.wfy-title {
+  margin: 0 40px 6px 0;
+  color: var(--wfy-text);
+  font-family: inherit;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.wfy-lead {
+  margin: 0 0 18px;
+  color: var(--wfy-muted);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.wfy-field {
+  margin-bottom: 14px;
+}
+
+.wfy-label {
+  display: block;
+  margin: 0 0 6px;
+  color: var(--wfy-text);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.wfy-input {
+  display: block;
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  border: 1.5px solid var(--wfy-line);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--wfy-text);
+  font-family: inherit;
+  /* 16px: iOS Safari inputa fokus olanda səhifəni böyütməsin */
+  font-size: 16px;
+  line-height: 1.3;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+textarea.wfy-input {
+  height: auto;
+  padding: 12px 14px;
+  resize: none;
+}
+
+.wfy-input::placeholder {
+  color: #9aa1a9;
+}
+
+.wfy-input:focus {
+  outline: none;
+  border-color: var(--wfy-dark);
+  box-shadow: 0 0 0 3px rgba(169, 204, 227, 0.7);
+}
+
+.wfy-input.is-invalid {
+  border-color: var(--wfy-error);
+}
+
+.wfy-field-error,
+.wfy-send-error {
+  margin: 6px 0 0;
+  color: var(--wfy-error);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.wfy-field-error:empty,
+.wfy-send-error:empty {
+  display: none;
+}
+
+.wfy-send-error {
+  margin-top: 12px;
+  text-align: center;
+}
+
+.wfy-hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.wfy-submit {
+  display: block;
+  width: 100%;
+  height: 52px;
+  margin-top: 4px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--wfy-accent);
+  color: var(--wfy-dark);
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.wfy-submit:hover {
+  background: var(--wfy-accent-hover);
+}
+
+.wfy-submit:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+/* ---------- Uğur görünüşü ---------- */
+.wfy-view-done {
+  padding-top: 8px;
+  text-align: center;
+}
+
+.wfy-view[hidden] {
+  display: none;
+}
+
+.wfy-done-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  margin: 8px auto 14px;
+  border-radius: 50%;
+  background: var(--wfy-accent);
+  color: var(--wfy-dark);
+}
+
+.wfy-done-title {
+  margin-right: 0;
+}
+
+.wfy-alt-label {
+  margin: 4px 0 12px;
+  color: var(--wfy-muted);
+  font-size: 14px;
+}
+
+.wfy-alt {
+  display: flex;
+  gap: 10px;
+}
+
+.wfy-alt-btn {
+  flex: 1 1 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 46px;
+  border-radius: 12px;
+  background: var(--wfy-dark);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: filter 0.2s;
+}
+
+.wfy-alt-btn:hover {
+  filter: brightness(1.25);
+  color: #fff;
+}
+
+.wfy-alt-wa {
+  background: var(--wfy-wa);
+  color: var(--wfy-dark);
+}
+
+.wfy-alt-wa:hover {
+  filter: brightness(1.08);
+  color: var(--wfy-dark);
+}
+
+@media (min-width: 768px) {
+  .wfy-overlay {
+    align-items: center;
+  }
+
+  .wfy-sheet {
+    padding: 28px;
+    border-radius: 22px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.35);
+    opacity: 0;
+    transform: translateY(16px) scale(0.98);
+    transition: transform 0.25s ease, opacity 0.25s ease;
+  }
+
+  .wfy-overlay.is-open .wfy-sheet {
+    opacity: 1;
+    transform: none;
+  }
+
+  .wfy-grab {
+    display: none;
+  }
+
+  .wfy-x {
+    top: 16px;
+    right: 16px;
+  }
+}
+
+/* ---------- Xatırlatma kartı ---------- */
+.wfy-nudge {
+  position: fixed;
+  left: 20px;
+  bottom: 20px;
+  z-index: 90;
+  width: 300px;
+  max-width: calc(100vw - 40px);
+  padding: 16px 48px 16px 16px;
+  border: 1px solid var(--wfy-line);
+  border-radius: 16px;
+  background: #fff;
+  color: var(--wfy-text);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.25s, transform 0.25s;
+  pointer-events: none;
+}
+
+.wfy-nudge.is-open {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+
+.wfy-nudge-title {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.wfy-nudge-text {
+  margin: 0 0 12px;
+  color: var(--wfy-muted);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.wfy-nudge-cta {
+  height: 40px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--wfy-accent);
+  color: var(--wfy-dark);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.wfy-nudge-cta:hover {
+  background: var(--wfy-accent-hover);
+}
+
+.wfy-nudge-x {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--wfy-muted);
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.wfy-nudge-x:hover {
+  background: #eef3f7;
+}
+
+@media (max-width: 767.98px) {
+  .wfy-nudge {
+    left: 12px;
+    right: 12px;
+    width: auto;
+    max-width: none;
+    bottom: calc(var(--wfy-bar-h) + env(safe-area-inset-bottom) + 12px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wfy-backdrop,
+  .wfy-sheet,
+  .wfy-nudge {
+    transition: none;
+  }
+}

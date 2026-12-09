@@ -1,7 +1,9 @@
 /**
  * Vercel Function: POST /api/contact
  *
- * "Məlumat əldə et" formundan gələn sorğunu Brevo vasitəsilə e-poçta göndərir.
+ * Saytdakı iki formadan gələn sorğunu Brevo vasitəsilə e-poçta göndərir:
+ *   - "contact": əlaqə səhifəsindəki "Məlumat əldə et" forması (ad, e-poçt, telefon məcburidir);
+ *   - "callback": hər səhifədəki "Sizə zəng edək" pəncərəsi (yalnız ad və telefon məcburidir).
  * Açar və ünvanlar koda yazılmır, Vercel-in mühit dəyişənlərindən oxunur:
  *   BREVO_API_KEY       Brevo → SMTP & API → API keys
  *   CONTACT_TO_EMAIL    sorğuların gedəcəyi ünvan
@@ -9,18 +11,23 @@
  *   CONTACT_FROM_NAME   göndərənin adı (istəyə görə, default "Webify sayt")
  */
 
+export type ContactKind = 'contact' | 'callback';
+
 export interface ContactRequest {
+  kind: ContactKind;
   firstName: string;
   lastName: string;
   email: string;
   phone: string;
   message: string;
   page: string;
+  lang: string;
 }
 
 export interface MailMessage {
   to: string;
-  replyTo: { email: string; name: string };
+  /** Callback sorğusunda e-poçt olmur, onda cavab ünvanı da yoxdur. */
+  replyTo?: { email: string; name: string };
   subject: string;
   html: string;
   text: string;
@@ -54,7 +61,7 @@ export class BrevoMailSender implements IMailSender {
       body: JSON.stringify({
         sender: this.from,
         to: [{ email: message.to }],
-        replyTo: message.replyTo,
+        ...(message.replyTo ? { replyTo: message.replyTo } : {}),
         subject: message.subject,
         htmlContent: message.html,
         textContent: message.text,
@@ -67,7 +74,7 @@ export class BrevoMailSender implements IMailSender {
   }
 }
 
-const LIMITS = { name: 80, email: 120, phone: 40, message: 4000, page: 200 } as const;
+const LIMITS = { name: 80, email: 120, phone: 40, message: 4000, page: 200, lang: 5 } as const;
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const PHONE_RE = /^[+()\d\s-]{7,40}$/;
 
@@ -83,15 +90,19 @@ export type ParseResult = { ok: true; data: ContactRequest } | { ok: false; spam
 export function parseContact(body: unknown): ParseResult {
   if (!isRecord(body)) return { ok: false, spam: false };
   if (text(body.website, 200)) return { ok: false, spam: true };
+  const kind: ContactKind = body.type === 'callback' ? 'callback' : 'contact';
   const data: ContactRequest = {
+    kind,
     firstName: text(body.fname, LIMITS.name),
     lastName: text(body.lname, LIMITS.name),
     email: text(body.email, LIMITS.email),
     phone: text(body.phone, LIMITS.phone),
     message: text(body.message, LIMITS.message),
     page: text(body.page, LIMITS.page),
+    lang: text(body.lang, LIMITS.lang),
   };
-  const valid = data.firstName !== '' && EMAIL_RE.test(data.email) && PHONE_RE.test(data.phone);
+  const emailOk = kind === 'callback' || EMAIL_RE.test(data.email);
+  const valid = data.firstName !== '' && emailOk && PHONE_RE.test(data.phone);
   return valid ? { ok: true, data } : { ok: false, spam: false };
 }
 
@@ -100,15 +111,18 @@ const escapeHtml = (s: string): string =>
 
 export function buildMessage(c: ContactRequest, to: string): MailMessage {
   const name = `${c.firstName} ${c.lastName}`.trim();
+  const isCallback = c.kind === 'callback';
   const rows: Array<[string, string]> = [
     ['Ad, soyad', name],
-    ['E-poçt', c.email],
+    ...(c.email ? ([['E-poçt', c.email]] as Array<[string, string]>) : []),
     ['Telefon', c.phone],
-    ['Mesaj', c.message || '—'],
+    [isCallback ? 'Qeyd' : 'Mesaj', c.message || '—'],
     ['Səhifə', c.page || '/contact'],
+    ...(c.lang ? ([['Dil', c.lang]] as Array<[string, string]>) : []),
   ];
+  const heading = isCallback ? 'Sayt: zəng sorğusu' : 'Saytdan yeni sorğu';
   const html =
-    '<h2>Saytdan yeni sorğu</h2><table cellpadding="6" style="border-collapse:collapse">' +
+    `<h2>${heading}</h2><table cellpadding="6" style="border-collapse:collapse">` +
     rows
       .map(
         ([k, v]) =>
@@ -118,8 +132,8 @@ export function buildMessage(c: ContactRequest, to: string): MailMessage {
     '</table>';
   return {
     to,
-    replyTo: { email: c.email, name },
-    subject: `Webify: yeni sorğu – ${name}`,
+    ...(c.email ? { replyTo: { email: c.email, name } } : {}),
+    subject: isCallback ? `Webify: zəng sorğusu – ${name}, ${c.phone}` : `Webify: yeni sorğu – ${name}`,
     html,
     text: rows.map(([k, v]) => `${k}: ${v}`).join('\n'),
   };

@@ -31,9 +31,22 @@
 	}	
 	
 	/* Slick Menu JS */
+	/* Mobil menyu sağdan açılan paneldir; açılıb-bağlanma CSS ilə (transform) olur, ona görə jQuery animasiyası söndürülüb */
 	$('#menu').slicknav({
 		label : '',
-		prependTo : '.responsive-menu'
+		prependTo : '.responsive-menu',
+		duration : 0,
+		beforeOpen : function(){ document.documentElement.classList.add('mobile-menu-open'); },
+		beforeClose : function(){ document.documentElement.classList.remove('mobile-menu-open'); }
+	});
+	/* Panelin kənarına toxunanda və ya Esc ilə bağlansın */
+	$('<div class="slicknav_backdrop"></div>').appendTo('.slicknav_menu').on('click', function(){
+		$('.slicknav_btn').trigger('click');
+	});
+	$(document).on('keydown', function(e){
+		if (e.key === 'Escape' && document.documentElement.classList.contains('mobile-menu-open')) {
+			$('.slicknav_btn').trigger('click');
+		}
 	});
 	/* Mobil menyu düyməsinin mətni yoxdur: ekran oxuyucuları və Lighthouse üçün ad veririk */
 	$('.slicknav_btn').attr('aria-label', document.documentElement.lang === 'ru' ? 'Меню' : 'Menyu');
