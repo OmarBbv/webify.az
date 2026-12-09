@@ -31,9 +31,22 @@
 	}	
 	
 	/* Slick Menu JS */
+	/* Mobil menyu sağdan açılan paneldir; açılıb-bağlanma CSS ilə (transform) olur, ona görə jQuery animasiyası söndürülüb */
 	$('#menu').slicknav({
 		label : '',
-		prependTo : '.responsive-menu'
+		prependTo : '.responsive-menu',
+		duration : 0,
+		beforeOpen : function(){ document.documentElement.classList.add('mobile-menu-open'); },
+		beforeClose : function(){ document.documentElement.classList.remove('mobile-menu-open'); }
+	});
+	/* Panelin kənarına toxunanda və ya Esc ilə bağlansın */
+	$('<div class="slicknav_backdrop"></div>').appendTo('.slicknav_menu').on('click', function(){
+		$('.slicknav_btn').trigger('click');
+	});
+	$(document).on('keydown', function(e){
+		if (e.key === 'Escape' && document.documentElement.classList.contains('mobile-menu-open')) {
+			$('.slicknav_btn').trigger('click');
+		}
 	});
 	/* Mobil menyu düyməsinin mətni yoxdur: ekran oxuyucuları və Lighthouse üçün ad veririk */
 	$('.slicknav_btn').attr('aria-label', document.documentElement.lang === 'ru' ? 'Меню' : 'Menyu');
@@ -281,24 +294,47 @@
 	});
 
 	function submitForm(){
-		/* Ajax call to submit form */
+		/* Sorğu /api/contact funksiyasına gedir, o da Brevo ilə e-poçta göndərir */
+		var $btn = $contactform.find('button[type="submit"]');
+		var data = {
+			fname: $contactform.find('[name="fname"]').val(),
+			lname: $contactform.find('[name="lname"]').val(),
+			email: $contactform.find('[name="email"]').val(),
+			phone: $contactform.find('[name="phone"]').val(),
+			message: $contactform.find('[name="message"]').val(),
+			website: $contactform.find('[name="website"]').val(),
+			page: window.location.pathname
+		};
+		$btn.prop('disabled', true);
 		$.ajax({
 			type: "POST",
-			url: "form-process.php",
-			data: $contactform.serialize(),
-			success : function(text){
-				if (text === "success"){
+			url: "/api/contact",
+			contentType: "application/json",
+			dataType: "json",
+			data: JSON.stringify(data),
+			success : function(res){
+				if (res && res.ok){
 					formSuccess();
 				} else {
-					submitMSG(false,text);
+					formError();
 				}
+			},
+			error: function(){
+				formError();
+			},
+			complete: function(){
+				$btn.prop('disabled', false);
 			}
 		});
 	}
 
 	function formSuccess(){
 		$contactform[0].reset();
-		submitMSG(true, "Message Sent Successfully!")
+		submitMSG(true, "Mesajınız göndərildi. Tezliklə sizinlə əlaqə saxlayacağıq.");
+	}
+
+	function formError(){
+		submitMSG(false, "Mesaj göndərilmədi. Zəhmət olmasa WhatsApp-dan yazın: +994 10 451 63 73");
 	}
 
 	function submitMSG(valid, msg){

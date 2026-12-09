@@ -4874,8 +4874,101 @@ header.main-header .header-sticky.active {
 }
 
 @media only screen and (max-width: 991px) {
+  /* Mobil header yığcam olsun: header cəmi 70px (nav 69px + 1px xətt) */
   .navbar {
-    padding: 20px 0;
+    height: 69px;
+    padding: 0;
+  }
+
+  .navbar-brand img {
+    width: 80px;
+  }
+
+  .slicknav_btn {
+    position: relative;
+    z-index: 2;
+    width: 36px;
+    height: 36px;
+  }
+
+  .lang-dropdown-btn {
+    height: 36px;
+  }
+
+  /* Burger menyu: sağdan sola açılan panel */
+  header.main-header .header-sticky.active {
+    /* transform olsa, içindəki position:fixed panel viewport-a görə yox, header-ə görə yerləşər */
+    transform: none;
+  }
+
+  .slicknav_menu {
+    position: static;
+    width: auto;
+    background: transparent;
+  }
+
+  .slicknav_nav {
+    display: block !important;
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+    width: min(82vw, 320px);
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 84px 0 24px !important;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: var(--accent-color);
+    box-shadow: -12px 0 40px rgba(0, 0, 0, 0.3);
+    transform: translateX(100%);
+    visibility: hidden;
+    transition: transform 0.3s ease, visibility 0s linear 0.3s;
+  }
+
+  html.mobile-menu-open .slicknav_nav {
+    transform: none;
+    visibility: visible;
+    transition: transform 0.3s ease;
+  }
+
+  .slicknav_nav li {
+    border-bottom: 1px solid rgba(22, 22, 22, 0.08);
+  }
+
+  .slicknav_nav li a {
+    padding: 16px 24px;
+  }
+
+  .slicknav_backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    background: rgba(0, 0, 0, 0.55);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0s linear 0.3s;
+  }
+
+  html.mobile-menu-open .slicknav_backdrop {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.3s ease;
+  }
+
+  html.mobile-menu-open,
+  html.mobile-menu-open body {
+    overflow: hidden;
+  }
+
+  /* Açıq menyuda burger ağ düymə olur, dil seçimi panelin altında qalır */
+  html.mobile-menu-open .slicknav_btn {
+    background: #fff;
+  }
+
+  html.mobile-menu-open .language-switcher {
+    z-index: 0;
   }
 
   .main-menu ul li.highlighted-menu {
@@ -4937,7 +5030,7 @@ header.main-header .header-sticky.active {
 
   .hero {
     padding: 130px 0 50px;
-    margin-top: -81px;
+    margin-top: -70px;
   }
 
   .hero .hero-bg-video video {
