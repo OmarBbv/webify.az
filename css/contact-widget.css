@@ -589,3 +589,47 @@ textarea.wfy-input {
     transition: none;
   }
 }
+
+/* ---------- Nömrə bildirişi (kompüterdə tel: işləməyəndə) ---------- */
+.wfy-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  z-index: 2100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 12px 20px;
+  border-radius: 14px;
+  background: var(--wfy-dark);
+  color: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  font-family: var(--default-font, 'Montserrat', sans-serif);
+  opacity: 0;
+  transform: translate(-50%, 12px);
+  transition: opacity 0.25s, transform 0.25s;
+  pointer-events: none;
+}
+
+.wfy-toast.is-open {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+.wfy-toast-label {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 12px;
+}
+
+.wfy-toast-number {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 767.98px) {
+  .wfy-toast {
+    bottom: calc(var(--wfy-bar-h) + env(safe-area-inset-bottom) + 16px);
+  }
+}

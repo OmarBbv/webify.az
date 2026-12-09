@@ -38,6 +38,8 @@
                        
                       
                      
+                         
+                        
    
 
   const COPY                     = {
@@ -65,6 +67,8 @@
       nudgeTitle: 'Sualınız var?',
       nudgeText: 'Nömrənizi yazın, sizə zəng edək.',
       nudgeCta: 'Zəng sifariş et',
+      numberCopied: 'Nömrə köçürüldü',
+      numberShown: 'Zəng üçün nömrə',
     },
     en: {
       dockCallback: 'Request a call',
@@ -90,6 +94,8 @@
       nudgeTitle: 'Have a question?',
       nudgeText: 'Leave your number and we will call you.',
       nudgeCta: 'Request a call',
+      numberCopied: 'Number copied',
+      numberShown: 'Call us at',
     },
     ru: {
       dockCallback: 'Закажите звонок',
@@ -115,11 +121,15 @@
       nudgeTitle: 'Есть вопросы?',
       nudgeText: 'Оставьте номер, и мы вам перезвоним.',
       nudgeCta: 'Заказать звонок',
+      numberCopied: 'Номер скопирован',
+      numberShown: 'Позвоните нам',
     },
   };
 
   const CONFIG = {
     phoneHref: 'tel:+994104516373',
+    phoneLabel: '+994 10 451 63 73',
+    toastMs: 4500,
     whatsappHref: 'https://wa.me/994104516373',
     whatsappIcon: 'https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/whatsapp.svg',
     endpoint: '/api/contact',
@@ -246,12 +256,65 @@
     }
   }
 
+  /**
+   * `tel:` linki telefonda dialer açır, amma kompüterdə (zəng edəcək tətbiq yoxdur) heç nə etmir və
+   * düymə "sınıq" görünür. Zəng edə bilməyən cihazda klikdə nömrəni göstərib panoya köçürürük.
+   */
+  class CallLinks {
+                     i18n            ;
+            toast                     = null;
+            toastTimer = 0;
+
+    constructor(i18n            ) {
+      this.i18n = i18n;
+    }
+
+    bind(anchor                   )       {
+      anchor.addEventListener('click', (event) => {
+        if (this.canDial()) return;
+        event.preventDefault();
+        void this.showNumber();
+      });
+    }
+
+            canDial()          {
+      return /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) || window.matchMedia('(any-pointer: coarse)').matches;
+    }
+
+            async copy()                   {
+      try {
+        await navigator.clipboard.writeText(CONFIG.phoneLabel);
+        return true;
+      } catch {
+        return false;
+      }
+    }
+
+            async showNumber()                {
+      const copied = await this.copy();
+      const c = this.i18n.copy;
+      this.toast?.remove();
+      window.clearTimeout(this.toastTimer);
+      const toast = el('div', 'wfy-toast', { role: 'status' });
+      toast.appendChild(el('span', 'wfy-toast-label')).textContent = copied ? c.numberCopied : c.numberShown;
+      toast.appendChild(el('strong', 'wfy-toast-number')).textContent = CONFIG.phoneLabel;
+      document.body.appendChild(toast);
+      this.toast = toast;
+      window.requestAnimationFrame(() => toast.classList.add('is-open'));
+      this.toastTimer = window.setTimeout(() => {
+        toast.classList.remove('is-open');
+        window.setTimeout(() => toast.remove(), 260);
+      }, CONFIG.toastMs);
+    }
+  }
+
   /** "Sizə zəng edək" pəncərəsi: mobildə aşağıdan çıxan sheet, masaüstündə mərkəzdə kart. */
   class CallbackSheet {
                      i18n            ;
                      api          ;
                      storage             ;
                      onOpen            ;
+                     calls           ;
 
             overlay                        = null;
             sheet                        = null;
@@ -263,10 +326,11 @@
             closeTimer = 0;
                      keydownHandler = (event               )       => this.onKeydown(event);
 
-    constructor(i18n            , api          , storage             , onOpen            ) {
+    constructor(i18n            , api          , storage             , calls           , onOpen            ) {
       this.i18n = i18n;
       this.api = api;
       this.storage = storage;
+      this.calls = calls;
       this.onOpen = onOpen;
       i18n.subscribe(() => this.applyCopy());
     }
@@ -359,6 +423,7 @@
       const altCall = el('a', 'wfy-alt-btn', { href: CONFIG.phoneHref });
       altCall.innerHTML = ICON_PHONE;
       altCall.appendChild(el('span', 'wfy-alt-call'));
+      this.calls.bind(altCall);
       const altWa = el('a', 'wfy-alt-btn wfy-alt-wa', { href: CONFIG.whatsappHref, target: '_blank', rel: 'noopener' });
       altWa.appendChild(el('span', 'wfy-alt-wa-text'));
       alt.append(altCall, altWa);
@@ -534,11 +599,13 @@
   class ContactDock {
                      i18n            ;
                      sheet               ;
+                     calls           ;
                      root                = [];
 
-    constructor(i18n            , sheet               ) {
+    constructor(i18n            , sheet               , calls           ) {
       this.i18n = i18n;
       this.sheet = sheet;
+      this.calls = calls;
       i18n.subscribe(() => this.applyCopy());
     }
 
@@ -551,6 +618,7 @@
 
       const call = el('a', 'wfy-fab wfy-fab-call', { href: CONFIG.phoneHref });
       call.innerHTML = ICON_PHONE;
+      this.calls.bind(call);
 
       const wa = this.adoptWhatsapp();
       dock.append(pill, call, wa);
@@ -559,6 +627,7 @@
       const barCall = el('a', 'wfy-bar-btn', { href: CONFIG.phoneHref });
       barCall.innerHTML = ICON_PHONE;
       barCall.appendChild(el('span', 'wfy-bar-call'));
+      this.calls.bind(barCall);
       const barWa = el('a', 'wfy-bar-btn wfy-bar-wa', { href: CONFIG.whatsappHref, target: '_blank', rel: 'noopener' });
       const waIcon = el('img', '', { src: CONFIG.whatsappIcon, alt: '', width: '22', height: '22', 'aria-hidden': 'true' });
       barWa.append(waIcon, el('span', 'wfy-bar-wa-text'));
@@ -690,7 +759,7 @@
       marker.__wfyContactWidget = true;
 
       const script = document.currentScript;
-      const styleHref = script instanceof HTMLScriptElement ? new URL('../css/contact-widget.css?v=1', script.src).href : '/css/contact-widget.css?v=1';
+      const styleHref = script instanceof HTMLScriptElement ? new URL('../css/contact-widget.css?v=2', script.src).href : '/css/contact-widget.css?v=1';
       const link = el('link', '', { rel: 'stylesheet', href: styleHref });
       document.head.appendChild(link);
 
@@ -698,9 +767,10 @@
         const i18n = new Translator();
         const storage = new SafeStorage();
         let nudge                       = null;
-        const sheet = new CallbackSheet(i18n, new FetchLeadApi(), storage, () => nudge?.hide());
+        const calls = new CallLinks(i18n);
+        const sheet = new CallbackSheet(i18n, new FetchLeadApi(), storage, calls, () => nudge?.hide());
         nudge = new CallbackNudge(i18n, sheet, storage);
-        new ContactDock(i18n, sheet).mount();
+        new ContactDock(i18n, sheet, calls).mount();
         nudge.schedule();
       };
       // Stil gəlməmiş düymələr çılpaq görünməsin
