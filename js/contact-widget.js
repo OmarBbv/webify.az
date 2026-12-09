@@ -612,16 +612,13 @@
     mount()       {
       const dock = el('div', 'wfy-dock', { role: 'group' });
       const pill = el('button', 'wfy-pill', { type: 'button' });
-      pill.innerHTML = ICON_PHONE;
+      pill.innerHTML = `<span class="wfy-pill-icon">${ICON_PHONE}</span>`;
       pill.appendChild(el('span', 'wfy-pill-text'));
       pill.addEventListener('click', () => this.sheet.open(pill));
 
-      const call = el('a', 'wfy-fab wfy-fab-call', { href: CONFIG.phoneHref });
-      call.innerHTML = ICON_PHONE;
-      this.calls.bind(call);
-
+      // Masaüstündə tel: işləmir, ona görə burada ayrıca "Zəng et" düyməsi yoxdur: pill zəng sifarişidir.
       const wa = this.adoptWhatsapp();
-      dock.append(pill, call, wa);
+      dock.append(pill, wa);
 
       const bar = el('nav', 'wfy-bar');
       const barCall = el('a', 'wfy-bar-btn', { href: CONFIG.phoneHref });
@@ -669,7 +666,6 @@
       set('.wfy-bar-wa-text', c.whatsapp);
       set('.wfy-bar-msg', c.writeUs);
       this.root.forEach((node) => node.setAttribute('aria-label', c.group));
-      document.querySelector('.wfy-fab-call')?.setAttribute('aria-label', c.call);
       document.querySelector('.wfy-fab-wa')?.setAttribute('aria-label', c.whatsapp);
     }
   }
@@ -759,7 +755,7 @@
       marker.__wfyContactWidget = true;
 
       const script = document.currentScript;
-      const styleHref = script instanceof HTMLScriptElement ? new URL('../css/contact-widget.css?v=2', script.src).href : '/css/contact-widget.css?v=1';
+      const styleHref = script instanceof HTMLScriptElement ? new URL('../css/contact-widget.css?v=3', script.src).href : '/css/contact-widget.css?v=1';
       const link = el('link', '', { rel: 'stylesheet', href: styleHref });
       document.head.appendChild(link);
 
