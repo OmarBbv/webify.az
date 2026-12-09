@@ -2,6 +2,14 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-12-09
+**Sıra** (Search Console, son gün 2026-12-08): 7g 13 klik (əvvəl 8), 415 göstərilmə (299), orta mövqe 9.0 (18.5). sayt sifarişi 5.5 (↑ 7g əvvəl 13), sayt sifarisi 7.0, sayt yaratmaq 8.0 (41 göstərilmə), sayt hazirlanmasi 11.0 (↑), sayt hazırlanması 17.0, saytlarin hazirlanmasi 27. Zəif: seo xidməti (o gün göstərilmə yox, 7g 13.6), onlayn mağaza hazırlanması 7g 13.1. Yeni: çoxdilli/iki dilli sayt hazırlanması, saytın bərpası, сделаю сайт на заказ.
+**Edildi:**
+- 3cbe06c: /korporativ-sayt-a 2 FAQ (çoxdilli/iki dilli sayt, korporativ sayt sifarişi necə başlayır; JSON-LD ilə, /bloq/coxdilli-sayt-nece-hazirlanir linki). /bloq/google-business-profile-nece-acilir metaTitle uzun idi (~68), "Google Biznes Profil Necə Açılır: Addım-addım | Webify"-ə qısaldıldı (mövqe ~8.5, 34 göstərilmə, 0 klik; CTR üçün). seo-check: 0 xəta, 1 xəbərdarlıq (404.html).
+- Çərşənbə olsa da yeni yazı yazılmadı: yeni informativ sorğular (saytın bərpası, çoxdilli sayt) mövcud yazılarla əhatə olunub, tələb 1–3 göstərilmə. Namizəd səhifə seçimi: son 7 gündə /sayt-hazirlanmasi, /sayt-nece-yaradilir, /sayt-sifarisi, /onlayn-magaza-yaradilmasi, /seo-xidmeti (12-03, sabah açılır), /mobil-tetbiq-hazirlanmasi gücləndirilmişdi; qalan data olan səhifə /korporativ-sayt idi.
+**Rəqiblər:** "korporativ sayt Bakı": one.az, saytlarin-hazirlanmasi.az, creativegroup.az (2–4 həftə), gamidov.com, codefly.az (800 ₼-dən, 4–8 həftə), mibs.az, advertol.az (1000–5000 AZN bələdçi), sociallab.az. "çoxdilli sayt": emblem.az və godigital.az xüsusi çoxdilli/tərcümə xidmət səhifələri (az/en/ru qovluqları, hreflang, hər dil ayrıca idarə). Namizəd: /korporativ-sayt-da çoxdilli versiya üçün ayrıca bölmə.
+**Növbəti addım:** Cümə: yazı üçün tələb yoxlanışı (zəifdirsə 3b); /seo-xidmeti (12-10-dan seçilə bilər, 28g orta ~17.5–27) və ya /sayt-qiymetleri; "saytın yenilənməsi" mövqeyini izləmək; /korporativ-sayt-da çoxdilli bölmə.
+
 ## 2026-12-08
 **Sıra** (Search Console, son gün 2026-12-07): 7g 13 klik (əvvəl 8), 429 göstərilmə (247), orta mövqe 11.5 (22.3). sayt sifarisi 2.0 (/sayt-hazirlanmasi, o gün; 7g 4.1), sayt hazirlanmasi 5.5 (7g 6.7, 28g 22.3 ↑), sayt hazırlanması 16.0 (28g 34.3 ↑), sayt yaratmaq 7.5 (7g 8.1, 43 göstərilmə), onlayn magaza 8.0, seo xidməti 7g 13.8 (o gün göstərilmə yox). Zəif: saytların hazırlanması 7g 33, onlayn mağaza hazırlanması 7g 13.1 / 28g 25.5, sayt sifarişi 7g 13. Fürsətlər: saytın yenilənməsi 28.2 (28 göstərilmə).
 **Edildi:**
