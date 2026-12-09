@@ -1,0 +1,113 @@
+{
+  "slug": "coxdilli-sayt-nece-hazirlanir",
+  "title": "Çoxdilli sayt necə hazırlanır: Azərbaycan, rus və ingilis dilində",
+  "h1": "<span>Çoxdilli</span> sayt necə hazırlanır?",
+  "metaTitle": "Çoxdilli Sayt Necə Hazırlanır? Bələdçi | Webify",
+  "description": "Sayt üçün neçə dil lazımdır? Çoxdilli saytın quruluşu, URL və hreflang, tərcümə, SEO və ən çox buraxılan səhvlər barədə praktik bələdçi.",
+  "date": "2026-11-29",
+  "cta": "Çoxdilli sayt planlayırsınız?",
+  "sections": [
+    {
+      "paras": [
+        "Azərbaycanda biznesin müştəri bazası çox vaxt qarışıq olur: bir hissə Azərbaycan dilində axtarır, bir hissə rus dilində, turizm və ixrac ilə bağlı sahələrdə isə ingilis dili də lazım gəlir. Bu halda tək dilli sayt potensial müştərinin bir hissəsini ilk səhifədə itirir.",
+        "Amma çoxdilli sayt sadəcə mətnin tərcüməsi deyil. Yanlış qurulsa, Google səhifələri qarışdırır, istifadəçi səhv dildə açılan səhifəyə düşür, saytın idarəsi isə iki dəfə çətinləşir. Bu yazıda qərarı necə verməyi və düzgün qurmağı izah edirik."
+      ]
+    },
+    {
+      "h2": "Sizə həqiqətən neçə dil lazımdır?",
+      "paras": [
+        "Dil əlavə etməzdən əvvəl sadə suala cavab verin: bu dildə danışan müştəri sizə pul qazandırırmı? Rus dilində sorğu verən müştəriniz varsa, rus versiyası əlavə dəyər yaradır. Heç bir müştəriniz yoxdursa, boş bir versiya saytı yalnız ağırlaşdırır.",
+        "Üç dil açıb hamısını yarımçıq saxlamaqdansa, iki dili tam və keyfiyyətli işlətmək daha yaxşıdır. Yarımçıq tərcümə olunmuş səhifə etibarı azaldır."
+      ],
+      "list": [
+        "Yerli xidmət biznesi (klinika, salon, avtoservis): adətən Azərbaycan və rus dili.",
+        "Turizm, hotel, tur agentliyi: Azərbaycan, ingilis və çox vaxt rus dili.",
+        "İxrac və B2B: ingilis dili və hədəf bazarın dili.",
+        "Yalnız yerli alıcıya satan onlayn mağaza: əvvəlcə bir dil, sonra tələbata görə ikinci dil."
+      ]
+    },
+    {
+      "h2": "Quruluş: hər dilə ayrı URL",
+      "paras": [
+        "SEO baxımından ən təhlükəsiz yol hər dilin öz ünvanı olmasıdır. Məsələn, Azərbaycan versiyası əsas ünvanda, rus versiyası <strong>/ru</strong> altında yerləşə bilər. Bu zaman hər səhifənin Google-da öz yeri olur və ayrı-ayrı sorğularda görünə bilir.",
+        "Eyni ünvanda brauzer dilinə görə məzmunu dəyişən sistemlərdən çəkinin. Google belə səhifənin yalnız bir variantını görə bilir, digər dildəki məzmun isə axtarışda ümumiyyətlə çıxmaya bilər."
+      ]
+    },
+    {
+      "h2": "hreflang və canonical: Google-a dilləri izah edin",
+      "paras": [
+        "Hər səhifənin başqa dildəki qarşılığı olduqda, səhifənin başlığında <strong>hreflang</strong> teqləri ilə bunu Google-a bildirmək lazımdır. Beləliklə Google rus dilində axtaran istifadəçiyə rus səhifəni, azərbaycanca axtarana isə Azərbaycan səhifəni göstərir.",
+        "Qaydalar sadədir, amma tez-tez pozulur:"
+      ],
+      "list": [
+        "Hər cüt qarşılıqlı olmalıdır: A səhifəsi B-yə, B də A-ya istinad etməlidir.",
+        "Hər səhifə öz canonical ünvanını göstərməlidir, başqa dilin səhifəsini yox.",
+        "Yalnız qarşılığı olan səhifələr cütləşdirilir. Tərcümə olunmamış səhifə üçün saxta cüt yaratmayın.",
+        "Dil kodu düzgün yazılmalıdır: az, ru, en."
+      ]
+    },
+    {
+      "h2": "Tərcümə yox, lokalizasiya",
+      "paras": [
+        "Maşın tərcüməsi ilə hazırlanmış səhifə dərhal hiss olunur: qəliblənmiş cümlələr, yanlış terminlər, qeyri-təbii ton. Xidmət saytında bu, birbaşa etibara təsir edir.",
+        "Rus versiyasını sadəcə Azərbaycan mətninin tərcüməsi kimi yazmayın. O dildə insanların necə axtardığına baxın: məsələn, «создание сайтов Баку» kimi sorğular Azərbaycan dilindəki «sayt hazırlanması» sorğusunun hərfi tərcüməsi deyil, ayrı axtarış vərdişidir. Başlıq və təsvirlər də ona görə yazılmalıdır.",
+        "Qiymət, valyuta, telefon formatı və iş qaydaları da hər dildə eyni və aktual qalmalıdır. Bir versiyada qiymət yenilənib, digərində köhnə qalırsa, müştəri bunu görəcək."
+      ]
+    },
+    {
+      "h2": "Dil seçimi və istifadəçi təcrübəsi",
+      "list": [
+        "Dil dəyişdirici hər səhifədə görünməlidir, adətən başlıqda.",
+        "Dili dəyişəndə istifadəçi ana səhifəyə yox, həmin səhifənin başqa dildəki qarşılığına keçməlidir.",
+        "Dil adları o dilin özündə yazılsın: Azərbaycan, Русский, English.",
+        "Kontakt forması, düymələr, xəta mesajları və təşəkkür səhifəsi də tərcümə olunmalıdır. Bu hissələr çox vaxt unudulur."
+      ]
+    },
+    {
+      "h2": "Ən çox buraxılan səhvlər",
+      "list": [
+        "Mətnin yalnız bir hissəsini tərcümə edib qalanını orijinal dildə saxlamaq.",
+        "Hreflang olmadan eyni məzmunu bir neçə ünvanda yerləşdirmək.",
+        "Sitemap-a yalnız bir dilin səhifələrini daxil etmək.",
+        "Şəkillərin üzərindəki mətni tərcümə etməmək.",
+        "Əsas dildə yenilik edib digər dili köhnə saxlamaq."
+      ]
+    },
+    {
+      "h2": "Çoxdilli saytın idarəsi",
+      "paras": [
+        "Hər yeni səhifə ən azı iki dəfə işə çevrilir: yazmaq və tərcümə etmək. Bunu əvvəldən planlaşdırın: kim yeniləyəcək, dəyişiklik hansı müddətdə digər dilə köçürüləcək.",
+        "Bəzi sahibkarlar ilk mərhələdə yalnız əsas xidmət səhifələrini ikinci dildə açır, bloq və köməkçi məzmunu isə sonraya saxlayır. Bu, məntiqli yanaşmadır: əvvəlcə pul gətirən səhifələr, sonra qalanı."
+      ]
+    },
+    {
+      "h2": "Başlamaq üçün qısa plan",
+      "paras": [
+        "Əvvəlcə hədəf auditoriyanı və dilləri müəyyən edin, sonra səhifə strukturunu hər dil üçün eyni qurun. Daha sonra mətnləri yerli oxucuya uyğun yazdırın, hreflang və sitemap-ı düzgün qurun və yayımdan sonra Google Search Console-da hər dilin göstəricilərini ayrıca izləyin.",
+        "Sayt sifariş etməyi düşünürsünüzsə, çoxdilli versiyanın ehtiyac olduğunu əvvəlcədən deyin: bu, sonradan sayta dil əlavə etməkdən daha rahat və ucuz başa gəlir. Prosesimiz və müddətlər barədə <a href=\"/sayt-sifarisi\">sayt sifarişi</a> səhifəsində ətraflı məlumat var. Bir neçə bölməsi olan şirkət saytı üçün <a href=\"/korporativ-sayt\">korporativ sayt</a> xidmətimizə, turizm sahəsi üçün isə <a href=\"/turizm-sayti-sifarisi\">turizm saytı</a> səhifəsinə baxa bilərsiniz. Axtarışda görünmək üçün texniki tərəfin əhəmiyyətini <a href=\"/bloq/seo-nedir\">SEO nədir</a> yazısında izah etmişik."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Çoxdilli sayt SEO üçün yaxşıdırmı?",
+      "a": "Düzgün qurulduqda bəli: hər dil öz sorğularında görünə bilir. Bunun üçün hər dilə ayrı ünvan, hreflang və keyfiyyətli tərcümə lazımdır."
+    },
+    {
+      "q": "Maşın tərcüməsi ilə kifayətlənmək olarmı?",
+      "a": "Tövsiyə etmirik. Xidmət saytlarında qeyri-təbii mətn etibarı azaldır. Maşın tərcüməsini ancaq qaralama kimi istifadə edib, sonra təbii dildə redaktə etdirmək daha yaxşıdır."
+    },
+    {
+      "q": "Sonradan sayta ikinci dil əlavə etmək olarmı?",
+      "a": "Bəli, amma saytın quruluşu buna əvvəldən hazır olarsa, iş daha rahat gedir. Ona görə sifariş mərhələsində bu planı bildirmək məsləhətdir."
+    },
+    {
+      "q": "Bütün səhifələri tərcümə etmək məcburidirmi?",
+      "a": "Xeyr. Əvvəlcə əsas xidmət və əlaqə səhifələrini tərcümə edin, qalanını mərhələ-mərhələ əlavə edin. Əsas odur ki, tərcümə olunmayan səhifə üçün saxta dil cütü yaradılmasın."
+    }
+  ],
+  "service": {
+    "url": "/sayt-hazirlanmasi",
+    "text": "Sayt hazırlanması xidmətimiz"
+  }
+}

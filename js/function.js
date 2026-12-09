@@ -26,7 +26,7 @@
 			setHeaderHeight();
 			var headerHeight = $('header .header-sticky').outerHeight()
 			$("header .header-sticky").toggleClass("hide", (fromTop > headerHeight + 100));
-			$("header .header-sticky").toggleClass("active", (fromTop > 600));
+			$("header .header-sticky").toggleClass("active", (fromTop > headerHeight)); /* header öz hündürlüyü qədər sürüşən kimi yuxarıda bərkisin */
 		});
 	}	
 	
@@ -35,6 +35,8 @@
 		label : '',
 		prependTo : '.responsive-menu'
 	});
+	/* Mobil menyu düyməsinin mətni yoxdur: ekran oxuyucuları və Lighthouse üçün ad veririk */
+	$('.slicknav_btn').attr('aria-label', document.documentElement.lang === 'ru' ? 'Меню' : 'Menyu');
 
 	if($("a[href='#top']").length){
 		$(document).on("click", "a[href='#top']", function() {

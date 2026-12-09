@@ -17,18 +17,16 @@
     <link rel="manifest" href="/images/site.webmanifest" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" media="print" onload="this.media='all'" />
     <link href="/css/bootstrap.min.css" rel="stylesheet" media="screen" />
-    <link href="/css/slicknav.min.css" rel="stylesheet" />
-    <link rel="stylesheet" href="/css/swiper-bundle.min.css" />
-    <link href="/css/all.min.css" rel="stylesheet" media="screen" />
-    <link href="/css/animate.css" rel="stylesheet" />
-    <link rel="stylesheet" href="/css/magnific-popup.css" />
-    <link rel="stylesheet" href="/css/mousecursor.css" />
-    <link href="/css/custom.css?v=2" rel="stylesheet" media="screen" />
+    <link rel="stylesheet" href="/css/slicknav.min.css" media="print" onload="this.media='all'" />
+    <link rel="stylesheet" href="/css/swiper-bundle.min.css" media="print" onload="this.media='all'" />
+    <link rel="stylesheet" href="/css/all.min.css" media="print" onload="this.media='all'" />
+    <link rel="stylesheet" href="/css/animate.css" media="print" onload="this.media='all'" />
+    <link rel="stylesheet" href="/css/magnific-popup.css" media="print" onload="this.media='all'" />
+    <link rel="stylesheet" href="/css/mousecursor.css" media="print" onload="this.media='all'" />
+    <noscript id="async-css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" /><link rel="stylesheet" href="/css/slicknav.min.css" /><link rel="stylesheet" href="/css/swiper-bundle.min.css" /><link rel="stylesheet" href="/css/all.min.css" /><link rel="stylesheet" href="/css/animate.css" /><link rel="stylesheet" href="/css/magnific-popup.css" /><link rel="stylesheet" href="/css/mousecursor.css" /></noscript>
+    <link href="/css/custom.css?v=5" rel="stylesheet" media="screen" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Webify" />
     <meta property="og:locale" content="az_AZ" />
@@ -71,6 +69,48 @@
           "@id": "https://www.webify.az/#organization"
         },
         "blogPost": [
+          {
+            "@type": "BlogPosting",
+            "headline": "Sayt nədir? Veb saytın növləri və biznes üçün hansının lazım olduğu",
+            "url": "https://www.webify.az/bloq/sayt-nedir-saytin-novleri",
+            "datePublished": "2026-12-04"
+          },
+          {
+            "@type": "BlogPosting",
+            "headline": "Shopify, WooCommerce və ya fərdi mağaza: hansını seçməli?",
+            "url": "https://www.webify.az/bloq/shopify-woocommerce-ferdi-magaza",
+            "datePublished": "2026-12-02"
+          },
+          {
+            "@type": "BlogPosting",
+            "headline": "Yedəkləmə nədir? Sayt üçün yedək nüsxə (backup) necə qurulur",
+            "url": "https://www.webify.az/bloq/sayt-yedekleme-nedir",
+            "datePublished": "2026-11-30"
+          },
+          {
+            "@type": "BlogPosting",
+            "headline": "Çoxdilli sayt necə hazırlanır: Azərbaycan, rus və ingilis dilində",
+            "url": "https://www.webify.az/bloq/coxdilli-sayt-nece-hazirlanir",
+            "datePublished": "2026-11-29"
+          },
+          {
+            "@type": "BlogPosting",
+            "headline": "Hüquq firması və vəkil üçün sayt: etibarı necə qurmaq olar?",
+            "url": "https://www.webify.az/bloq/huquq-firmasi-ve-vekil-ucun-sayt",
+            "datePublished": "2026-11-27"
+          },
+          {
+            "@type": "BlogPosting",
+            "headline": "Salon və gözəllik mərkəzi üçün sayt: müştərini necə gətirir?",
+            "url": "https://www.webify.az/bloq/salon-ve-gozellik-merkezi-ucun-sayt",
+            "datePublished": "2026-11-26"
+          },
+          {
+            "@type": "BlogPosting",
+            "headline": "Saytın texniki dəstəyi: nələri əhatə etməlidir və niyə lazımdır?",
+            "url": "https://www.webify.az/bloq/saytin-texniki-desteyi",
+            "datePublished": "2026-11-25"
+          },
           {
             "@type": "BlogPosting",
             "headline": "Azərbaycanda onlayn satışa necə başlamalı?",
@@ -241,7 +281,7 @@
       @media (max-width: 991px) { .seo-landing { padding: 60px 0; } .seo-landing-text h2 { font-size: 24px; } }
     </style>
   </head>
-  <body>
+  <body class="active-sticky-header">
     <a
       href="https://wa.me/994104516373"
       target="_blank"
@@ -258,7 +298,7 @@
     <div class="preloader">
       <div class="loading-container">
         <div class="loading"></div>
-        <div id="loading-icon"><img src="/images/logo.svg" alt="" /></div>
+        <div id="loading-icon"><img src="/images/logo.svg" alt="Webify" width="354" height="229" fetchpriority="high" /></div>
       </div>
     </div>
     <!-- Preloader End -->
@@ -270,7 +310,7 @@
           <div class="container">
             <!-- Logo Start -->
             <a class="navbar-brand" href="/">
-              <img src="/images/logo.svg" alt="Webify – sayt yaradılması" />
+              <img src="/images/logo.svg" alt="Webify – sayt yaradılması" width="354" height="229" />
             </a>
 
             <!-- Logo End -->
@@ -411,6 +451,55 @@
           </div>
         </div>
         <div class="row seo-landing-cards">
+          <div class="col-lg-4 col-md-6">
+            <a class="post-card wow fadeInUp" href="/bloq/sayt-nedir-saytin-novleri">
+              <h3>Sayt nədir? Veb saytın növləri və biznes üçün hansının lazım olduğu</h3>
+              <p>Sayt nədir, veb sayt necə işləyir və hansı növləri var? Tanıtım saytı, onlayn mağaza, landing page və bloq arasında biznesiniz üçün düzgün seçim.</p>
+              <p class="post-meta">4 dekabr 2026</p>
+            </a>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <a class="post-card wow fadeInUp" href="/bloq/shopify-woocommerce-ferdi-magaza">
+              <h3>Shopify, WooCommerce və ya fərdi mağaza: hansını seçməli?</h3>
+              <p>Shopify, WooCommerce və fərdi onlayn mağazanın müqayisəsi: xərc, yerli ödəniş və çatdırılma, çeviklik və SEO. Hansı yol sizin üçün uyğundur?</p>
+              <p class="post-meta">2 dekabr 2026</p>
+            </a>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <a class="post-card wow fadeInUp" href="/bloq/sayt-yedekleme-nedir">
+              <h3>Yedəkləmə nədir? Sayt üçün yedək nüsxə (backup) necə qurulur</h3>
+              <p>Yedəkləmə nədir, saytın yedək nüsxəsi nədən ibarət olmalıdır, nə qədər tez-tez alınmalı və harada saxlanmalıdır? 3-2-1 qaydası və bərpa yoxlaması.</p>
+              <p class="post-meta">30 noyabr 2026</p>
+            </a>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <a class="post-card wow fadeInUp" href="/bloq/coxdilli-sayt-nece-hazirlanir">
+              <h3>Çoxdilli sayt necə hazırlanır: Azərbaycan, rus və ingilis dilində</h3>
+              <p>Sayt üçün neçə dil lazımdır? Çoxdilli saytın quruluşu, URL və hreflang, tərcümə, SEO və ən çox buraxılan səhvlər barədə praktik bələdçi.</p>
+              <p class="post-meta">29 noyabr 2026</p>
+            </a>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <a class="post-card wow fadeInUp" href="/bloq/huquq-firmasi-ve-vekil-ucun-sayt">
+              <h3>Hüquq firması və vəkil üçün sayt: etibarı necə qurmaq olar?</h3>
+              <p>Hüquq firması və vəkil saytında hansı səhifələr olmalıdır: təcrübə sahələri, komanda, konsultasiya sorğusu, etika qaydaları və Google-da görünmək.</p>
+              <p class="post-meta">27 noyabr 2026</p>
+            </a>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <a class="post-card wow fadeInUp" href="/bloq/salon-ve-gozellik-merkezi-ucun-sayt">
+              <h3>Salon və gözəllik mərkəzi üçün sayt: müştərini necə gətirir?</h3>
+              <p>Gözəllik salonu saytında hansı bölmələr olmalıdır: xidmət siyahısı, qiymətlər, işlər qalereyası, onlayn yazılma və Google xəritəsində görünmək.</p>
+              <p class="post-meta">26 noyabr 2026</p>
+            </a>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <a class="post-card wow fadeInUp" href="/bloq/saytin-texniki-desteyi">
+              <h3>Saytın texniki dəstəyi: nələri əhatə etməlidir və niyə lazımdır?</h3>
+              <p>Sayt təhvil verildikdən sonra nə baş verir? Texniki dəstəyin əhatəsi, yeniləmə, yedəkləmə, monitorinq və müqavilədə yazılmalı məqamlar.</p>
+              <p class="post-meta">25 noyabr 2026</p>
+            </a>
+          </div>
           <div class="col-lg-4 col-md-6">
             <a class="post-card wow fadeInUp" href="/bloq/azerbaycanda-onlayn-satisa-baslamaq">
               <h3>Azərbaycanda onlayn satışa necə başlamalı?</h3>
@@ -614,7 +703,7 @@
                 <div class="about-footer">
                   <!-- Footer Logo Start -->
                   <div class="footer-logo">
-                    <img src="/images/logo.svg" alt="" />
+                    <img src="/images/logo.svg" alt="Webify" width="354" height="229" loading="lazy" decoding="async" />
                   </div>
                   <!-- Footer Logo End -->
 
@@ -694,6 +783,9 @@
                     <li><a href="/onlayn-magaza-yaradilmasi">Onlayn mağaza</a></li>
                     <li><a href="/mobil-tetbiq-hazirlanmasi">Mobil tətbiq</a></li>
                     <li><a href="/seo-xidmeti">SEO xidməti</a></li>
+                    <li><a href="/klinika-sayti">Klinika saytı</a></li>
+                    <li><a href="/dasinmaz-emlak-sayti">Daşınmaz əmlak saytı</a></li>
+                    <li><a href="/turizm-sayti-sifarisi">Turizm saytı</a></li>
                   </ul>
                 </div>
                 <!-- About Links End -->
@@ -804,6 +896,6 @@
     <!-- Main Custom js file -->
     <script src="/js/function.js?v=2"></script>
 
-    <script src="/js/translate_page.js?v=2"></script>
+    <script src="/js/translate_page.js?v=3"></script>
   </body>
 </html>

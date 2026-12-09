@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
     <meta name="description" content="Azərbaycanda onlayn satışa başlamaq üçün tam bələdçi. E-ticarət saytı necə açılır, ödəniş sistemləri, çatdırılma və onlayn biznesi qurmaq qaydaları." />
     <meta name="author" content="Webify" />
-    <title>Azərbaycanda Onlayn Satışa Necə Başlamalı? E-ticarət Bələdçisi | Webify</title>
+    <title>Azərbaycanda Onlayn Satışa Necə Başlamalı? | Webify</title>
     <link rel="canonical" href="https://www.webify.az/bloq/azerbaycanda-onlayn-satisa-baslamaq" />
     <link rel="icon" href="/images/favicon.ico?v=2" />
     <link rel="icon" type="image/png" href="/images/favicon-96x96.png?v=2" sizes="96x96" />
@@ -17,15 +17,16 @@
     <link rel="manifest" href="/images/site.webmanifest" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" media="print" onload="this.media='all'" />
     <link href="/css/bootstrap.min.css" rel="stylesheet" media="screen" />
-    <link href="/css/slicknav.min.css" rel="stylesheet" />
-    <link rel="stylesheet" href="/css/swiper-bundle.min.css" />
-    <link href="/css/all.min.css" rel="stylesheet" media="screen" />
-    <link href="/css/animate.css" rel="stylesheet" />
-    <link rel="stylesheet" href="/css/magnific-popup.css" />
-    <link rel="stylesheet" href="/css/mousecursor.css" />
-    <link href="/css/custom.css?v=2" rel="stylesheet" media="screen" />
+    <link rel="stylesheet" href="/css/slicknav.min.css" media="print" onload="this.media='all'" />
+    <link rel="stylesheet" href="/css/swiper-bundle.min.css" media="print" onload="this.media='all'" />
+    <link rel="stylesheet" href="/css/all.min.css" media="print" onload="this.media='all'" />
+    <link rel="stylesheet" href="/css/animate.css" media="print" onload="this.media='all'" />
+    <link rel="stylesheet" href="/css/magnific-popup.css" media="print" onload="this.media='all'" />
+    <link rel="stylesheet" href="/css/mousecursor.css" media="print" onload="this.media='all'" />
+    <noscript id="async-css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" /><link rel="stylesheet" href="/css/slicknav.min.css" /><link rel="stylesheet" href="/css/swiper-bundle.min.css" /><link rel="stylesheet" href="/css/all.min.css" /><link rel="stylesheet" href="/css/animate.css" /><link rel="stylesheet" href="/css/magnific-popup.css" /><link rel="stylesheet" href="/css/mousecursor.css" /></noscript>
+    <link href="/css/custom.css?v=5" rel="stylesheet" media="screen" />
     
     <!-- Open Graph Meta Tags -->
     <meta property="og:type" content="article" />
@@ -139,7 +140,7 @@
       @media (max-width: 991px) { .seo-landing { padding: 60px 0; } .seo-landing-text h2 { font-size: 24px; } }
     </style>
   </head>
-  <body>
+  <body class="active-sticky-header">
     <a href="https://wa.me/994104516373" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
       <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/whatsapp.svg" alt="WhatsApp" />
     </a>
@@ -148,7 +149,7 @@
     <div class="preloader">
       <div class="loading-container">
         <div class="loading"></div>
-        <div id="loading-icon"><img src="/images/logo.svg" alt="" /></div>
+        <div id="loading-icon"><img src="/images/logo.svg" alt="Webify" width="354" height="229" fetchpriority="high" /></div>
       </div>
     </div>
     <!-- Preloader End -->
@@ -160,7 +161,7 @@
           <div class="container">
             <!-- Logo Start -->
             <a class="navbar-brand" href="/">
-              <img src="/images/logo.svg" alt="Webify – sayt yaradılması" />
+              <img src="/images/logo.svg" alt="Webify – sayt yaradılması" width="354" height="229" />
             </a>
             <!-- Logo End -->
 
@@ -421,7 +422,7 @@
             <div class="row">
               <div class="col-lg-4">
                 <div class="about-footer">
-                  <div class="footer-logo"><img src="/images/logo.svg" alt="" /></div>
+                  <div class="footer-logo"><img src="/images/logo.svg" alt="Webify" width="354" height="229" loading="lazy" decoding="async" /></div>
                   <div class="about-footer-content">
                     <p>Bizimlə rəqəmsal dünyada uğura doğru irəliləyin. Kreativ və texnoloji həllərlə biznesinizi zirvəyə daşıyırıq.</p>
                   </div>
@@ -449,11 +450,16 @@
                 <div class="footer-links">
                   <h3>Xidmətlərimiz</h3>
                   <ul>
-                    <li><a href="/services">UI/UX Dizayn</a></li>
-                    <li><a href="/services">Qrafik Dizayn</a></li>
-                    <li><a href="/sayt-hazirlanmasi">Sayt yaradılması</a></li>
-                    <li><a href="/seo-xidmeti">SEO Xidmətləri</a></li>
-                    <li><a href="/services">Meta Reklamlar</a></li>
+                    <li><a href="/sayt-hazirlanmasi">Sayt hazırlanması</a></li>
+                    <li><a href="/sayt-sifarisi">Sayt sifarişi</a></li>
+                    <li><a href="/sayt-qiymetleri">Sayt qiymətləri</a></li>
+                    <li><a href="/korporativ-sayt">Korporativ sayt</a></li>
+                    <li><a href="/onlayn-magaza-yaradilmasi">Onlayn mağaza</a></li>
+                    <li><a href="/mobil-tetbiq-hazirlanmasi">Mobil tətbiq</a></li>
+                    <li><a href="/seo-xidmeti">SEO xidməti</a></li>
+                    <li><a href="/klinika-sayti">Klinika saytı</a></li>
+                    <li><a href="/dasinmaz-emlak-sayti">Daşınmaz əmlak saytı</a></li>
+                    <li><a href="/turizm-sayti-sifarisi">Turizm saytı</a></li>
                   </ul>
                 </div>
               </div>
@@ -511,6 +517,6 @@
     <script src="/js/jquery.mb.YTPlayer.min.js"></script>
     <script src="/js/wow.min.js"></script>
     <script src="/js/function.js?v=2"></script>
-    <script src="/js/translate_page.js?v=2"></script>
+    <script src="/js/translate_page.js?v=3"></script>
   </body>
 </html>

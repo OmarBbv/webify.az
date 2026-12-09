@@ -42,7 +42,7 @@
     {
       "h2": "Yedəkləmə: ən vacib addım",
       "paras": [
-        "Yedək olmasa, ən kiçik problem belə saytın itirilməsi demək ola bilər. Yedəkləmə qurarkən üç suala cavab verin: nə qədər tez-tez saxlanılır, harada saxlanılır və bərpası nə qədər çəkir?",
+        "Yedək olmasa, ən kiçik problem belə saytın itirilməsi demək ola bilər. Yedəkləmənin nədən ibarət olduğunu ayrıca <a href=\"/bloq/sayt-yedekleme-nedir\">yedəkləmə nədir</a> yazısında izah etmişik. Yedəkləmə qurarkən üç suala cavab verin: nə qədər tez-tez saxlanılır, harada saxlanılır və bərpası nə qədər çəkir?",
         "Yedəyin nüsxəsi saytın özündən başqa yerdə də olmalıdır. Ən azı ildə bir dəfə bərpanı sınayın: işləmədiyi məlum olan yedək, yedək sayılmır."
       ]
     },
@@ -50,7 +50,7 @@
       "h2": "Giriş məlumatları sizdə olsun",
       "paras": [
         "Domen, hostinq, sayt admini və e-poçt hesablarının girişləri sahibində olmalıdır. Bu, texniki deyil, təşkilati məsələdir və ən çox problem yaradan yerdir.",
-        "Giriş məlumatlarını parol menecerində saxlayın, WhatsApp yazışmasında yox."
+        "Giriş məlumatlarını parol menecerində saxlayın, WhatsApp yazışmasında yox. Yeniləmə və yedəkləmənin kim tərəfindən aparılacağını isə <a href=\"/bloq/saytin-texniki-desteyi\">saytın texniki dəstəyi</a> yazısında izah etmişik."
       ]
     },
     {

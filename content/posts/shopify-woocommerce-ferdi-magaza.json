@@ -1,0 +1,140 @@
+{
+  "slug": "shopify-woocommerce-ferdi-magaza",
+  "title": "Shopify, WooCommerce və ya fərdi mağaza: hansını seçməli?",
+  "h1": "<span>Shopify</span>, WooCommerce və ya fərdi mağaza",
+  "metaTitle": "Shopify, WooCommerce və ya Fərdi Mağaza | Webify",
+  "description": "Shopify, WooCommerce və fərdi onlayn mağazanın müqayisəsi: xərc, yerli ödəniş və çatdırılma, çeviklik və SEO. Hansı yol sizin üçün uyğundur?",
+  "date": "2026-12-02",
+  "cta": "Onlayn mağaza üçün platforma seçimində kömək lazımdır?",
+  "sections": [
+    {
+      "paras": [
+        "Onlayn mağaza açmaq istəyənlərin ilk sualı çox vaxt belə olur: Shopify, WooCommerce, yoxsa sıfırdan yazılan fərdi mağaza? Hər üç yol işləyir, amma fərqli biznes mərhələləri və büdcələr üçün uyğundur. Yanlış seçim sonradan məhsul bazasının köçürülməsi, yenidən dizayn və itirilmiş vaxt deməkdir.",
+        "Bu yazıda üç yolu praktik meyarlarla müqayisə edirik: ilkin xərc, aylıq xərc, çeviklik, yerli ödəniş və çatdırılma, SEO imkanları və komanda üçün idarəetmə rahatlığı. Məqsəd “ən yaxşı platforma”nı elan etmək deyil, sizin vəziyyətinizə uyğun olanı seçməyə kömək etməkdir."
+      ]
+    },
+    {
+      "h2": "Üç yolun qısa təsviri",
+      "paras": [
+        "Müqayisədən əvvəl hər variantın nə olduğunu aydınlaşdıraq."
+      ],
+      "list": [
+        "Shopify: hazır, abunə əsaslı e-ticarət platformasıdır. Hosting, təhlükəsizlik yeniləmələri və idarəetmə paneli platformanın tərəfindən təmin olunur, siz mağazanı qurub məhsul əlavə edirsiniz. Mağaza Shopify infrastrukturunda işləyir.",
+        "WooCommerce: WordPress üçün pulsuz əlavədir. Mağaza sizin hostinqdə işləyir, nəzarət sizdədir, amma yeniləmə, yedəkləmə və təhlükəsizlik də sizin məsuliyyətinizdədir.",
+        "Fərdi mağaza: sizin tələblərinizə görə sıfırdan hazırlanır. Maksimum çeviklik verir, amma ilkin xərc və hazırlıq müddəti daha yüksəkdir."
+      ]
+    },
+    {
+      "h2": "Xərc: ilkin və aylıq",
+      "paras": [
+        "Qiymət müqayisəsində iki ayrı rəqəmə baxın: mağazanı qurmaq üçün ilkin xərc və onu işlək saxlamaq üçün davamlı xərc.",
+        "Shopify-da ilkin xərc adətən aşağıdır, çünki hazır şablon və panel var, amma hər ay abunə haqqı ödənilir və bəzi əlavə funksiyalar üçün ayrıca tətbiqlər abunəsi lazım ola bilər. Abunə haqqı və komissiya şərtlərini qərar verməzdən əvvəl platformanın rəsmi səhifəsindən yoxlayın, çünki onlar dəyişə bilər.",
+        "WooCommerce-də platformanın özü pulsuzdur, lakin hosting, domen, ödənişli əlavələr və texniki dəstək ayrıca xərcdir. Fərdi mağazada ilkin xərc ən yüksəkdir, lakin platforma abunəsi yoxdur və yalnız hosting, domen və texniki dəstək davam edir. Domen və hostinq haqqında ətraflı məlumatı <a href=\"/bloq/domen-ve-hostinq-nedir\">domen və hostinq nədir</a> yazısında tapa bilərsiniz.",
+        "Layihənin ümumi qiymətinə nələrin təsir etdiyini <a href=\"/sayt-qiymetleri\">sayt qiymətləri</a> səhifəsində ayrıca izah etmişik."
+      ]
+    },
+    {
+      "h2": "Yerli ödəniş və çatdırılma: Azərbaycan üçün əsas sual",
+      "paras": [
+        "Azərbaycanda satış üçün ən kritik məqam yerli bank kartları, ödəniş keçidləri və kuryer xidmətləri ilə inteqrasiyadır. Platforma seçməzdən əvvəl bu suallara konkret cavab alın:"
+      ],
+      "list": [
+        "İstədiyiniz ödəniş üsulu (yerli bank kartı, taksit, qapıda nağd ödəniş) platformada hazır dəstəklənirmi, yoxsa fərdi inteqrasiya lazımdır?",
+        "Manatla qiymət və yerli çatdırılma qaydaları (şəhər daxili, rayonlar) qura bilirsinizmi?",
+        "Sifariş bildirişləri və qəbzlər Azərbaycan dilində göndərilə bilirmi?",
+        "Ödəniş provayderinin plagini və ya API-si seçdiyiniz platforma ilə uyğundurmu?"
+      ]
+    },
+    {
+      "paras": [
+        "Hazır platformalarda belə inteqrasiyalar bəzən məhdud və ya əlavə uyğunlaşdırma tələb edən ola bilər. Fərdi mağazada isə ödəniş və çatdırılma məntiqi sizin biznes qaydalarınıza görə yazılır. Bu mərhələ <a href=\"/onlayn-magaza-yaradilmasi\">onlayn mağaza yaradılması</a> layihələrində ən çox vaxt aparan hissələrdəndir, ona görə seçimi əvvəlcədən yoxlayın."
+      ]
+    },
+    {
+      "h2": "Çeviklik və məhdudiyyətlər",
+      "paras": [
+        "Hazır platformada çeviklik şablonun və mövcud əlavələrin imkanları ilə məhdudlaşır. Standart satış axını üçün bu kifayətdir. Qeyri-standart tələb, məsələn, məhsulun ölçüyə görə fərdi hesablanması, bir neçə anbarın qalığı, B2B qiymət siyasəti və ya mövcud uçot sistemi ilə inteqrasiya isə ya əlavə xərc, ya da kompromis deməkdir.",
+        "WooCommerce bu baxımdan Shopify-dan açıqdır, çünki kodu dəyişə bilərsiniz. Amma çox əlavə quraşdırdıqca sayt yavaşlaya və yeniləmələrdə uyğunsuzluq yarana bilər. Fərdi mağazada məhdudiyyət yalnız büdcə və vaxtdır."
+      ]
+    },
+    {
+      "h2": "SEO baxımından fərq",
+      "paras": [
+        "Üç yolun hamısı düzgün qurulduqda axtarışda görünə bilər. Əsas fərq platformada deyil, icradadır: təmiz URL quruluşu, hər məhsul və kateqoriya üçün unikal title və təsvir, sürətli yüklənmə, mobil uyğunluq və strukturlaşdırılmış məlumat.",
+        "Hazır platformalarda bəzi SEO sahələrinə (məsələn, URL şablonu) müdaxilə məhduddur. Fərdi mağazada hər elementi sizin tələbinizə uyğun qurmaq olar. Hansı yolu seçsəniz seçin, <a href=\"/seo-xidmeti\">SEO xidməti</a> kontekstində məhsul səhifələrinin mətnlərinə və daxili linklərə vaxt ayırın. Əsasları <a href=\"/bloq/seo-nedir\">SEO nədir</a> yazısında izah etmişik, sürət və mobil məsələləri üçün isə <a href=\"/bloq/mobil-uygun-sayt\">mobil uyğun sayt</a> yazısına baxın."
+      ]
+    },
+    {
+      "h2": "Hansı hallarda hansı yol uyğundur?",
+      "paras": [
+        "Qərarı sadələşdirmək üçün tipik ssenarilər:"
+      ],
+      "list": [
+        "Kiçik məhsul çeşidi, tez başlamaq istəyi, texniki komanda yoxdur: hazır platforma (Shopify tipli) məntiqli başlanğıcdır, şərtlə ki, ödəniş və çatdırılma tələbləriniz dəstəklənir.",
+        "Məzmun və satış birlikdə vacibdir (bloq, məqalə, kataloq), WordPress ilə tanışlıq var: WooCommerce uyğun ola bilər, təhlükəsizlik və yedəkləmə planı olmaq şərtilə.",
+        "Yerli ödəniş, xüsusi hesablama, uçot sistemi ilə inteqrasiya və ya unikal dizayn lazımdır: fərdi mağaza uzunmüddətli baxımdan daha sərfəli ola bilər.",
+        "Mobil tətbiqlə birgə işləməli sistem planlayırsınızsa, API ilə qurulmuş fərdi həll daha rahatdır; ətraflı: <a href=\"/mobil-tetbiq-hazirlanmasi\">mobil tətbiq hazırlanması</a>."
+      ]
+    },
+    {
+      "h2": "Qərar verməzdən əvvəl yoxlama siyahısı",
+      "paras": [
+        "Platformanı seçməzdən əvvəl bu suallara özünüz üçün cavab verin:"
+      ],
+      "list": [
+        "Məhsul sayı 6 aydan sonra neçə olacaq: 20, 200, yoxsa 2000?",
+        "Hansı ödəniş üsullarını mütləq təklif etməlisiniz?",
+        "Mağazanı gündəlik kim idarə edəcək və nə qədər texniki bilik var?",
+        "Aylıq abunə xərcini illik hesabda nəzərə almısınızmı?",
+        "Gələcəkdə başqa platformaya keçid lazım olarsa, məhsul və müştəri bazasını çıxarmaq mümkündürmü?",
+        "Yedəkləmə və təhlükəsizlik üçün kim məsuliyyət daşıyır? Bu barədə <a href=\"/bloq/sayt-yedekleme-nedir\">yedəkləmə nədir</a> yazısında yazmışıq."
+      ]
+    },
+    {
+      "h2": "Ən çox buraxılan səhvlər",
+      "paras": [
+        "Platforma seçimində təkrarlanan səhvlər bunlardır:"
+      ],
+      "list": [
+        "Yalnız ilkin qiymətə baxıb aylıq və əlavə xərcləri hesablamamaq.",
+        "Platformanı reklam videosuna görə seçib yerli ödəniş və çatdırılma tələblərini yoxlamamaq.",
+        "Bütün əlavələri bir dəfəyə quraşdırıb saytı yavaşlatmaq.",
+        "Məhsul şəkillərini və təsvirlərini hazırlamadan mağazanı açmaq.",
+        "Mağaza açıldıqdan sonra trafik planı olmamaq. Sosial şəbəkədən gələn müştəriləri sayta necə yönləndirmək barədə <a href=\"/bloq/instagramdan-sayta-kecid\">Instagramdan sayta keçid</a> yazısına baxın."
+      ]
+    },
+    {
+      "h2": "Nəticə",
+      "paras": [
+        "Bütün hallar üçün ən yaxşı platforma yoxdur. Shopify tipli hazır həll sürətli başlanğıc verir, WooCommerce nəzarət və çeviklik təklif edir, fərdi mağaza isə spesifik tələblər üçün ən güclü seçimdir. Seçimi büdcə, ödəniş-çatdırılma tələbləri və 1-2 illik böyümə planı üzrə edin.",
+        "Hansı yolun sizin biznesə uyğun olduğunu müəyyən etmək üçün <a href=\"/onlayn-magaza-yaradilmasi\">onlayn mağaza yaradılması</a> xidmətimizə baxa, ya da əlaqə səhifəsindən yazıb ehtiyaclarınızı bölüşə bilərsiniz. Mağaza açmağın ümumi addımlarını isə <a href=\"/bloq/onlayn-magaza-nece-acilir\">onlayn mağaza necə açılır</a> yazısında tapa bilərsiniz."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Shopify Azərbaycanda istifadə oluna bilərmi?",
+      "a": "Mağaza qurmaq mümkündür, amma yerli bank kartları, ödəniş keçidləri və çatdırılma ilə inteqrasiyanın necə işləyəcəyini qərar verməzdən əvvəl yoxlamaq lazımdır. Bu inteqrasiyalar bəzən əlavə uyğunlaşdırma tələb edir."
+    },
+    {
+      "q": "WooCommerce Shopify-dan ucuzdur?",
+      "a": "Platforma özü pulsuzdur, amma hosting, ödənişli əlavələr, texniki dəstək və yedəkləmə ayrıca xərcdir. Ümumi xərci ən azı bir illik hesabla müqayisə edin."
+    },
+    {
+      "q": "Fərdi mağaza nə vaxt daha sərfəlidir?",
+      "a": "Yerli ödəniş məntiqi, xüsusi qiymət hesablaması, uçot sistemi ilə inteqrasiya və ya unikal dizayn lazım olanda. Bu hallarda hazır platformada çoxlu kompromis və əlavə xərc yarana bilər."
+    },
+    {
+      "q": "Sonradan bir platformadan digərinə keçmək olarmı?",
+      "a": "Mümkündür, amma məhsul bazası, şəkillər, URL-lər və müştəri məlumatlarının köçürülməsi vaxt tələb edir. Köhnə ünvanlardan yeniyə yönləndirmə qurulmasa, axtarış mövqeləri itə bilər."
+    },
+    {
+      "q": "Platforma seçimi SEO-ya təsir edirmi?",
+      "a": "Təsir edir, amma əsas fərq icradadadır: təmiz URL, unikal məhsul mətnləri, sürətli yüklənmə və mobil uyğunluq. Hər üç yolda düzgün qurulduqda axtarışda görünmək mümkündür."
+    }
+  ],
+  "service": {
+    "url": "/onlayn-magaza-yaradilmasi",
+    "text": "Onlayn mağaza yaradılması"
+  }
+}

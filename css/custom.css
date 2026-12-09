@@ -328,6 +328,11 @@ img {
   max-width: 100%;
 }
 
+/* Loqoda width/height atributları CLS üçündür; ölçünü CSS idarə edir */
+img[src$="logo.svg"] {
+  height: auto;
+}
+
 a {
   text-decoration: none;
 }
@@ -694,8 +699,10 @@ header.main-header .header-sticky.active {
   right: 0;
   border-radius: 0;
   transform: translateY(0);
-  background-color: var(--bg-color);
+  /* Header ağ fonludur (yuxarıdakı `header` qaydası), sticky vəziyyətdə də elə qalsın */
+  background-color: white;
   border-bottom: 1px solid var(--divider-color);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
 }
 
 .navbar {
