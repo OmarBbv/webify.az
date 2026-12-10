@@ -2,6 +2,15 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-12-10
+**Sıra** (Search Console, son gün 2026-12-09): 7g 12 klik (əvvəl 7), 451 göstərilmə (318), orta mövqe 8.4 (17.2). sayt sifarişi 8.0, sayt sifarisi 5.5, sayt yaratmaq 5.5 (44 göstərilmə, 7g 7.8), sayt hazirlanmasi 7g 6.5 (↑, 28g 22.7), sayt hazırlanması 7g 23.1, seo xidməti 7g 7.6 (28g 31.4 ↑), seo xidmətləri 28.0, создание сайтов баку 5.0. Zəif: saytların hazırlanması 7g 31, onlayn mağaza hazırlanması 12.6. Yeni: çoxdilli/iki dilli sayt hazırlanması (5 göstərilmə), saytın bərpası.
+**Edildi:**
+- c1e01e3: /seo-xidmeti gücləndirildi (28g 37 göstərilmə, orta 18.4; son gücləndirmə 12-03, 7 gün keçib). Yeni "SEO xidməti seçəndə nəyə baxmalı?" bölməsi (/bloq/mobil-uygun-sayt, /bloq/sayti-google-a-nece-elave-etmek-olar, /bloq/google-business-profile-nece-acilir linkləri), 2 yeni FAQ (zəmanət, seçim meyarı; JSON-LD ilə). Hədəf: seo xidməti, seo xidmətləri. build və seo-check: 0 xəta, 1 xəbərdarlıq (404.html). 14 gün sonra mövqeni müqayisə et.
+- Digər namizədlər son 7 gündə gücləndirildiyi üçün atlandı (/sayt-hazirlanmasi 28g ən çox göstərilmə, orta 38.1, 12-14-dən sonra açılır).
+**Rəqiblər:** "seo xidməti Bakı": elseo.az (2018-dən SEO, SEM, reputasiya), Mosaic Lab (kataloq, 1000 $+), Markup Agency (lalafo), workspace.ru, Clutch/Sortlist kataloqları. "sayt sifarişi Bakı": SaytPro (Clutch/Manifest/TechBehemoths), My Digital Home, Markup Agency, workspace.ru tender. Kataloq profilləri yenə üstündür.
+**Sahibin qərarı lazımdır:** Clutch/GoodFirms/Sortlist kataloqlarında Webify profili (backlink + etibar), hər gün rəqiblərdə təkrarlanır.
+**Növbəti addım:** Cümə: yazı üçün tələb yoxlanışı (çoxdilli/iki dilli sayt, saytın bərpası artıq əhatə olunub; zəifdirsə 3b); /sayt-hazirlanmasi 12-14-dən, /sayt-sifarisi (28g orta 32.7, son 12-05) namizəd; /korporativ-sayt-da çoxdilli bölmə.
+
 ## 2026-12-09
 **Sıra** (Search Console, son gün 2026-12-08): 7g 13 klik (əvvəl 8), 415 göstərilmə (299), orta mövqe 9.0 (18.5). sayt sifarişi 5.5 (↑ 7g əvvəl 13), sayt sifarisi 7.0, sayt yaratmaq 8.0 (41 göstərilmə), sayt hazirlanmasi 11.0 (↑), sayt hazırlanması 17.0, saytlarin hazirlanmasi 27. Zəif: seo xidməti (o gün göstərilmə yox, 7g 13.6), onlayn mağaza hazırlanması 7g 13.1. Yeni: çoxdilli/iki dilli sayt hazırlanması, saytın bərpası, сделаю сайт на заказ.
 **Edildi:**
