@@ -2,6 +2,14 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-12-11
+**Sıra** (Search Console, son gün 2026-12-10): 7g 10 klik (əvvəl 9), 439 göstərilmə (363), orta mövqe 8.6 (15.6). sayt sifarişi 9.0 (7g 7.5), sayt sifarisi 7g 4.8, sayt yaratmaq 8.8 (42 göstərilmə), sayt hazirlanmasi 14.0 (7g 7.1), saytlarin yigilmasi 5.0, sayt hazırlanması 7g 17.4 (28g 34.6), seo xidməti o gün göstərilmə yox (7g 7.8). Zəif: saytların hazırlanması 7g 31, onlayn mağaza hazırlanması 7g 12.6. Yeni: iki dilli sayt hazırlanması (5), saytın bərpası (2), redizayn, korporativ sayt. Kannibalizasiya: sayt yaratmaq 3 səhifə, sayt sifarisi 4 səhifə.
+**Edildi:**
+- 582fe58: /bloq/meta-reklam-ve-sayt (mövqe 9.3, 17 göstərilmə, 0 klik; "meta reklam" sorğusu) və /bloq/saytin-yenilenmesi-redizayn (33 göstərilmə, 0 klik) title/description CTR üçün dəqiqləşdirildi. build və seo-check: 0 xəta, 1 xəbərdarlıq (404.html).
+- Cümə olsa da yeni yazı yazılmadı: yeni informativ sorğuların tələbi 1–5 göstərilmə, mövcud yazılarla əhatə olunub. Xidmət səhifələrinin hamısı son 7 gündə gücləndirilib (/sayt-sifarisi 12-05, /sayt-nece-yaradilir 12-06, /sayt-hazirlanmasi 12-07, /onlayn-magaza 12-08, /korporativ-sayt 12-09, /seo-xidmeti 12-10) — 7 gün qaydasına görə seçim olmadı.
+**Rəqiblər:** "sayt sifarişi Bakı": saytsifarisi.az, modernroot.az (299 AZN, 7–10 gün), gamidov.com (2004-dən), code-symphony.com (hostinq daxil), elgkn.com (24 saat cavab), birsayt.az (pulsuz domen/hostinq). "sayt hazırlanması qiymət": advertol.az iki bloq (növlər/mərhələlər/qiymət 2026; qiymət-büdcə: şablon 150–500, korporativ 1000–5000 ₼), spectrtech.az (990 ₼-dən paketlər), shaftali.az qiymət cədvəli, tap.az elanları. Namizəd: /sayt-qiymetleri-də qiymət cədvəli + domen/hostinq illik xərc bölməsi.
+**Növbəti addım:** Şənbə: /sayt-hazirlanmasi (12-14-dən sonra) və ya /sayt-qiymetleri (rəqiblərdə qiymət cədvəlləri güclüdür; data zəifdir); saytlarin yigilmasi/sayt sifarisi kannibalizasiyasına baxmaq; 12-17-də /seo-xidmeti və 12-22-də /onlayn-magaza mövqeyini müqayisə et.
+
 ## 2026-12-10
 **Sıra** (Search Console, son gün 2026-12-09): 7g 12 klik (əvvəl 7), 451 göstərilmə (318), orta mövqe 8.4 (17.2). sayt sifarişi 8.0, sayt sifarisi 5.5, sayt yaratmaq 5.5 (44 göstərilmə, 7g 7.8), sayt hazirlanmasi 7g 6.5 (↑, 28g 22.7), sayt hazırlanması 7g 23.1, seo xidməti 7g 7.6 (28g 31.4 ↑), seo xidmətləri 28.0, создание сайтов баку 5.0. Zəif: saytların hazırlanması 7g 31, onlayn mağaza hazırlanması 12.6. Yeni: çoxdilli/iki dilli sayt hazırlanması (5 göstərilmə), saytın bərpası.
 **Edildi:**
