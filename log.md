@@ -2,6 +2,14 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-12-12
+**Sıra** (Search Console, son gün 2026-12-11): 7g 6 klik (əvvəl 12), 447 göstərilmə (396), orta mövqe 8.7 (14.2). sayt hazirlanmasi 3.5 (7g 6.0), sayt sifarişi 5.0 (7g 6.9), sayt sifarisi 7.0, sayt yaratmaq 7.0 (33 göstərilmə, 7g 8.9), onlayn mağaza hazırlanması 15.0 (7g 13.9), seo xidmətləri 28.0, saytlarin hazirlanmasi 31.5. sayt hazırlanması, seo xidməti o gün göstərilmə yox (7g 17.4 / 28g 36). Yeni: iki dilli sayt hazırlanması (7), sayta texniki dəstək, saytın bərpası, сайты под ключ.
+**Edildi:**
+- 1661a65: /sayt-sifarisi gücləndirildi (28g 38 göstərilmə, orta 30.3; son gücləndirmə 12-05, 7 gün keçib). Mənbə content/pages/sayt-sifarisi.json: title 70 → 47 simvol ("Sayt Sifarişi Bakıda: 5–30 Günə Təhvil | Webify"), yeni "Sayt sifarişi verəndən sonra nələr lazım olacaq?" bölməsi (domen-ve-hostinq-nedir, saytin-tehlukesizliyi, saytin-texniki-desteyi, /seo-xidmeti, sektor yazıları linkləri), 2 yeni FAQ (domen/hostinq ödənişi, saytı özüm idarə etmək). Hədəf: sayt sifarişi, sayt sifarisi, vebsayt sifarişi. build və seo-check: 0 xəta, 1 xəbərdarlıq (404.html).
+**Rəqiblər:** "sayt sifarişi Bakı" və "sayt yaratmaq Bakı": SaytPro (Clutch, GoodFirms, TechBehemoths; GoodFirms-da korporativ 1.300 AZN-dən), Markup Agency, workspace.ru tender, lalafo elanları, hostragons.com bələdçiləri (veb sayt dəyəri, sayt xəritəsi). Kataloq profilləri yenə üstündür.
+**Sahibin qərarı lazımdır:** Clutch/GoodFirms/TechBehemoths kataloqlarında Webify profili (hər gün rəqiblərdə təkrarlanır).
+**Növbəti addım:** Bazar: /sayt-hazirlanmasi (12-14-dən sonra açılır) və ya /sayt-qiymetleri; "iki dilli sayt", "saytın bərpası" tələbini izləmək; 12-17-də /seo-xidmeti, 12-22-də /onlayn-magaza mövqeyini müqayisə et.
+
 ## 2026-12-11
 **Sıra** (Search Console, son gün 2026-12-10): 7g 10 klik (əvvəl 9), 439 göstərilmə (363), orta mövqe 8.6 (15.6). sayt sifarişi 9.0 (7g 7.5), sayt sifarisi 7g 4.8, sayt yaratmaq 8.8 (42 göstərilmə), sayt hazirlanmasi 14.0 (7g 7.1), saytlarin yigilmasi 5.0, sayt hazırlanması 7g 17.4 (28g 34.6), seo xidməti o gün göstərilmə yox (7g 7.8). Zəif: saytların hazırlanması 7g 31, onlayn mağaza hazırlanması 7g 12.6. Yeni: iki dilli sayt hazırlanması (5), saytın bərpası (2), redizayn, korporativ sayt. Kannibalizasiya: sayt yaratmaq 3 səhifə, sayt sifarisi 4 səhifə.
 **Edildi:**
