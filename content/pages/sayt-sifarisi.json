@@ -3,7 +3,7 @@
   "crumb": "Sayt sifarişi",
   "serviceType": "Sayt sifarişi",
   "serviceName": "Sayt sifarişi – veb saytların sifarişlə hazırlanması",
-  "metaTitle": "Sayt Sifarişi Bakıda – Veb Sayt Sifariş Et, 5–30 Günə Təhvil | Webify",
+  "metaTitle": "Sayt Sifarişi Bakıda: 5–30 Günə Təhvil | Webify",
   "description": "Sayt sifarişi necə verilir: müraciət, qiymət təklifi, müqavilə, dizayn və təhvil. Nə hazırlamalı, ödəniş necə aparılır və sayt neçə günə hazır olur.",
   "h1": "Sayt <span>sifarişi</span> Bakıda",
   "cta": "Sayt sifarişi vermək istəyirsiniz?",
@@ -118,6 +118,15 @@
       ]
     },
     {
+      "eyebrow": "Sifarişdən sonra",
+      "h2": "Sayt sifarişi verəndən sonra <span>nələr lazım olacaq?</span>",
+      "paras": [
+        "Sayt sifarişi təhvillə bitmir: yayımdan sonra domen və hostinq vaxtında yenilənməli, sayt təhlükəsiz və sürətli qalmalıdır. Bu məsələləri sifarişdən əvvəl soruşmaq sonradan gözlənilməz xərclərin qarşısını alır. <a href=\"/bloq/domen-ve-hostinq-nedir\">Domen və hostinq nədir</a> yazısında bunların nə olduğunu və niyə hər il yenilənməli olduğunu izah etmişik.",
+        "Sayt yayımlandıqdan sonra məzmunun yenilənməsi, texniki nasazlıqların aradan qaldırılması və <a href=\"/bloq/saytin-tehlukesizliyi\">sayt təhlükəsizliyi</a> də diqqət tələb edir. Bu işlərin necə təşkil olunduğunu <a href=\"/bloq/saytin-texniki-desteyi\">saytın texniki dəstəyi</a> yazısında görə bilərsiniz. Saytın Google-da görünməsi isə ayrıca işdir: <a href=\"/seo-xidmeti\">SEO xidməti</a> sayt hazır olandan sonra sorğular üzrə mövqeyi yüksəltməyə yönəlir.",
+        "Sektorunuz üçün nümunə axtarırsınızsa, <a href=\"/bloq/restoran-ve-kafe-ucun-sayt\">restoran və kafe</a>, <a href=\"/bloq/klinika-ve-hekim-ucun-sayt\">klinika</a> və <a href=\"/bloq/huquq-firmasi-ve-vekil-ucun-sayt\">hüquq firması</a> üçün sayt yazılarına baxın."
+      ]
+    },
+    {
       "eyebrow": "Təhvil",
       "h2": "Sifarişin sonunda <span>nə alırsınız?</span>",
       "list": [
@@ -162,6 +171,14 @@
     {
       "q": "Sayt sifarişi üçün hansı məlumatları göndərməliyəm?",
       "a": "Biznesinizin adı və fəaliyyət sahəsi, saytda olmasını istədiyiniz səhifələr, loqo və varsa mətn və şəkillər kifayətdir. Bəyəndiyiniz saytların nümunələrini göndərmək də işi sürətləndirir. Çatışmayan hissələri birlikdə tamamlayırıq."
+    },
+    {
+      "q": "Sayt sifarişindən sonra domen və hostinq üçün ayrıca ödəniş lazımdır?",
+      "a": "Domen və hostinq saytın işləməsi üçün lazımdır və adətən hər il yenilənir. Hansı xərclərin təklifə daxil olduğunu sifarişdən əvvəl soruşun və yazılı razılaşdırın. Domen almamısınızsa, seçməyə kömək edirik. Ətraflı: <a href=\"/bloq/domen-ve-hostinq-nedir\">domen və hostinq nədir</a>."
+    },
+    {
+      "q": "Sayt sifarişi verəndə saytı özüm idarə edə biləcəyəm?",
+      "a": "İdarəetmə paneli olan saytlarda məzmunu özünüz dəyişə bilərsiniz, təhvil zamanı paneldən istifadəni izah edirik. Texniki işləri isə sonradan da bizə həvalə edə bilərsiniz."
     }
   ]
 }
