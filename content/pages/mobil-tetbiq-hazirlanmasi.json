@@ -67,6 +67,25 @@
       ]
     },
     {
+      "eyebrow": "Haradan başlamalı",
+      "h2": "Mobil tətbiq yaratmaq: <span>əsas addımlar</span>",
+      "paras": [
+        "Mobil tətbiq hazırlatmaq istəyənlər çox vaxt birbaşa dizayndan və ya qiymətdən başlayır. Amma tətbiqin uğuru ondan əvvəlki qərarlardan asılıdır. Aşağıdakı ardıcıllıq vaxt və büdcəni boşa xərcləməmək üçündür:"
+      ],
+      "list": [
+        "<strong>Məqsəd və istifadəçi.</strong> Tətbiq hansı problemi həll edəcək və onu kim istifadə edəcək: mövcud müştərilər, yeni alıcılar, yoxsa öz işçiləriniz? Bu cavab tətbiqin bütün qalan hissəsini müəyyən edir.",
+        "<strong>Bazar və rəqib analizi.</strong> Sizin sahədə artıq hansı tətbiqlər var, istifadəçilər mağaza rəylərində nədən şikayət edir? Rəqibin zəif tərəfi sizin tətbiqin üstünlüyü ola bilər.",
+        "<strong>İlk versiya (MVP).</strong> Bütün ideyaları bir dəfəyə hazırlamaq əvəzinə, tətbiqin işləməsi üçün vacib olan funksiyaları ayırın: məsələn, kataloq, sifariş və bildiriş. Qalanı istifadəçilərin real davranışına baxaraq sonrakı versiyalara saxlanılır.",
+        "<strong>Platforma seçimi.</strong> Yalnız iPhone, yalnız Android, yoxsa hər ikisi? Hər platforma üçün ayrıca yazılan (native) tətbiq iki ayrı layihə deməkdir. Biz iOS və Android üçün bir kod bazası ilə işləyirik: iki platforma daha qısa müddətə və daha sərfəli çıxır.",
+        "<strong>Prototip və dizayn.</strong> Ekranların ardıcıllığı klikləyə biləcəyiniz prototipdə yoxlanılır, sonra hər ekranın dizaynı hazırlanır. Dəyişiklik bu mərhələdə ən ucuz başa gəlir.",
+        "<strong>Proqramlaşdırma və test.</strong> Tətbiq, idarəetmə paneli və server hissəsi yazılır, test versiyası telefonunuzda yoxlanılır.",
+        "<strong>App Store və Google Play-ə yükləmə.</strong> Mağaza səhifəsinin mətni və şəkilləri hazırlanır, tətbiq mağazaların yoxlamasından keçir. Yayımdan sonra rəylərə və statistikaya baxaraq yeni versiyalar buraxılır."
+      ],
+      "after": [
+        "Tətbiqdən əvvəl müştəriləri Google-dan gətirəcək sayt lazımdırsa, <a href=\"/sayt-hazirlanmasi\">sayt hazırlanması</a> səhifəsinə, satışı tez başlamaq üçün isə <a href=\"/bloq/onlayn-magaza-nece-acilir\">onlayn mağaza necə açılır</a> yazısına baxın."
+      ]
+    },
+    {
       "eyebrow": "Qiymət və müddət",
       "h2": "Mobil tətbiq hazırlanması <span>neçəyə</span> başa gəlir?",
       "paras": [
@@ -215,6 +234,14 @@
     {
       "q": "Mobil tətbiq lazımdır, yoxsa sayt kifayətdir?",
       "a": "Yeni müştəri tapmaq üçün adətən sayt və Google-da görünmək kifayət edir. Mövcud müştərini saxlamaq, sifariş və rezervasiyanı sadələşdirmək, push bildiriş göndərmək istəyirsinizsə, tətbiq də faydalı olur. Ən çox sayt və ya onlayn mağazadan başlayıb sonra tətbiq əlavə edirlər."
+    },
+    {
+      "q": "MVP nədir və mobil tətbiqə ondan başlamaq lazımdır?",
+      "a": "MVP tətbiqin yalnız ən vacib funksiyalarla hazırlanan ilk versiyasıdır. Bu yolla tətbiq daha tez və daha az büdcə ilə istifadəçilərə çatır, sonrakı funksiyalar isə real istifadəyə baxaraq əlavə olunur. Çox layihə üçün ən sərfəli başlanğıc budur."
+    },
+    {
+      "q": "Native tətbiq yoxsa iki platforma üçün bir kod bazası?",
+      "a": "Native tətbiq iPhone və Android üçün ayrıca yazılır, yəni iki ayrı layihə deməkdir. Bir kod bazası ilə hazırlanan tətbiq hər iki platformada işləyir və daha qısa müddətə hazır olur. Biznes tətbiqlərinin əksəriyyəti üçün bir kod bazası kifayətdir, biz də belə hazırlayırıq."
     }
   ]
 }
