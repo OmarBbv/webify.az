@@ -2,6 +2,15 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-12-13
+**Sıra** (Search Console, son gün 2026-12-12): 7g 4 klik (əvvəl 14), 431 göstərilmə (449), orta mövqe 8.8 (13.0). sayt hazirlanmasi 4.8 (7g 5.8), sayt sifarişi 4.4 (7g 6.4), sayt sifarisi 2.8, sayt yaratmaq 8.5 (7g 9.2, 30 göstərilmə), sayt acmaq 9.0, saytların hazırlanması 6.0 (↑, əvvəl 29), vebsayt sifarişi 1.0, создание сайтов баку 2.0. sayt hazırlanması 18.0 (↓ 15.0), saytlarin hazirlanmasi 41 (zəif). seo xidməti göstərilmə yox. Yeni: iki dilli sayt hazırlanması (7), sayt qurmaq (2), sayta texniki dəstək, sayt ne demek, заказать сайт баку. Kannibalizasiya: sayt yaratmaq 3 səhifə.
+**Edildi:**
+- 962e74f: /sayt-nece-yaradilir gücləndirildi (28g 78 göstərilmə, orta 15.6; /sayt-hazirlanmasi 6 gün əvvəl işləndiyi üçün seçilmədi). Yeni "Sayt qurmaq və açmaq: hansı yol sizə uyğundur?" bölməsi (konstruktor / WordPress / fərdi sayt; wordpress-yoxsa-ferdi-sayt, domen-ve-hostinq-nedir, sayt-yaratmaq-neceye-basa-gelir, /sayt-hazirlanmasi, /sayt-sifarisi, /onlayn-magaza-yaradilmasi linkləri), 2 yeni FAQ (sayt qurmaq vs yaratmaq, proqramçı lazımdırmı; JSON-LD ilə). Hədəf: sayt yaratmaq, sayt qurmaq, sayt açmaq. build və seo-check: 0 xəta, 1 xəbərdarlıq (404.html). 14 gün sonra mövqeni müqayisə et.
+- Bazar günü olduğu üçün yeni yazı yoxdur (3b).
+**Rəqiblər:** "sayt yaratmaq Bakı": tap.az/lalafo elanları (130–990 AZN), one.az, shaftali.az (sayt yaratmaq 2026 tam bələdçi: domen, hostinq, dizayn, qiymət; SEO-nu sona saxlamamaq xəbərdarlığı), codefly.az (800–10 000+ AZN, landing 2–4 həftə, korporativ 4–8 həftə), orangepro.az, saytup.digital, ibrahimov.az ($500-dən). "sayt hazırlanması Bakı": saytlarin-hazirlanmasi.az, gamidov.com, creativegroup.az (şablonsuz, pulsuz konsultasiya), nunkiwebdesign, profitech.az; codefly strukturlaşdırılmış datada qiymət göstərir (korporativ 800, mağaza 2500 AZN-dən). Namizəd: sıfırdan "sayt yaratmaq 2026" tam bələdçi yazısı və ya səhifədə addım-addım müddət cədvəli.
+**Sahibin qərarı lazımdır:** Clutch/GoodFirms/TechBehemoths kataloqlarında Webify profili (rəqiblərdə hər gün təkrarlanır).
+**Növbəti addım:** Bazar ertəsi (yazı günü): "iki dilli sayt", "sayt qurmaq", "sayta texniki dəstək" tələbini yoxla, zəifdirsə 3b: /sayt-hazirlanmasi (12-14-dən açıqdır, 28g 176 göstərilmə, orta 37) və ya /sayt-qiymetleri; 12-17-də /seo-xidmeti, 12-22-də /onlayn-magaza mövqeyini müqayisə et.
+
 ## 2026-12-12
 **Sıra** (Search Console, son gün 2026-12-11): 7g 6 klik (əvvəl 12), 447 göstərilmə (396), orta mövqe 8.7 (14.2). sayt hazirlanmasi 3.5 (7g 6.0), sayt sifarişi 5.0 (7g 6.9), sayt sifarisi 7.0, sayt yaratmaq 7.0 (33 göstərilmə, 7g 8.9), onlayn mağaza hazırlanması 15.0 (7g 13.9), seo xidmətləri 28.0, saytlarin hazirlanmasi 31.5. sayt hazırlanması, seo xidməti o gün göstərilmə yox (7g 17.4 / 28g 36). Yeni: iki dilli sayt hazırlanması (7), sayta texniki dəstək, saytın bərpası, сайты под ключ.
 **Edildi:**
