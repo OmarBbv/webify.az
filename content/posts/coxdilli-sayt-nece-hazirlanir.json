@@ -2,8 +2,8 @@
   "slug": "coxdilli-sayt-nece-hazirlanir",
   "title": "Çoxdilli sayt necə hazırlanır: Azərbaycan, rus və ingilis dilində",
   "h1": "<span>Çoxdilli</span> sayt necə hazırlanır?",
-  "metaTitle": "Çoxdilli Sayt Necə Hazırlanır? Bələdçi | Webify",
-  "description": "Sayt üçün neçə dil lazımdır? Çoxdilli saytın quruluşu, URL və hreflang, tərcümə, SEO və ən çox buraxılan səhvlər barədə praktik bələdçi.",
+  "metaTitle": "Çoxdilli və İki Dilli Sayt Necə Hazırlanır? | Webify",
+  "description": "İki dilli (az/ru) və ya çoxdilli sayt hazırlanması: neçə dil lazımdır, URL və hreflang necə qurulur, tərcümə, SEO və ən çox edilən səhvlər.",
   "date": "2026-11-29",
   "cta": "Çoxdilli sayt planlayırsınız?",
   "sections": [
@@ -109,5 +109,6 @@
   "service": {
     "url": "/sayt-hazirlanmasi",
     "text": "Sayt hazırlanması xidmətimiz"
-  }
+  },
+  "updated": "2026-12-16"
 }

@@ -50,10 +50,28 @@
       ]
     },
     {
+      "h2": "SEO-nun növləri: texniki, daxili, xarici və lokal",
+      "paras": [
+        "SEO haqqında danışanda adətən dörd istiqamət nəzərdə tutulur. Onları ayırmaq vacibdir, çünki hər birinin işi və nəticəsi fərqlidir:",
+        "<strong>Texniki SEO.</strong> Saytın Google tərəfindən rahat oxunması: sürət, mobil uyğunluq, sitemap, robots.txt, düzgün yönləndirmələr və təkrarlanan səhifələrin aradan qaldırılması. Bu baza qurulmayıbsa, qalan işlər yarımçıq qalır. Sürətin niyə bu qədər vacib olduğunu <a href=\"/bloq/saytin-sureti-niye-vacibdir\">saytın sürəti</a> yazısında izah etmişik.",
+        "<strong>Daxili (on-page) SEO.</strong> Səhifənin özü: title, description, başlıqlar, mətn və daxili keçidlər. Bu, sahibkarın özünün də ən çox təsir edə biləcəyi hissədir.",
+        "<strong>Xarici (off-page) SEO.</strong> Saytdan kənarda olan siqnallar: başqa saytlardan gələn linklər, kataloqlarda qeyd, brendin axtarılması.",
+        "<strong>Lokal SEO.</strong> Bakıda və ya müəyyən şəhərdə xidmət göstərən biznes üçün xəritədə və \"yaxınlıqda\" axtarışlarda görünmək. Burada əsas alət <a href=\"/bloq/google-business-profile-nece-acilir\">Google Business Profile</a> profilidir."
+      ]
+    },
+    {
       "h2": "Nəticə nə vaxt görünür?",
       "paras": [
         "Texniki düzəlişlərin təsiri bir neçə həftəyə görünə bilər. Rəqabətli sorğularda möhkəm mövqe üçün adətən 3–6 ay və daha çox davamlı iş lazımdır.",
         "Kim sizə \"bir ayda birinci yer\" vəd edirsə, ehtiyatlı olun. Sıralamaya Google qərar verir və heç bir agentlik ona zəmanət verə bilməz."
+      ]
+    },
+    {
+      "h2": "SEO-nu özünüz edirsiniz, yoxsa SEO xidməti lazımdır?",
+      "paras": [
+        "Kiçik sayt üçün başlanğıc işləri sahibkar özü də görə bilər: saytı Google Search Console-a əlavə etmək, hər səhifəyə ayrıca title və description yazmaq, şəkilləri sıxmaq, müştərilərin verdiyi suallara cavab verən mətnlər əlavə etmək. Saytı hələ Google-a təqdim etməmisinizsə, <a href=\"/bloq/sayti-google-a-nece-elave-etmek-olar\">saytı Google-a necə əlavə etmək olar</a> yazısındakı addımlardan başlayın.",
+        "Peşəkar köməyə adətən bu hallarda ehtiyac yaranır: sayt Google-da adınızla belə tapılmır, səhifələr göstərilir, amma klik gəlmir, və ya rəqiblər əsas xidmət sorğularında sizdən öndədir və səbəbi aydın deyil. Belə vəziyyətdə texniki audit, açar söz araşdırması və davamlı məzmun işi lazımdır.",
+        "Bu işlərin hansı mərhələlərlə aparıldığını, nələrin daxil olduğunu və qiymətin nədən asılı olduğunu <a href=\"/seo-xidmeti\">SEO xidməti</a> səhifəsində ətraflı yazmışıq. Yeni sayt hazırlatırsınızsa, əsas SEO işlərini sonraya saxlamayın: Webify-ın <a href=\"/sayt-hazirlanmasi\">sayt hazırlanması</a> xidmətində başlanğıc SEO standart olaraq daxildir."
       ]
     }
   ],
@@ -69,7 +87,12 @@
     {
       "q": "Reklam versəm, SEO-ya ehtiyac qalmır?",
       "a": "Reklam dayandığı anda trafik kəsilir. SEO-dan gələn ziyarətçi isə uzun müddət davam edir. Ən yaxşısı ikisini birlikdə işlətməkdir."
+    },
+    {
+      "q": "SEO ilə reklam arasında əsas fərq nədir?",
+      "a": "Reklamda hər klik üçün ödəyirsiniz və nəticə dərhal gəlir, amma büdcə bitəndə trafik də dayanır. SEO-da isə klik üçün pul ödənilmir: nəticə daha gec görünür, amma sayt yuxarı çıxandan sonra ziyarətçilər uzun müddət gəlməyə davam edir."
     }
   ],
-  "serviceHtml": "<a href=\"/seo-xidmeti\">SEO xidməti</a> · <a href=\"/sayt-hazirlanmasi\">Sayt hazırlanması</a>"
+  "serviceHtml": "<a href=\"/seo-xidmeti\">SEO xidməti</a> · <a href=\"/sayt-hazirlanmasi\">Sayt hazırlanması</a>",
+  "updated": "2026-12-16"
 }
