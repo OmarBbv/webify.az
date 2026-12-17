@@ -2,6 +2,9 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## Sahibin daimi göstərişləri
+- 2026-12-17: Sahib bloq yazılarının **rus dilində də** olmasını istəyir ("создание сайтов баку" kimi rus sorğuları /ru-da 4.5 mövqedədir). Hazırda build-blog.mjs yalnız AZ yazıları yaradır (RU yalnız xidmət səhifələri üçün var). RU bloq bölməsi (/ru/blog) qurulana qədər 3a günlərində rus yazısı yazılmır. Qurulandan sonra 3a günlərində növbə ilə AZ və RU yazı: RU mövzusu rus sorğularının Search Console datasından seçilir, mətn hərfi tərcümə yox, rus dilində axtarış vərdişinə uyğun yazılır, /ru xidmət səhifələrinə link verir.
+
 ## 2026-12-17
 **Sıra** (Search Console, son gün 2026-12-16): 7g 4 klik (əvvəl 12), 395 göstərilmə (458), orta mövqe 9.8 (8.5). sayt yaratmaq 12.0 (/sayt-nece-yaradilir; 7g əvvəl 15.0, 7g 10.3, 29 göstərilmə), mobil tətbiq hazırlanması 16.0 (yeni, 7g 11.8). O gün göstərilmə olmayanlar (7g orta): sayt sifarişi 5.4, sayt sifarisi 6.0, sayt hazirlanmasi 10.3, sayt hazırlanması 22.4, saytların hazırlanması 21.8, saytlarin hazirlanmasi 43.2, onlayn mağaza hazırlanması 14.1, seo xidmətləri 26.5, создание сайтов баку 2.0. "seo xidməti" 12-04-dən bəri göstərilmir (28g 19 göstərilmə, orta 11.9 /seo-xidmeti). 28g səhifələr: /sayt-hazirlanmasi 164 (30.9), /sayt-nece-yaradilir 80 (12.8), /sayt-sifarisi 61 (14.5), /onlayn-magaza 44 (28.0), /seo-xidmeti 30 (17.2), /bloq/seo-nedir 18 (47.6). Kannibalizasiya: sayt yaratmaq 3 səhifə, sayt sifarisi 4 səhifə, seo xidməti 2 səhifə. Yeni: sayt ne demek (5), yedəkləmə nədir (5), saytın (4), sayt qurmaq (2), ui/ux design nedir.
 **Edildi:**
