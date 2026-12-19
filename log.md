@@ -2,6 +2,15 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-12-19
+**Sıra** (Search Console, son gün 2026-12-18): 7g 5 klik (əvvəl 6), 394 göstərilmə (447), orta mövqe 10.4 (8.7). sayt sifarişi 7.0 (7g əvvəl 5.0, 7g orta 7.9, /korporativ-sayt), sayt sifarisi 6.6 (7g 6.2), sayt yaratmaq 10.0 (7g əvvəl 7.0, 22 göstərilmə, /sayt-nece-yaradilir). O gün göstərilmə olmayanlar (7g orta): sayt hazırlanması 22.4, sayt hazirlanmasi 13.8, saytların hazırlanması 21.8, onlayn mağaza hazırlanması 13.3, mobil tətbiq hazırlanması 11.8. "seo xidməti" 28g 22 göstərilmə, 18.2. 28g səhifələr: /sayt-hazirlanmasi 166 (29.2), /sayt-nece-yaradilir 85 (12.8), /sayt-sifarisi 72 (14.2, 0 klik), /onlayn-magaza-yaradilmasi 45 (25.6), /seo-xidmeti 30 (17.2). Kannibalizasiya: "sayt sifarişi" sorğusunda /korporativ-sayt (7.0 son gün) /sayt-sifarisi-dən (9.1, 28g) irəlidə gedir; sayt yaratmaq 3 səhifə. Yeni: yedəkləmə nədir, saytın, ucuz sayt, сколько стоит ведение сайта в месяц, google business profili.
+**Edildi:**
+- 509c799: /sayt-sifarisi gücləndirildi (3b, şənbə; 28g 72 göstərilmə, 0 klik; son gücləndirmə 12-12, 7 gün keçib). Yeni "Qiymət təklifində və müqavilədə nələr yazılmalıdır?" bölməsi (/sayt-qiymetleri, /bloq/sayt-sifarisi-zamani-nelere-diqqet-etmeli, /korporativ-sayt, /sayt-hazirlanmasi linkləri), 2 yeni FAQ (təklifdə nələr yazılmalıdır, kiçik başlayıb genişləndirmək). Yalnız səhifədə mövcud faktlar. Hədəf: sayt sifarişi, sayt sifarisi. build və seo-check: 0 xəta, 1 xəbərdarlıq (404.html). 14 gün sonra (01-02) müqayisə et.
+- Qeyd: jurnalda 12-18 qeydi yoxdur.
+**Rəqiblər:** "sayt sifarişi Bakı" və "sayt hazırlanması Bakı": SaytPro (Clutch, GoodFirms, TechBehemoths, Manifest profilləri; korporativ sayt 1.300 AZN-dən), Markup Agency və lalafo elanları (5–1.490 AZN), workspace.ru tender kataloqu, Codezilla (LinkedIn), hostragons açılış siyahısı. Dəyişməyib; kataloq profilləri üstünlük təşkil edir.
+**Sahibin qərarı lazımdır:** Clutch/GoodFirms/TechBehemoths kataloqlarında Webify profili (rəqiblərdə hər gün təkrarlanır). RU bloq bölməsi (/ru/blog) qurulması barədə 12-17 göstərişi hələ açıqdır (build-blog.mjs dəyişikliyi tələb edir).
+**Növbəti addım:** Bazar (3b): /mobil-tetbiq-hazirlanmasi və ya /korporativ-sayt ("sayt sifarişi"-ndə /sayt-sifarisi ilə kannibalizasiya: korporativ-sayt-dan /sayt-sifarisi-yə anchor); /sayt-hazirlanmasi mövqeyini 12-28-də müqayisə et. Bazar ertəsi (3a): yeni tələb: "ucuz sayt", "sayt aparılması aylıq qiymət".
+
 ## Sahibin daimi göstərişləri
 - 2026-12-17: Sahib bloq yazılarının **rus dilində də** olmasını istəyir ("создание сайтов баку" kimi rus sorğuları /ru-da 4.5 mövqedədir). Hazırda build-blog.mjs yalnız AZ yazıları yaradır (RU yalnız xidmət səhifələri üçün var). RU bloq bölməsi (/ru/blog) qurulana qədər 3a günlərində rus yazısı yazılmır. Qurulandan sonra 3a günlərində növbə ilə AZ və RU yazı: RU mövzusu rus sorğularının Search Console datasından seçilir, mətn hərfi tərcümə yox, rus dilində axtarış vərdişinə uyğun yazılır, /ru xidmət səhifələrinə link verir.
 
