@@ -127,6 +127,15 @@
       ]
     },
     {
+      "eyebrow": "Təklif və müqavilə",
+      "h2": "Qiymət təklifində və müqavilədə <span>nələr yazılmalıdır?</span>",
+      "paras": [
+        "Sayt sifarişi verəndə ən çox problem şifahi razılaşmadan çıxır: nəyin qiymətə daxil olduğu, neçə dəfə düzəliş edilə biləcəyi və saytın kimə məxsus olduğu aydın olmur. Ona görə sifarişi yazılı təklif və müqavilə ilə rəsmiləşdirmək lazımdır, hansı agentliyə müraciət etməyinizdən asılı olmayaraq.",
+        "Təklifdə ən azı bunlar görünməlidir: səhifələrin və funksiyaların siyahısı, hər mərhələnin müddəti, ödənişin hissələrə bölünməsi, domen və hostinq xərclərinin təklifə daxil olub-olmaması, təhvildən sonrakı dəstək. Bu siyahı ilə <a href=\"/sayt-qiymetleri\">sayt qiymətləri</a> səhifəsindəki qiymət aralıqlarını müqayisə etsəniz, təklifin real olub-olmadığını görə bilərsiniz.",
+        "Bizdə təklif səhifələrin, funksiyaların, müddətin və qiymətin yazıldığı sənəd kimi hazırlanır və iş yalnız razılaşmadan və ilkin ödənişdən sonra başlayır. Sifarişdən əvvəl hansı sualları vermək lazım olduğunu <a href=\"/bloq/sayt-sifarisi-zamani-nelere-diqqet-etmeli\">sayt sifarişi zamanı nələrə diqqət etməli</a> yazısında toplamışıq. Sektor üzrə sayt lazımdırsa, <a href=\"/korporativ-sayt\">korporativ sayt</a> və <a href=\"/sayt-hazirlanmasi\">sayt hazırlanması</a> səhifələrində xidmətin tam məzmununa baxın."
+      ]
+    },
+    {
       "eyebrow": "Təhvil",
       "h2": "Sifarişin sonunda <span>nə alırsınız?</span>",
       "list": [
@@ -179,6 +188,14 @@
     {
       "q": "Sayt sifarişi verəndə saytı özüm idarə edə biləcəyəm?",
       "a": "İdarəetmə paneli olan saytlarda məzmunu özünüz dəyişə bilərsiniz, təhvil zamanı paneldən istifadəni izah edirik. Texniki işləri isə sonradan da bizə həvalə edə bilərsiniz."
+    },
+    {
+      "q": "Sayt sifarişi verərkən təklifdə nələr yazılmalıdır?",
+      "a": "Səhifələrin və funksiyaların siyahısı, müddət, ödənişin hissələrə bölünməsi, domen və hostinq xərclərinin daxil olub-olmaması və təhvildən sonrakı dəstək. Bunlar yazılı olmalıdır ki, sonradan anlaşılmazlıq yaranmasın. Ətraflı: <a href=\"/bloq/sayt-sifarisi-zamani-nelere-diqqet-etmeli\">sayt sifarişi zamanı nələrə diqqət etməli</a>."
+    },
+    {
+      "q": "Sayt sifarişini kiçik başlayıb sonra genişləndirmək olar?",
+      "a": "Bəli. Məsələn, əvvəl <a href=\"/korporativ-sayt\">korporativ sayt</a> və ya landing page ilə başlayıb sonradan onlayn mağaza bölməsi və ya yeni dillər əlavə etmək olar. Gələcək planlarınızı ilk söhbətdə deyin ki, struktur ona görə qurulsun."
     }
   ]
 }
