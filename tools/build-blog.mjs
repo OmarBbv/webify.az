@@ -7,6 +7,10 @@
  * `content/posts/*.json` fayllarındakı məqalələrdən hazır HTML səhifələr yaradır:
  *   bloq/index.html          — bloq siyahısı  (/bloq)
  *   bloq/<slug>.html         — məqalə         (/bloq/<slug>)
+ * `content/posts-ru/*.json` fayllarından rusca məqalələr yaradır (ən azı bir yazı varsa):
+ *   ru/blog/index.html       — rusca bloq siyahısı (/ru/blog)
+ *   ru/blog/<slug>.html      — rusca məqalə        (/ru/blog/<slug>)
+ *   Yazıda `az` sahəsi (AZ yazının slug-u) varsa, iki yazı hreflang ilə cütləşir.
  * `content/pages/*.json` fayllarından xidmət səhifələrini yaradır:
  *   <slug>.html              — xidmət səhifəsi (/<slug>)
  * və `sitemap.xml` faylını yeniləyir.
@@ -37,6 +41,22 @@ const posts = readdirSync(POSTS_DIR)
 const staticPostsFile = join(ROOT, 'content/static-posts.json');
 const staticPosts = existsSync(staticPostsFile) ? JSON.parse(readFileSync(staticPostsFile, 'utf8')) : [];
 const allPosts = [...posts, ...staticPosts].sort((a, b) => (a.date === b.date ? a.slug.localeCompare(b.slug) : a.date < b.date ? 1 : -1));
+
+// Rusca məqalələr (`content/posts-ru/*.json`), eyni struktur + istəyə görə `az` (AZ cütünün slug-u).
+const POSTS_RU_DIR = join(ROOT, 'content/posts-ru');
+const postsRu = existsSync(POSTS_RU_DIR)
+  ? readdirSync(POSTS_RU_DIR)
+      .filter((f) => f.endsWith('.json'))
+      .map((f) => ({ ...JSON.parse(readFileSync(join(POSTS_RU_DIR, f), 'utf8')), lang: 'ru' }))
+      .sort((a, b) => (a.date === b.date ? a.slug.localeCompare(b.slug) : a.date < b.date ? 1 : -1))
+  : [];
+for (const p of postsRu) {
+  if (p.az && !posts.some((x) => x.slug === p.az)) {
+    console.error(`XƏTA: content/posts-ru/${p.slug}.json "az": "${p.az}" — belə AZ yazı yoxdur`);
+    process.exit(1);
+  }
+}
+const ruPairOf = (azSlug) => postsRu.find((p) => p.az === azSlug)?.slug;
 
 // Xidmət səhifələri (`content/pages/*.json`).
 const PAGES_DIR = join(ROOT, 'content/pages');
@@ -149,6 +169,22 @@ const AZ_MONTHS = ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', '
 const azDate = (iso) => {
   const d = new Date(iso);
   return `${d.getDate()} ${AZ_MONTHS[d.getMonth()]} ${d.getFullYear()}`;
+};
+const RU_MONTHS = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
+const ruDate = (iso) => {
+  const d = new Date(iso);
+  return `${d.getDate()} ${RU_MONTHS[d.getMonth()]} ${d.getFullYear()} г.`;
+};
+// Bloq mətnləri dilə görə.
+const B = {
+  az: {
+    date: azDate, prefix: '/bloq/', listUrl: '/bloq', home: 'Ana Səhifə', homeUrl: '/', homeSchema: 'Ana səhifə', blog: 'Bloq',
+    service: 'Əlaqəli xidmət', services: 'Əlaqəli xidmətlər', more: 'Digər <span>məqalələr</span>', cta: 'Sayt yaratmaq istəyirsiniz?',
+  },
+  ru: {
+    date: ruDate, prefix: '/ru/blog/', listUrl: '/ru/blog', home: 'Главная', homeUrl: '/ru', homeSchema: 'Главная', blog: 'Блог',
+    service: 'Связанная услуга', services: 'Связанные услуги', more: 'Другие <span>статьи</span>', cta: 'Хотите заказать сайт?',
+  },
 };
 
 function head({ title, desc, url, schemas, ogType = 'article', lang = 'az', alternates = null }) {
@@ -310,7 +346,8 @@ ${faq}
   return faqBlock;
 }
 
-function body(post) {
+function body(post, lang = 'az', list = allPosts) {
+  const b = B[lang];
   const blocks = post.sections
     .map((s) => {
       let html = s.h2 ? `              <h2>${s.h2}</h2>\n` : '';
@@ -320,47 +357,37 @@ function body(post) {
     })
     .join('');
 
-  const faqBlock = faqSection(post.faq);
+  const faqBlock = faqSection(post.faq, lang);
 
-  const related = allPosts
+  const related = list
     .filter((p) => p.slug !== post.slug)
     .slice(0, 3)
     .map(
       (p) => `          <div class="col-lg-4 col-md-6">
-            <a class="post-card wow fadeInUp" href="/bloq/${p.slug}">
+            <a class="post-card wow fadeInUp" href="${b.prefix}${p.slug}">
               <h3>${p.title}</h3>
               <p>${p.description}</p>
-              <p class="post-meta">${azDate(p.date)}</p>
+              <p class="post-meta">${b.date(p.date)}</p>
             </a>
           </div>`
     )
     .join('\n');
 
   const serviceLink = post.serviceHtml
-    ? `              <p><strong>Əlaqəli xidmətlər:</strong> ${post.serviceHtml}</p>\n`
+    ? `              <p><strong>${b.services}:</strong> ${post.serviceHtml}</p>\n`
     : post.service
-    ? `              <p><strong>Əlaqəli xidmət:</strong> <a href="${post.service.url}">${post.service.text}</a></p>\n`
+    ? `              <p><strong>${b.service}:</strong> <a href="${post.service.url}">${post.service.text}</a></p>\n`
     : '';
 
-  return `    <section class="seo-landing">
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-10">
-            <div class="seo-landing-text wow fadeInUp">
-              <p class="post-meta">${azDate(post.date)} · Webify</p>
-${blocks}${serviceLink}            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-${faqBlock}${cta(post.cta || 'Sayt yaratmaq istəyirsiniz?')}    <section class="seo-landing">
+  // Eyni dildə başqa yazı yoxdursa, "digər məqalələr" bloku göstərilmir.
+  const relatedBlock = related
+    ? `    <section class="seo-landing">
       <div class="container">
         <div class="row">
           <div class="col-lg-12">
             <div class="section-title">
-              <h3 class="wow fadeInUp">Bloq</h3>
-              <h2 class="text-anime-style-2" data-cursor="-opaque">Digər <span>məqalələr</span></h2>
+              <h3 class="wow fadeInUp">${b.blog}</h3>
+              <h2 class="text-anime-style-2" data-cursor="-opaque">${b.more}</h2>
             </div>
           </div>
         </div>
@@ -369,18 +396,34 @@ ${related}
         </div>
       </div>
     </section>
-`;
+`
+    : '';
+
+  return `    <section class="seo-landing">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-10">
+            <div class="seo-landing-text wow fadeInUp">
+              <p class="post-meta">${b.date(post.date)} · Webify</p>
+${blocks}${serviceLink}            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+${faqBlock}${cta(post.cta || b.cta, lang)}${relatedBlock}`;
 }
 
-function articleSchemas(post) {
-  const url = `${BASE}bloq/${post.slug}`;
+function articleSchemas(post, lang = 'az') {
+  const b = B[lang];
+  const url = `${BASE}${b.prefix.slice(1)}${post.slug}`;
   const schemas = [
     {
       '@context': 'https://schema.org',
       '@type': 'BlogPosting',
       headline: post.title,
       description: post.description,
-      inLanguage: 'az',
+      inLanguage: lang,
       datePublished: post.date,
       dateModified: post.updated || post.date,
       image: `${BASE}images/og-image.jpg`,
@@ -392,8 +435,8 @@ function articleSchemas(post) {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Ana səhifə', item: BASE },
-        { '@type': 'ListItem', position: 2, name: 'Bloq', item: `${BASE}bloq` },
+        { '@type': 'ListItem', position: 1, name: b.homeSchema, item: `${BASE}${b.homeUrl.slice(1)}` },
+        { '@type': 'ListItem', position: 2, name: b.blog, item: `${BASE}${b.listUrl.slice(1)}` },
         { '@type': 'ListItem', position: 3, name: post.title, item: url },
       ],
     },
@@ -415,9 +458,11 @@ function articleSchemas(post) {
 // ---- məqalə səhifələri ----
 for (const post of posts) {
   const url = `${BASE}bloq/${post.slug}`;
+  const ru = ruPairOf(post.slug);
+  const alternates = ru ? { az: url, ru: `${BASE}ru/blog/${ru}`, 'x-default': url } : null;
   const html =
-    head({ title: post.metaTitle || `${post.title} | Webify`, desc: post.description, url, schemas: articleSchemas(post) }).replace('  </head>', BLOG_CSS + '  </head>') +
-    bodyStart +
+    head({ title: post.metaTitle || `${post.title} | Webify`, desc: post.description, url, schemas: articleSchemas(post), alternates }).replace('  </head>', BLOG_CSS + '  </head>') +
+    (ru ? bodyStart.replace('data-lang="ru" data-href="/ru"', `data-lang="ru" data-href="/ru/blog/${ru}"`) : bodyStart) +
     pageHeader({
       h1: post.h1 || post.title,
       crumbs: [
@@ -429,6 +474,102 @@ for (const post of posts) {
     body(post) +
     bottom;
   writeFileSync(join(ROOT, 'bloq', `${post.slug}.html`), html);
+}
+
+// ---- rusca məqalələr ----
+const BLOG_RU_TITLE = 'Блог о создании сайтов и SEO в Баку | Webify';
+const BLOG_RU_DESC =
+  'Практичные статьи о создании и ведении сайтов, стоимости, SEO и онлайн-продажах для бизнеса в Азербайджане. Опыт команды Webify из Баку.';
+for (const post of postsRu) {
+  const url = `${BASE}ru/blog/${post.slug}`;
+  const azUrl = post.az ? `${BASE}bloq/${post.az}` : null;
+  const alternates = azUrl ? { az: azUrl, ru: url, 'x-default': azUrl } : null;
+  const html =
+    head({ title: post.metaTitle || `${post.title} | Webify`, desc: post.description, url, schemas: articleSchemas(post, 'ru'), lang: 'ru', alternates }).replace('  </head>', BLOG_CSS + '  </head>') +
+    bodyStartRu.replace('data-lang="az" data-href="/"', `data-lang="az" data-href="/bloq${post.az ? '/' + post.az : ''}"`) +
+    pageHeader({
+      h1: post.h1 || post.title,
+      crumbs: [
+        { name: 'Главная', url: '/ru' },
+        { name: 'Блог', url: '/ru/blog' },
+        { name: post.title },
+      ],
+    }) +
+    body(post, 'ru', postsRu) +
+    bottomRu;
+  mkdirSync(join(ROOT, 'ru/blog'), { recursive: true });
+  writeFileSync(join(ROOT, 'ru/blog', `${post.slug}.html`), html);
+}
+
+if (postsRu.length) {
+  const cardsRu = postsRu
+    .map(
+      (p) => `          <div class="col-lg-4 col-md-6">
+            <a class="post-card wow fadeInUp" href="/ru/blog/${p.slug}">
+              <h3>${p.title}</h3>
+              <p>${p.description}</p>
+              <p class="post-meta">${ruDate(p.date)}</p>
+            </a>
+          </div>`
+    )
+    .join('\n');
+  const html =
+    head({
+      title: BLOG_RU_TITLE,
+      desc: BLOG_RU_DESC,
+      url: `${BASE}ru/blog`,
+      ogType: 'website',
+      lang: 'ru',
+      alternates: { az: `${BASE}bloq`, ru: `${BASE}ru/blog`, 'x-default': `${BASE}bloq` },
+      schemas: [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'Blog',
+          name: 'Блог Webify',
+          url: `${BASE}ru/blog`,
+          inLanguage: 'ru',
+          publisher: { '@id': `${BASE}#organization` },
+          blogPost: postsRu.map((p) => ({ '@type': 'BlogPosting', headline: p.title, url: `${BASE}ru/blog/${p.slug}`, datePublished: p.date })),
+        },
+        {
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Главная', item: `${BASE}ru` },
+            { '@type': 'ListItem', position: 2, name: 'Блог', item: `${BASE}ru/blog` },
+          ],
+        },
+      ],
+    }).replace('  </head>', BLOG_CSS + '  </head>') +
+    bodyStartRu.replace('data-lang="az" data-href="/"', 'data-lang="az" data-href="/bloq"') +
+    pageHeader({ h1: 'Блог <span>Webify</span>', crumbs: [{ name: 'Главная', url: '/ru' }, { name: 'Блог' }] }) +
+    `    <section class="seo-landing">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-10">
+            <div class="section-title">
+              <h3 class="wow fadeInUp">Статьи</h3>
+              <h2 class="text-anime-style-2" data-cursor="-opaque">О сайтах, SEO и онлайн-<span>продажах</span></h2>
+            </div>
+            <div class="seo-landing-text wow fadeInUp">
+              <p>
+                Практичные статьи о создании и ведении сайтов, стоимости, SEO и
+                онлайн-продажах. Пишем на основе реальных проектов для бизнеса
+                в Азербайджане.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="row seo-landing-cards">
+${cardsRu}
+        </div>
+      </div>
+    </section>
+
+` +
+    cta('Хотите заказать сайт?', 'ru') +
+    bottomRu;
+  writeFileSync(join(ROOT, 'ru/blog', 'index.html'), html);
 }
 
 // ---- bloq siyahısı ----
@@ -451,6 +592,7 @@ const indexHtml =
     desc: BLOG_DESC,
     url: `${BASE}bloq`,
     ogType: 'website',
+    alternates: postsRu.length ? { az: `${BASE}bloq`, ru: `${BASE}ru/blog`, 'x-default': `${BASE}bloq` } : null,
     schemas: [
       {
         '@context': 'https://schema.org',
@@ -476,7 +618,7 @@ const indexHtml =
       },
     ],
   }).replace('  </head>', BLOG_CSS + '  </head>') +
-  bodyStart +
+  (postsRu.length ? bodyStart.replace('data-lang="ru" data-href="/ru"', 'data-lang="ru" data-href="/ru/blog"') : bodyStart) +
   pageHeader({ h1: 'Webify <span>bloq</span>', crumbs: [{ name: 'Ana Səhifə', url: '/' }, { name: 'Bloq' }] }) +
   `    <section class="seo-landing">
       <div class="container">
@@ -749,6 +891,8 @@ const staticPages = [
 const urls = [
   ...staticPages.map(([p, pr, file]) => [`${BASE}${p}`, fileDate(file || `${p}.html`), pr]),
   ...allPosts.map((p) => [`${BASE}bloq/${p.slug}`, p.updated || p.date, '0.6']),
+  ...(postsRu.length ? [[`${BASE}ru/blog`, fileDate('ru/blog/index.html'), '0.7']] : []),
+  ...postsRu.map((p) => [`${BASE}ru/blog/${p.slug}`, p.updated || p.date, '0.6']),
 ];
 writeFileSync(
   join(ROOT, 'sitemap.xml'),
@@ -757,5 +901,5 @@ writeFileSync(
     `\n</urlset>\n`
 );
 
-console.log(`${posts.length} məqalə + bloq siyahısı + ${pages.length} xidmət səhifəsi yaradıldı, sitemap-də ${urls.length} ünvan var.`);
+console.log(`${posts.length} məqalə + ${postsRu.length} rusca məqalə + bloq siyahısı + ${pages.length} xidmət səhifəsi yaradıldı, sitemap-də ${urls.length} ünvan var.`);
 console.log(readdirSync(join(ROOT, 'bloq')).join(', '));
