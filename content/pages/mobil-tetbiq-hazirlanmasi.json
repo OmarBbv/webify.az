@@ -133,6 +133,24 @@
       ]
     },
     {
+      "eyebrow": "Sifarişdən əvvəl",
+      "h2": "Tətbiq sifarişinə <span>necə hazırlaşmalı?</span>",
+      "paras": [
+        "Mobil tətbiq hazırlatmaq qərarına gəldinizsə, ilk görüşə bir neçə sualın cavabı ilə gəlmək işi xeyli sürətləndirir. Hər şeyin hazır olması vacib deyil: bəzi məsələləri brif mərhələsində birlikdə aydınlaşdırırıq. Amma aşağıdakılar nə qədər tez hazır olsa, qiymət təklifi də, mobil tətbiqlərin hazırlanması müddəti də bir o qədər dəqiq olur:"
+      ],
+      "list": [
+        "<strong>Məqsəd və 3–5 əsas funksiya.</strong> Tətbiqi kim istifadə edəcək və orada nə edəcək: sifariş verəcək, növbə tutacaq, yoxsa sifarişinin vəziyyətinə baxacaq? İlk versiya üçün bu siyahı kifayətdir.",
+        "<strong>Bəyəndiyiniz tətbiqlər.</strong> Öz sahənizdən və ya başqa sahədən 2–3 tətbiqin adı. Nəyi bəyəndiyinizi və nəyin sizi narahat etdiyini qeyd edin.",
+        "<strong>Loqo, rənglər və məzmun.</strong> Brend materialları, məhsul və ya xidmət siyahısı, qiymətlər və şəkillər. Mətnləri hazırlamaqda çətinlik çəkirsinizsə, <a href=\"/bloq/sayt-ucun-metn-nece-yazilir\">sayt üçün mətn necə yazılır</a> yazısındakı qaydalar tətbiq üçün də keçərlidir.",
+        "<strong>Mövcud sayt və ya mağaza.</strong> Saytınız varsa, tətbiq onunla eyni məlumat bazasından işləyə bilər. Bu halda məhsul və sifarişləri iki yerdə ayrıca idarə etməli olmursunuz.",
+        "<strong>Ödəniş qəbulu.</strong> Tətbiqdə kartla ödəniş olacaqsa, bank və ya ödəniş provayderi ilə müqavilə lazımdır. Bu sənədləşmə bir neçə gün çəkə bilər, ona görə hazırlıq mərhələsində başlamaq məsləhətdir.",
+        "<strong>Developer hesabları.</strong> App Store və Google Play hesabları şirkətinizin adına açılır. Apple şirkət hesabı üçün D-U-N-S nömrəsi tələb edir; nömrə yoxdursa, onun alınması da vaxt aparır."
+      ],
+      "after": [
+        "Hazırlıqdan sonra təklifi necə müqayisə etmək və müqavilədə nələrə baxmaq barədə <a href=\"/bloq/sayt-sifarisi-zamani-nelere-diqqet-etmeli\">sayt sifarişi zamanı nələrə diqqət etməli</a> yazısına baxın: orada yazılanların çoxu tətbiq sifarişinə də aiddir. Tətbiqlə yanaşı sayt da lazımdırsa, <a href=\"/sayt-sifarisi\">sayt sifarişi</a> səhifəsində prosesi addım-addım izah etmişik."
+      ]
+    },
+    {
       "eyebrow": "İş prosesi",
       "h2": "Mobil tətbiq <span>necə</span> hazırlanır?",
       "steps": true,
@@ -216,6 +234,10 @@
       "a": "Sadə tətbiq 4–6 həftəyə, ödəniş və idarəetmə paneli olan biznes tətbiqi 1–2 aya hazır olur. App Store və Google Play-in yoxlaması adətən bir neçə gün çəkir."
     },
     {
+      "q": "Mobil tətbiq sifariş etmək üçün nə hazırlamaq lazımdır?",
+      "a": "Tətbiqin məqsədi və ilk versiya üçün 3–5 əsas funksiya, bəyəndiyiniz bir neçə tətbiqin adı, loqo və məzmun kifayətdir. Kartla ödəniş olacaqsa, bank və ya ödəniş provayderi ilə müqaviləyə, App Store üçün isə şirkət adına Developer hesabına əvvəlcədən başlamaq vaxta qənaət edir."
+    },
+    {
       "q": "Tətbiq həm iPhone, həm Android-də işləyəcək?",
       "a": "Bəli. Tətbiqi bir kod bazası ilə hər iki platforma üçün hazırlayırıq, ona görə ayrıca iki tətbiq sifariş etməyə ehtiyac qalmır."
     },
@@ -242,6 +264,10 @@
     {
       "q": "Native tətbiq yoxsa iki platforma üçün bir kod bazası?",
       "a": "Native tətbiq iPhone və Android üçün ayrıca yazılır, yəni iki ayrı layihə deməkdir. Bir kod bazası ilə hazırlanan tətbiq hər iki platformada işləyir və daha qısa müddətə hazır olur. Biznes tətbiqlərinin əksəriyyəti üçün bir kod bazası kifayətdir, biz də belə hazırlayırıq."
+    },
+    {
+      "q": "Tətbiq yayımlandıqdan sonra dəyişiklik etmək olur?",
+      "a": "Bəli. Məhsullar, qiymətlər və xəbərlər kimi məzmunu idarəetmə panelindən özünüz dəyişirsiniz və bu, tətbiqin yenilənməsini tələb etmir. Yeni ekran və ya funksiya isə yeni versiya kimi hazırlanır və App Store ilə Google Play yoxlamasından keçir."
     }
   ]
 }

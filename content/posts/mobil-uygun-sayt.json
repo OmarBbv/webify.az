@@ -16,7 +16,8 @@
       "h2": "Google mobil versiyaya baxır",
       "paras": [
         "Google saytları qiymətləndirərkən əsasən mobil versiyanı əsas götürür. Yəni kompüterdə hər şey gözəl görünsə də, telefonda mətn kiçikdirsə, düymələr bir-birinə yapışıbsa və ya sayt gec açılırsa, bu, sıralamaya mənfi təsir edir.",
-        "Bu, ayrıca mobil sayt hazırlamaq demək deyil. Müasir yanaşma birdir: eyni sayt ekran ölçüsünə görə uyğunlaşır."
+        "Bu, ayrıca mobil sayt hazırlamaq demək deyil. Müasir yanaşma birdir: eyni sayt ekran ölçüsünə görə uyğunlaşır.",
+        "Telefona yüklənən ayrıca proqram, yəni mobil tətbiq isə başqa məsələdir: o, əsasən mövcud müştərilərin təkrar sifarişi, rezervasiyası və push bildirişləri üçün lazım olur. Yeni müştərini Google-dan yenə də mobil uyğun sayt gətirir. Fərqi <a href=\"/mobil-tetbiq-hazirlanmasi\">mobil tətbiq hazırlanması</a> səhifəmizdə ətraflı izah etmişik."
       ]
     },
     {
