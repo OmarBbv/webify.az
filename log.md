@@ -2,6 +2,22 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-12-25
+**Sıra** (Search Console, son gün 2026-12-24): 7g 4 klik (əvvəl 5), 364 göstərilmə (402), orta mövqe 10.6 (10.0) ↓.
+- ↓ sayt hazırlanması 36.0 (dünən 20.0; 7g orta 41.3, 28g 32.4) — /sayt-hazirlanmasi dondurma testinin 6-cı günü, toxunulmadı. sayt hazirlanmasi o gün yox (7g 16.7, 28g 10.1).
+- ↑ sayt sifarişi 7.0 (7g əvvəl 12.0; 7g orta 8.7) — amma ən yaxşı səhifə /korporativ-sayt (28g-də /sayt-sifarisi, /korporativ-sayt, /ru üçlüyü — kannibalizasiya davam edir). sayt sifarisi 7g 7.4.
+- sayt yaratmaq 9.0 (7g əvvəl 7.7; 7g 9.2) — yenə /bloq/sayt-yaratmaq-neceye-basa-gelir.
+- seo xidməti 32.3 (7g 31.8, 28g 19.9; 12-24 dəyişikliyi üçün hələ data yoxdur). onlayn mağaza hazırlanması 7g 13.3. создание сайтов баку 5.0.
+- Yeni: sayt acmaq qiymeti (5, /sayt-qiymetleri 8.0), ux (4), заказать сайт и продвижение (2), pulsuz sayt yaratmaq, domen almaq, купить сайт (1-er).
+- 28g səhifələr: /sayt-hazirlanmasi 155 (24.8, 3 klik), /sayt-nece-yaradilir 80 (10.1), /sayt-sifarisi 76 (10.3, 0 klik), /bloq/coxdilli-sayt 51 (8.7), /ru 43 (10.3), /onlayn-magaza 42 (20.7), /seo-xidmeti 40 (18.6), /korporativ-sayt 30 (8.4).
+**Edildi:**
+- Cümə (3a), amma yeni yazı yazılmadı: yeni informativ sorğuların tələbi 1–5 göstərilmədir və mövcud səhifələrlə əhatə olunub (sayt acmaq qiymeti → /sayt-qiymetleri, pulsuz sayt yaratmaq → /sayt-nece-yaradilir bölməsi, domen almaq → /bloq/domen-ve-hostinq-nedir, ux → /bloq/ui-ux-nedir). "bir səhifəli sayt hazırlanması" (28g 10, 23.3) xidmət sorğusudur və /bloq/landing-page-nedir ilə üst-üstə düşərdi.
+- 2a090e7: /korporativ-sayt gücləndirildi (3b; son 7 gündə işlənməyən, orta mövqeyi 8-dən pis namizədlər arasında ən çox göstərilmə: 28g 30, 8.4; son dəyişiklik 12-09). Sorğular (28g): sayt sifarisi 13 / 7.1, sayt sifarişi 10 / 8.5, korporativ sayt 3 / 2.0, iki dilli sayt hazırlanması 3 / 18.0. Title 70 → 57 simvol ("Korporativ Sayt Hazırlanması Bakıda: 1.000 ₼-dan | Webify", og:title də). Yeni "Korporativ sayt, yoxsa landing page?" bölməsi: landing / korporativ / mağaza müqayisə cədvəli (qiymət və müddətlər /sayt-qiymetleri-dən), korporativ saytın lazım olduğu 5 hal, /bloq/landing-page-nedir, /onlayn-magaza-yaradilmasi, /bloq/sayt-nedir-saytin-novleri və "sayt sifarişi" anchor-u ilə /sayt-sifarisi linki (kannibalizasiyanı azaltmaq üçün). 2 yeni FAQ (hansı səhifələr mütləq olmalıdır; SEO daxildirmi → /seo-xidmeti), cəmi 9 FAQ, JSON-LD ilə. Daxili link: /bloq/landing-page-nedir → /korporativ-sayt ("korporativ sayt"). Yeni fakt yoxdur. build və seo-check: 0 xəta, 1 xəbərdarlıq (404.html). Canlıda yoxlanıldı. Müqayisə: 01-08.
+- CTR: bloq yazılarında 4–15 mövqedə göstərilməsi çox olanlar son 2 həftədə dəyişib (coxdilli-sayt, saytin-yenilenmesi) və ya yeni (google-business-profile 8.9, 36 göstərilmə, 0 klik — 01-01-də baxmaq olar) — toxunulmadı.
+**Rəqiblər:** "korporativ sayt hazırlanması Bakı": lalafo elanları (50–1.000 AZN), SaytPro (GoodFirms: korporativ 1.300 AZN-dən; Clutch, Manifest, TechBehemoths), Markup Agency, workspace.ru və Clutch kataloqları. "sayt sifarişi Bakı qiymət": lalafo (120 AZN-dən), workspace.ru "sayt pod klyuç" kalkulyatoru, SaytPro rəyləri. "sayt hazırlanması Bakı": eyni siyahı + Codezilla Studio (LinkedIn), hostragons açılış siyahısı. Dəyişməyib; agentlik saytlarından çox kataloq və elan üstündür.
+**Sahibin qərarı lazımdır:** Clutch/GoodFirms/TechBehemoths kataloq profilləri (hər üç əsas sorğuda yenə kataloqlar üstündür). /seo-xidmeti üçün "ən çox 2 həftədə bir" qaydası (12-24 qeydinə bax).
+**Növbəti addım:** Şənbə (3b): son 7 gündə işlənməyən namizəd yoxdursa (/sayt-qiymetleri mövqeyi 7.1-dir), CTR işi: /bloq/google-business-profile-nece-acilir (8.9, 0 klik). 12-28-də /sayt-hazirlanmasi, 01-02 /sayt-sifarisi, 01-04 test nəticəsi, 01-06 /ru, 01-07 /seo-xidmeti, 01-08 /korporativ-sayt müqayisəsi.
+
 ## 2026-12-24
 **Sıra** (Search Console, son gün 2026-12-23): 7g 5 klik (əvvəl 4), 352 göstərilmə (411), orta mövqe 10.4 (10.1) ↓ (dünənki 10.7-dən yaxşı).
 - ↑ sayt hazırlanması 20.0 (7g orta 43.2, 28g 32.2; /sayt-hazirlanmasi dondurma testinin 5-ci günü, toxunulmadı), sayt hazirlanmasi 7g 16.5.
