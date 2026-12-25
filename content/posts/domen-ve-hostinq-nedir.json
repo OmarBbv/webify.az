@@ -2,9 +2,10 @@
   "slug": "domen-ve-hostinq-nedir",
   "title": "Domen və hostinq nədir? Necə seçmək lazımdır",
   "h1": "Domen və hostinq <span>nədir</span>?",
-  "metaTitle": "Domen və Hostinq Nədir? .az Domeni Necə Alınır | Webify",
-  "description": "Domen və hostinq nədir, arasındakı fərq nədir, .az domeni necə alınır və hansı hostinqi seçmək lazımdır. Sadə dildə izah.",
+  "metaTitle": "Domen Almaq: .az Domeni Necə Alınır, Hostinq Nədir | Webify",
+  "description": "Domen almaq qaydası: .az domeni hansı registratordan alınır, hansı məlumatlar istənilir və necə uzadılır. Hostinq nədir və necə seçilir, sadə dildə.",
   "date": "2026-09-22",
+  "updated": "2026-12-16",
   "cta": "Domen və hostinq seçimində kömək lazımdır?",
   "sections": [
     {
@@ -25,10 +26,18 @@
       ]
     },
     {
-      "h2": ".az domeni necə alınır?",
+      "h2": "Domen almaq: .az domeni necə alınır?",
       "paras": [
-        "Domeni yerli registrator şirkətlər vasitəsilə almaq olar. Əvvəlcə istədiyiniz adın boş olduğunu yoxlayırsınız, sonra qeydiyyat üçün müraciət edirsiniz. Bəzi domen zonalarında qeydiyyat üçün şirkət sənədləri tələb oluna bilər, ona görə registratorun şərtlərini əvvəlcədən oxuyun.",
+        "Rəsmi .az reyestrinin (<a href=\"https://whois.az/\" target=\"_blank\" rel=\"noopener\">whois.az</a>) məlumatına görə, Azərbaycan rezidentləri domeni yalnız akkreditə olunmuş registratorlardan ala bilər. 2026-cı ilin dekabrında siyahıda iki registrator var: <strong>online.az</strong> və <strong>smarthost.az</strong>. Qeydiyyat qaydaları Nazirlər Kabinetinin 2019-cu il 25 fevral tarixli 63 nömrəli qərarı ilə təsdiq edilib.",
         "Ən vacib qayda: <strong>domen sizin və ya şirkətinizin adına qeydiyyatdan keçməlidir.</strong> Saytı hazırlayan şirkətin adına yazılsa, gələcəkdə əməkdaşlıq bitəndə ünvanınızı itirmək riski yaranır."
+      ],
+      "list": [
+        "<strong>Adı seçin.</strong> Qısa, tələffüzü və yazılışı asan olsun.",
+        "<strong>Boş olduğunu yoxlayın.</strong> whois.az-da və ya registratorun saytında axtarış edin.",
+        "<strong>Hesab açın.</strong> Fiziki şəxsdən şəxsiyyət sənədi və əlaqə məlumatları, sahibkar və şirkətdən əlavə olaraq VÖEN istənilir.",
+        "<strong>Müddəti seçib ödəyin.</strong> Qeydiyyat ən azı bir illikdir, ödəniş illər üzrə manatla hesablanır.",
+        "<strong>Domeni sayta bağlayın.</strong> Registratorun panelində DNS və ya name server ayarlarını hostinqə yönləndirin.",
+        "<strong>Uzatmanı unutmayın.</strong> Registrator müddət bitməzdən ən azı bir ay əvvəl e-poçtla xəbər verməlidir. Vaxtında uzatmasanız, domen xidməti dayandırılır."
       ]
     },
     {
@@ -56,7 +65,7 @@
       "h2": "Vacib qeyd",
       "paras": [
         "Domen, hostinq və saytın özünə aid bütün giriş məlumatları sizdə olmalıdır. Onları bir yerdə yazıb saxlayın. Bu, sonradan komanda dəyişəndə ən çox problem yaradan məsələdir.",
-        "Sayt hazırlatmaq barədə ümumi məlumat üçün <a href=\"/sayt-nece-yaradilir\">sayt necə yaradılır</a> bələdçimizə baxa bilərsiniz. Domen və hostinqin sayt qiymətinə daxil olub-olmadığını <a href=\"/sayt-hazirlanmasi\">saytların hazırlanması</a> səhifəsindəki suallarda izah etmişik."
+        "Sayt hazırlatmaq barədə ümumi məlumat üçün <a href=\"/sayt-nece-yaradilir\">sayt yaratmaq</a> bələdçimizə baxa bilərsiniz. Domen və hostinqin sayt qiymətinə daxil olub-olmadığını <a href=\"/sayt-hazirlanmasi\">saytların hazırlanması</a> səhifəsindəki suallarda izah etmişik."
       ]
     }
   ],
@@ -72,6 +81,14 @@
     {
       "q": "Hostinqsiz sayt olarmı?",
       "a": "Xeyr, saytın faylları hardasa saxlanmalıdır. Amma statik saytlar üçün bulud platformalarının pulsuz planları var."
+    },
+    {
+      "q": "Domen almaq neçəyə başa gəlir?",
+      "a": "Qiymət seçdiyiniz zonadan və registratordan asılıdır, ödəniş illikdir. Alarkən yalnız ilk ilin yox, uzatmanın da qiymətini yoxlayın."
+    },
+    {
+      "q": "Domen aldım, sayt avtomatik açılacaq?",
+      "a": "Xeyr. Domen yalnız ünvandır. Saytın açılması üçün saytın özü və hostinq lazımdır, domen də həmin hostinqə yönləndirilməlidir."
     }
   ],
   "service": {

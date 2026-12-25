@@ -1,10 +1,11 @@
 {
   "slug": "sayt-yaratmaq-neceye-basa-gelir",
-  "title": "Sayt yaratmaq neçəyə başa gəlir?",
-  "h1": "Sayt yaratmaq <span>neçəyə</span> başa gəlir?",
-  "metaTitle": "Sayt Yaratmaq Neçəyə Başa Gəlir? | Webify",
+  "title": "Saytın qiyməti neçəyə başa gəlir?",
+  "h1": "Saytın qiyməti <span>neçəyə</span> başa gəlir?",
+  "metaTitle": "Saytın Qiyməti Neçəyə Başa Gəlir? | Webify",
   "description": "Saytın qiyməti nədən asılıdır: səhifə sayı, dizayn, funksiyalar, domen və hostinq. Qiymət təklifini oxumağı və gizli xərcləri görməyi izah edirik.",
   "date": "2026-09-22",
+  "updated": "2026-12-16",
   "cta": "Layihəniz üçün dəqiq qiymət istəyirsiniz?",
   "sections": [
     {
@@ -59,7 +60,7 @@
   ],
   "faq": [
     {
-      "q": "Sayt yaratmaq neçə gün çəkir?",
+      "q": "Sayt neçə günə hazır olur?",
       "a": "Funksionallıqdan asılı olaraq 5 gündən 30 günədək. Landing page bir neçə günə, onlayn mağaza isə bir neçə həftəyə hazır olur."
     },
     {
