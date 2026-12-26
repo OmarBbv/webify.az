@@ -3,8 +3,8 @@
   "crumb": "Sayt sifarişi",
   "serviceType": "Sayt sifarişi",
   "serviceName": "Sayt sifarişi – veb saytların sifarişlə hazırlanması",
-  "metaTitle": "Sayt Sifarişi Bakıda: 5–30 Günə Təhvil | Webify",
-  "description": "Sayt sifarişi necə verilir: müraciət, qiymət təklifi, müqavilə, dizayn və təhvil. Nə hazırlamalı, ödəniş necə aparılır və sayt neçə günə hazır olur.",
+  "metaTitle": "Sayt Sifarişi Bakıda: 500 ₼-dan, 5–30 Günə | Webify",
+  "description": "Sayt sifarişi necə verilir: pulsuz konsultasiya, yazılı qiymət təklifi, müqavilə, dizayn və təhvil. Qiymət 500 ₼-dan, sayt 5–30 günə hazır olur.",
   "h1": "Sayt <span>sifarişi</span> Bakıda",
   "cta": "Sayt sifarişi vermək istəyirsiniz?",
   "sections": [
@@ -196,6 +196,14 @@
     {
       "q": "Sayt sifarişini kiçik başlayıb sonra genişləndirmək olar?",
       "a": "Bəli. Məsələn, əvvəl <a href=\"/korporativ-sayt\">korporativ sayt</a> və ya landing page ilə başlayıb sonradan onlayn mağaza bölməsi və ya yeni dillər əlavə etmək olar. Gələcək planlarınızı ilk söhbətdə deyin ki, struktur ona görə qurulsun."
+    },
+    {
+      "q": "Veb sayt sifarişi neçə günə hazır olur?",
+      "a": "Müddət saytın həcmindən asılıdır və 5 gündən 30 günədək dəyişir: landing page bir neçə günə, <a href=\"/korporativ-sayt\">korporativ sayt</a> və onlayn mağaza isə bir neçə həftəyə hazır olur. Dəqiq müddət hər mərhələ üzrə yazılı təklifdə göstərilir."
+    },
+    {
+      "q": "Sayt sifarişində ödəniş necə aparılır?",
+      "a": "Ödəniş iki hissəyə bölünür: iş ilkin ödənişlə başlayır, qalan hissə isə sayt tamamlanıb sizə göstəriləndən sonra ödənilir. Beləliklə nəticəni görmədən tam məbləği ödəmirsiniz. Növlər üzrə qiymət aralıqları <a href=\"/sayt-qiymetleri\">sayt qiymətləri</a> səhifəsindədir."
     }
   ]
 }

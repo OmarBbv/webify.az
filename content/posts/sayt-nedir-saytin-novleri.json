@@ -16,7 +16,7 @@
     {
       "h2": "Sayt nədən ibarətdir?",
       "paras": [
-        "Ziyarətçi ünvanı brauzerə yazanda arxa planda bir neçə hissə birlikdə işləyir. Bunları bilmək sifariş verərkən nəyin üçün ödəniş etdiyinizi anlamağa kömək edir."
+        "Ziyarətçi ünvanı brauzerə yazanda arxa planda bir neçə hissə birlikdə işləyir. Bunları bilmək <a href=\"/sayt-sifarisi\">veb sayt sifarişi</a> verərkən nəyin üçün ödəniş etdiyinizi anlamağa kömək edir."
       ],
       "list": [
         "Domen: saytın ünvanı. Onun nə olduğunu və necə seçildiyini <a href=\"/bloq/domen-ve-hostinq-nedir\">domen və hostinq</a> yazısında ətraflı izah etmişik.",
