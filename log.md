@@ -2,6 +2,21 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-12-26
+**Sıra** (Search Console, son gün 2026-12-25): 7g 6 klik (əvvəl 5), 385 göstərilmə (408), orta mövqe 11.8 (10.4) ↓.
+- ↑ sayt sifarişi 5.0 (7g əvvəl 7.0; 7g orta 8.7, 15 göstərilmə) — ən yaxşı səhifə yenə /korporativ-sayt (kannibalizasiya: 28g-də /sayt-sifarisi 31 göstərilmə / 8.1). sayt sifarisi o gün yox (7g 7.7).
+- sayt yaratmaq 9.0 (7g əvvəl 10.0; 7g 9.4) — /bloq/sayt-yaratmaq-neceye-basa-gelir.
+- ↑ sayt hazırlanması 32.0 (dünən 36.0; 7g 37.7, 28g 31.9), ↓ sayt hazirlanmasi 49.0 (7g 24.8) — /sayt-hazirlanmasi dondurma testinin 7-ci günü, toxunulmadı. saytların hazırlanması 44.0, saytlarin yaradilmasi 83.0 (/sayt-nece-yaradilir).
+- seo xidməti 26.8 (7g 30.4, 28g 21.3). onlayn mağaza hazırlanması 7g 15.5.
+- Yeni: sayt acmaq qiymeti (6, /sayt-qiymetleri 8.2), мобильное приложение (4), заказать сайт и продвижение (2), domen almaq, mobil tedbiqlerin hazirlanmasi, студия разработки сайтов (1-er).
+- 28g səhifələr: /sayt-hazirlanmasi 155 (23.6, 3 klik), /sayt-nece-yaradilir 81 (11.0), /sayt-sifarisi 78 (10.4, 0 klik), /bloq/coxdilli-sayt 53 (8.6), /ru 46 (10.3), /seo-xidmeti 45 (19.7), /onlayn-magaza 44 (20.6), /korporativ-sayt 33 (8.4), /mobil-tetbiq 10 (16.1), /sayt-qiymetleri 8 (7.4).
+**Edildi:**
+- 02df2b7: /sayt-sifarisi gücləndirildi (3b, şənbə). Seçim: /sayt-hazirlanmasi testdədir; /sayt-sifarisi son dəfə 12-19-da işlənib (7 gün keçib, 12-22 presedenti kimi) və qalan namizədlər arasında ən çox göstərilmə (78, 10.4, 0 klik). Sorğular (28g): sayt sifarişi 31 / 8.1, sayt sifarisi 16 / 5.9, veb syat sifarisi 16 / 15.9, sayt 7 / 7.4, vebsayt sifarişi 3 / 9.3, veb sayt sifarişi 3 / 32.3. Səhifə artıq geniş olduğu üçün (9 bölmə) bu dəfə CTR-a fokus: 1-ci səhifədə 0 klik. Title "Sayt Sifarişi Bakıda: 5–30 Günə Təhvil" → "Sayt Sifarişi Bakıda: 500 ₼-dan, 5–30 Günə | Webify" (51 simvol; 500 ₼ /sayt-qiymetleri-dəki landing page qiymətidir). Description: pulsuz konsultasiya, yazılı təklif, 500 ₼-dan, 5–30 gün (144). 2 yeni FAQ (Veb sayt sifarişi neçə günə hazır olur?; Sayt sifarişində ödəniş necə aparılır? → /korporativ-sayt, /sayt-qiymetleri linkləri), 14 FAQ, JSON-LD ilə. Daxili link: /bloq/sayt-nedir-saytin-novleri → /sayt-sifarisi ("veb sayt sifarişi"). Yeni fakt yoxdur (hamısı səhifədə/qiymət səhifəsində var idi). build və seo-check: 0 xəta, 1 xəbərdarlıq (404.html). Qeyd: 01-02-dəki 12-19 müqayisəsi indi "12-19 + 12-26 birlikdə" kimi; CTR təsiri üçün 01-09-da klik/göstərilməyə bax.
+- CTR (bloq): /bloq/google-business-profile-nece-acilir (35, 9.0, 0 klik) sorğuları naviqasiya xarakterlidir ("google biznes", "biznes.google.com") — title dəyişikliyi kömək etməz, toxunulmadı.
+**Rəqiblər:** "sayt sifarişi Bakı": SaytPro (Clutch, Manifest, TechBehemoths), workspace.ru kataloqu, lalafo elanları, LinkedIn profilləri, My Digital Home (Sortlist) — dəyişməyib. "sayt acmaq qiymeti": lalafo elanları, hostragons domen qiymətləri, azhosting.az bloqu "Veb sayt hazırlanması qiyməti 2026" (yeni rəqib məzmunu; bizim /sayt-qiymetleri və /bloq/sayt-yaratmaq-neceye-basa-gelir bunu əhatə edir).
+**Sahibin qərarı lazımdır:** Clutch/GoodFirms/TechBehemoths kataloq profilləri (bütün əsas sorğularda kataloqlar üstündür) — açıq qalır. /seo-xidmeti üçün "2 həftədə bir" qaydası (12-24 qeydi).
+**Növbəti addım:** Bazar (3b): son 7 gündə işlənməyən namizəd demək olar qalmır (/mobil-tetbiq 12-20-də, 10 göstərilmə, 16.1 — 12-27-də 7 gün dolur). "sayt acmaq qiymeti" /sayt-qiymetleri-də 8.2-dədir — mövqe 8-dən yaxşıdır, amma 6 göstərilmə artırsa 3b namizədi. 12-28 /sayt-hazirlanmasi, 01-02 /sayt-sifarisi, 01-04 test nəticəsi, 01-06 /ru, 01-07 /seo-xidmeti, 01-08 /korporativ-sayt, 01-09 /sayt-sifarisi CTR.
+
 ## 2026-12-25
 **Sıra** (Search Console, son gün 2026-12-24): 7g 4 klik (əvvəl 5), 364 göstərilmə (402), orta mövqe 10.6 (10.0) ↓.
 - ↓ sayt hazırlanması 36.0 (dünən 20.0; 7g orta 41.3, 28g 32.4) — /sayt-hazirlanmasi dondurma testinin 6-cı günü, toxunulmadı. sayt hazirlanmasi o gün yox (7g 16.7, 28g 10.1).
