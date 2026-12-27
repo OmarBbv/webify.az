@@ -45,7 +45,8 @@
       "h2": "Dizayn satışa necə təsir edir?",
       "paras": [
         "Ziyarətçi saytda üç sual verir: bu nədir, mənə fayda verirmi, indi nə etməliyəm? Yaxşı UX bu üç suala baxış boyu cavab verir.",
-        "Ona görə dizayn işini rənglərdən deyil, strukturdan başlamaq lazımdır: hansı səhifələr olacaq, hər səhifədə hansı ardıcıllıqla nə deyiləcək, hansı addım əsas olacaq."
+        "Ona görə dizayn işini rənglərdən deyil, strukturdan başlamaq lazımdır: hansı səhifələr olacaq, hər səhifədə hansı ardıcıllıqla nə deyiləcək, hansı addım əsas olacaq.",
+        "Eyni qaydalar telefona yüklənən tətbiqə də aiddir: kiçik ekranda hər artıq addım istifadəçini itirir. Ona görə <a href=\"/mobil-tetbiq-hazirlanmasi\">mobil tətbiq hazırlanması</a> zamanı da işə rənglərdən deyil, ekranların ardıcıllığını yoxlayan prototipdən başlayırıq."
       ]
     },
     {

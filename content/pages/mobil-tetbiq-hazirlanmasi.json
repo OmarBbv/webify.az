@@ -268,6 +268,14 @@
     {
       "q": "Tətbiq yayımlandıqdan sonra dəyişiklik etmək olur?",
       "a": "Bəli. Məhsullar, qiymətlər və xəbərlər kimi məzmunu idarəetmə panelindən özünüz dəyişirsiniz və bu, tətbiqin yenilənməsini tələb etmir. Yeni ekran və ya funksiya isə yeni versiya kimi hazırlanır və App Store ilə Google Play yoxlamasından keçir."
+    },
+    {
+      "q": "Mobil tətbiq hazır olandan sonra hansı xərclər qalır?",
+      "a": "Dəyişməyən xərc mağaza hesablarıdır: App Store üçün Apple Developer hesabı ildə 99 $, Google Play üçün isə bir dəfəlik 25 $ ödənişdir. Hesablar şirkətinizin adına açılır. Server hissəsi və sonradan əlavə ediləcək funksiyalar tətbiqin həcmindən asılıdır, bunları yazılı təklifdə qeyd edirik."
+    },
+    {
+      "q": "Müştərilər tətbiqi necə tapacaq?",
+      "a": "App Store və Google Play-də tətbiq adı, təsviri və ekran şəkilləri ilə axtarışda tapılır; mağaza səhifəsinin mətn və şəkillərini yerləşdirmə zamanı biz hazırlayırıq. Google axtarışında isə tətbiq deyil, sayt görünür. Ona görə tətbiqin linkini saytda, Instagram-da və mövcud müştərilərə göndərilən mesajlarda paylaşmaq ən sürətli yoldur. Saytın Google-da yuxarı çıxması üçün <a href=\"/seo-xidmeti\">SEO xidməti</a> səhifəsinə baxın."
     }
   ]
 }
