@@ -2,6 +2,20 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-12-27
+**Sıra** (Search Console, son gün 2026-12-26): 7g 6 klik (əvvəl 4), 389 göstərilmə (365), orta mövqe 11.6 (11.2) ↓.
+- sayt sifarişi 5.5 (7g orta 8.6, 19 göstərilmə; 28g 8.2) — ən yaxşı səhifə yenə /korporativ-sayt (kannibalizasiya: 28g-də əsas /sayt-sifarisi, 3 səhifə). sayt sifarisi 8.0 (7g 7.8).
+- sayt hazırlanması o gün yox (7g orta 23.2 ↑, 7g əvvəl 90.0; 28g 32.8), sayt hazirlanmasi 7g 21.0 (28g 11.9) — /sayt-hazirlanmasi dondurma testinin 8-ci günü, toxunulmadı.
+- sayt yaratmaq 7g 9.6 (28g 10.2, 97 göstərilmə, 2 səhifə). seo xidməti 27.8 (7g 30.0, 28g 23.5). onlayn mağaza hazırlanması 7g 18.0 (28g 14.1).
+- Yeni: мобильное приложение (4, /ru/mobilnoe-prilozhenie 57.5), заказать сайт и продвижение (2), mobil tedbiqlerin hazirlanmasi, студия разработки сайтов, создание сайта заказать, veb sayt necə yazılır, bloq nədir (1-er).
+- 28g səhifələr: /sayt-hazirlanmasi 153 (24.1, 3 klik), /sayt-nece-yaradilir 81 (11.0), /sayt-sifarisi 80 (10.5, 0 klik), /bloq/coxdilli-sayt 56 (8.6), /seo-xidmeti 49 (20.8), /ru 47 (10.2), /onlayn-magaza 44 (20.6), /korporativ-sayt 37 (8.2), /mobil-tetbiq 10 (16.1), /sayt-qiymetleri 8 (7.4).
+**Edildi:**
+- d9433fa: /mobil-tetbiq-hazirlanmasi gücləndirildi (3b, bazar). Seçim: son 7 gündə (12-21..12-27) işlənməyən, orta mövqeyi 8-dən pis yeganə namizəd (28g 10 göstərilmə, 16.1; son dəyişiklik 12-20); /sayt-hazirlanmasi testdədir, /sayt-qiymetleri 7.4-dədir. Sorğular (28g): mobil tətbiqlərin hazırlanması 4 / 20.0, mobil tətbiq hazırlanması 3 / 10.3, mobil tədbiq, tətbiq, mobil tedbiqlerin hazirlanmasi (1-er). Səhifə artıq geniş olduğu üçün (10 bölmə) və dekabr genişləndirmələrindən sonrakı pisləşmə müşahidəsinə görə yüngül dəyişiklik: 2 yeni FAQ (hazır olandan sonra hansı xərclər qalır — Apple 99 $/il, Google Play 25 $, səhifədəki faktlar; müştərilər tətbiqi necə tapacaq — mağaza səhifəsi, saytla tanıtım, /seo-xidmeti linki), 13 FAQ, JSON-LD ilə. Daxili link: /bloq/ui-ux-nedir → /mobil-tetbiq-hazirlanmasi ("mobil tətbiq hazırlanması", prototip mərhələsi barədə cümlə).
+- Eyni commit (CTR): /bloq/sayt-yedekleme-nedir ("yedəkləmə nədir" 28g 13 göstərilmə, 3.6, 0 klik; title 11-30-dan dəyişməyib). Sorğu ümumidir, köhnə title yalnız sayta yönəlmişdi: "Yedəkləmə (Backup) Nədir? Sadə İzah və Qaydalar | Webify" (56), description birbaşa tərif ilə başlayır (156). build və seo-check: 0 xəta, 1 xəbərdarlıq (404.html). Canlıda yoxlanıldı. Müqayisə: 01-10.
+**Rəqiblər:** "mobil tətbiq hazırlanması Bakı": TechBehemoths kataloqu (Bakı və Azərbaycan siyahıları), sigosoft.com/az (sahəyə görə tətbiq səhifələri, Flutter/React Native tövsiyəsi), hostragons bloqu (mağazaya yerləşdirmə prosesi, native vs çarpaz platforma), App Store səhifələri — yerli agentlik xidmət səhifəsi demək olar yoxdur. "sayt hazırlanması Bakı qiymət": lalafo elanları (2–250 AZN), workspace.ru kalkulyatoru, SaytPro (Clutch) — dəyişməyib. "yedəkləmə nədir": hostragons (yedək növləri: tam, artımlı, diferensial, bulud/hibrid), Wikipedia, AWS/IBM — bizim yazıda yedək növləri bölməsi yoxdur (CTR təsiri zəif olarsa, gələcək bölmə namizədi).
+**Sahibin qərarı lazımdır:** Clutch/GoodFirms/TechBehemoths kataloq profilləri (mobil sorğuda da TechBehemoths üstündür) — açıq qalır. /seo-xidmeti üçün "2 həftədə bir" qaydası — 01-04 test nəticəsindən sonra.
+**Növbəti addım:** Bazar ertəsi (3a): yeni informativ sorğuların tələbi 1 göstərilmədir ("veb sayt necə yazılır" → /sayt-nece-yaradilir, "bloq nədir" — tələb zəif); data yoxdursa 3b, amma son 7 gündə işlənməyən namizəd qalmır → CTR işi və ya 12-28 /sayt-hazirlanmasi müqayisəsi. 01-02 /sayt-sifarisi, 01-04 test nəticəsi, 01-05 /onlayn-magaza, 01-06 /ru, 01-07 /seo-xidmeti, 01-08 /korporativ-sayt, 01-09 /sayt-sifarisi CTR, 01-10 /mobil-tetbiq + yedəkləmə CTR.
+
 ## 2026-12-26
 **Sıra** (Search Console, son gün 2026-12-25): 7g 6 klik (əvvəl 5), 385 göstərilmə (408), orta mövqe 11.8 (10.4) ↓.
 - ↑ sayt sifarişi 5.0 (7g əvvəl 7.0; 7g orta 8.7, 15 göstərilmə) — ən yaxşı səhifə yenə /korporativ-sayt (kannibalizasiya: 28g-də /sayt-sifarisi 31 göstərilmə / 8.1). sayt sifarisi o gün yox (7g 7.7).
