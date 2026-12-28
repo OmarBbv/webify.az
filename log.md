@@ -2,6 +2,20 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-12-28
+**Sıra** (Search Console, son gün 2026-12-27): 7g 5 klik (əvvəl 6), 424 göstərilmə (345) ↑, orta mövqe 10.9 (11.4) ↑.
+- sayt sifarişi 7.0 (7g əvvəl 10.0; 7g orta 8.4, 22 göstərilmə) — ən yaxşı səhifə yenə /korporativ-sayt (28g: /sayt-sifarisi, /korporativ-sayt, /ru — kannibalizasiya). sayt sifarisi 7.0 (7g 7.6).
+- ↑ sayt yaratmaq 8.0 (7g əvvəl 10.0; 7g 10.2, 28g 100 göstərilmə / 10.3) — /bloq/sayt-yaratmaq-neceye-basa-gelir (28g-də əsas /sayt-nece-yaradilir).
+- sayt hazırlanması o gün yox (7g 23.2, 28g 22.2), sayt hazirlanmasi 7g 21.0 (28g 11.1), saytlarin hazirlanmasi 29.0 — /sayt-hazirlanmasi dondurma testi, toxunulmadı.
+- ↓ seo xidməti 36.0 (7g 30.9, 28g 21.7). onlayn mağaza hazırlanması 7g 19.0 (28g 14.3). RU: создание сайтов баку 6.0, разработка сайтов баку 6.0, заказать сайт 1.0, заказать сайт баку 5.0.
+- Yeni: мобильное приложение (8, /ru/mobilnoe-prilozhenie 33), заказать сайт и продвижение (2), bloq nədir (2), magaza, создание сайта заказать, veb sayt necə yazılır, mobil tədbiq (1-er).
+- 28g səhifələr: /sayt-hazirlanmasi 149 (22.5, 3 klik), /sayt-nece-yaradilir 81 (11.0), /sayt-sifarisi 81 (10.6, 0 klik), /bloq/coxdilli-sayt 59 (8.5), /ru 52 (9.8), /seo-xidmeti 50 (21.1), /onlayn-magaza 44 (20.9), /korporativ-sayt 43 (8.2), /mobil-tetbiq 12 (16.8), /sayt-qiymetleri 9 (7.2).
+**Edildi:**
+- d0bff23: yeni yazı /bloq/bloq-nedir (3a, bazar ertəsi). Hədəf: "bloq nədir" (bütün dövr 3 göstərilmə, oktyabr və dekabrda; yeganə səhifə /bloq siyahısı, mövqe 10.0) — informativ sorğu, uyğun yazı yox idi. Digər informativ sorğular (yedəkləmə, domen, sayt acmaq qiymeti, səhifə necə yazılır, shopify baki) mövcud səhifələrlə əhatə olunub. Tələb azdır, amma 3b üçün son 7 gündə işlənməyən namizəd qalmırdı (/sayt-hazirlanmasi testdədir, /sayt-qiymetleri 7.2). Yazı: ~990 söz, 9 bölmə (bloq/sayt/sosial şəbəkə fərqi, növlər, biznesə faydası, nə vaxt lazım deyil, mövzu mənbələri, yaxşı yazının qaydaları, tezlik, ölçmə, platforma), 4 FAQ. Linklər: /seo-xidmeti, /sayt-hazirlanmasi, /korporativ-sayt, /bloq/seo-nedir, /bloq/sayt-ucun-metn-nece-yazilir, /bloq/sayti-google-a-nece-elave-etmek-olar; /bloq/seo-nedir-dən yeni yazıya link. metaTitle 50, description 144. build və seo-check: 0 xəta, 1 xəbərdarlıq (404.html). Canlıda 200.
+**Rəqiblər:** "bloq nədir": Azərbaycan dilində tərif məzmunu demək olar yoxdur — nəticələri "Bloq" blokçeyn şirkəti (bloq.com, coindesk) tutur; yerli izah yazısı üçün boş yer. "sayt hazırlanması Bakı": lalafo elanları (5–1.490 AZN), SaytPro (Clutch, GoodFirms — korporativ 1.300 AZN-dən, TechBehemoths, Manifest), workspace.ru, LinkedIn profilləri, hostragons açılış siyahısı — dəyişməyib. "sayt yaratmaq": hostragons (qurucu vs CMS, yaradılma dəyəri), Taplink AI / Gamma AI qurucuları, rus və türk təlimatları — AZ dilində addım-addım tam bələdçi az; /sayt-nece-yaradilir üçün "AI qurucuları ilə sayt" sualı namizəddir.
+**Sahibin qərarı lazımdır:** Clutch/GoodFirms/TechBehemoths kataloq profilləri — açıq qalır (əsas sorğularda yenə kataloqlar üstündür).
+**Növbəti addım:** Çərşənbə axşamı (3b): /seo-xidmeti 12-24-dən 7 gün keçir (36.0, ↓) — amma 01-04 test nəticəsinə qədər "2 həftədə bir" sualı açıqdır, yüngül dəyişiklik və ya /sayt-nece-yaradilir (12-21-dən sonra; "sayt yaratmaq" 100 göstərilmə, AI qurucuları FAQ). /bloq/bloq-nedir indeksasiyasını izlə. 12-28 /sayt-hazirlanmasi müqayisəsi (test 01-04), 01-02 /sayt-sifarisi, 01-05 /onlayn-magaza, 01-06 /ru, 01-07 /seo-xidmeti, 01-08 /korporativ-sayt, 01-10 /mobil-tetbiq.
+
 ## 2026-12-27
 **Sıra** (Search Console, son gün 2026-12-26): 7g 6 klik (əvvəl 4), 389 göstərilmə (365), orta mövqe 11.6 (11.2) ↓.
 - sayt sifarişi 5.5 (7g orta 8.6, 19 göstərilmə; 28g 8.2) — ən yaxşı səhifə yenə /korporativ-sayt (kannibalizasiya: 28g-də əsas /sayt-sifarisi, 3 səhifə). sayt sifarisi 8.0 (7g 7.8).
