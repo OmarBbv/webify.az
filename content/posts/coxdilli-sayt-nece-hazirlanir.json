@@ -2,8 +2,8 @@
   "slug": "coxdilli-sayt-nece-hazirlanir",
   "title": "Çoxdilli sayt necə hazırlanır: Azərbaycan, rus və ingilis dilində",
   "h1": "<span>Çoxdilli</span> sayt necə hazırlanır?",
-  "metaTitle": "Çoxdilli və İki Dilli Sayt Necə Hazırlanır? | Webify",
-  "description": "İki dilli (az/ru) və ya çoxdilli sayt hazırlanması: neçə dil lazımdır, URL və hreflang necə qurulur, tərcümə, SEO və ən çox edilən səhvlər.",
+  "metaTitle": "İki Dilli və Çoxdilli Sayt: Qaydalar və Qiymət | Webify",
+  "description": "İki dilli (az/ru) və ya çoxdilli sayt necə hazırlanır: neçə dil lazımdır, hər dilə ayrı URL və hreflang, tərcümə, qiymətə təsir və ən çox edilən səhvlər.",
   "date": "2026-11-29",
   "cta": "Çoxdilli sayt planlayırsınız?",
   "sections": [
@@ -81,6 +81,14 @@
       ]
     },
     {
+      "h2": "İki dilli sayt qiymətə necə təsir edir?",
+      "paras": [
+        "İki dilli sayt tək dilli saytdan baha başa gəlir, çünki iş menyuya ikinci dil düyməsi əlavə etməklə bitmir. Hər əlavə dil həm tərcümə, həm də həmin dildə ayrıca SEO işi deməkdir: səhifə başlıqları, təsvirlər, şəkillərin alt mətnləri və açar sözlər hər dil üçün ayrıca hazırlanır.",
+        "Büdcəni əsasən üç şey müəyyən edir: neçə dil olacaq, hər dildə neçə səhifə açılacaq və mətnləri kim yazacaq — sizin komanda, yoxsa peşəkar tərcüməçi. Ümumi qiymət amillərini <a href=\"/sayt-qiymetleri\">sayt qiymətləri</a> səhifəsində, büdcənin necə hesablandığını isə <a href=\"/bloq/sayt-yaratmaq-neceye-basa-gelir\">sayt yaratmaq neçəyə başa gəlir</a> yazısında ayrıca izah etmişik.",
+        "Biz Azərbaycan, rus və ingilis dillərində versiyalar hazırlayırıq: hər dil ayrıca ünvanda olur və Google-a hreflang ilə bildirilir. Dəqiq təklif üçün sorğu göndərəndə neçə dil və hansı səhifələr lazım olduğunu yazmağınız kifayətdir."
+      ]
+    },
+    {
       "h2": "Başlamaq üçün qısa plan",
       "paras": [
         "Əvvəlcə hədəf auditoriyanı və dilləri müəyyən edin, sonra səhifə strukturunu hər dil üçün eyni qurun. Daha sonra mətnləri yerli oxucuya uyğun yazdırın, hreflang və sitemap-ı düzgün qurun və yayımdan sonra Google Search Console-da hər dilin göstəricilərini ayrıca izləyin. Çoxdilli saytda açar söz araşdırmasının necə aparıldığını <a href=\"/seo-xidmeti\">SEO xidməti</a> səhifəsində izah etmişik.",
@@ -110,5 +118,5 @@
     "url": "/sayt-hazirlanmasi",
     "text": "Sayt hazırlanması xidmətimiz"
   },
-  "updated": "2026-12-16"
+  "updated": "2026-12-31"
 }
