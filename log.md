@@ -2,6 +2,22 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2026-12-31
+**Sıra** (Search Console, son gün 2026-12-30): 7g 4 klik (əvvəl 5), 384 göstərilmə (361), orta mövqe 11.8 (10.4) ↓.
+- sayt sifarişi 9.0 (7g əvvəl 10.0; 7g 7.8, 31 göstərilmə) — ən yaxşı səhifə yenə /korporativ-sayt (28g-də 3 səhifə). sayt sifarisi 7g 7.3.
+- sayt yaratmaq o gün yox (7g 11.1, 16 göstərilmə; 28g 98 / 10.6, 2 səhifə — kannibalizasiya davam edir).
+- sayt hazırlanması 7g 23.8 (28g 27.4), sayt hazirlanmasi 7g 29.0 — /sayt-hazirlanmasi dondurma testi, toxunulmadı.
+- seo xidməti 28.0 (7g əvvəl 35.0; 7g 28.7, 20 göstərilmə; 28g 22.8). onlayn mağaza hazırlanması 7g 19.0 (28g 13.8).
+- RU: создание сайтов баку 7g 5.7, разработка сайтов баку 6.0, заказать сайт баку 5.0.
+- 28g səhifələr: /sayt-hazirlanmasi 115 (21.6, 3 klik), /sayt-sifarisi 85 (10.4, 0 klik), /sayt-nece-yaradilir 75 (10.9), /bloq/coxdilli-sayt 63 (8.7, 0 klik), /korporativ-sayt 53 (8.1), /ru 52 (8.0), /seo-xidmeti 44 (22.5), /onlayn-magaza 34 (21.7), /bloq/saytin-yenilenmesi 34 (14.1), /bloq/sayt-yaratmaq-neceye-basa-gelir 30 (12.3).
+**Edildi:**
+- 3b seçimi (cümə axşamı): son 7 gündə işlənməyən, mövqeyi 8-dən pis yeganə namizəd /seo-xidmeti (44 / 22.5; son dəyişiklik 12-24) — toxunulmadı: 12-03-dən bəri 4 həftəlik genişləndirmə (16 FAQ, 71 daxili link eyni "SEO xidməti" anchor-u ilə), mövqe 7.5-dən 22–35-ə düşüb; "2 həftədə bir" sualı 01-04 test nəticəsinə qədər açıqdır. Əvəzində 3b-nin CTR bəndi.
+- 9c9c48b: /bloq/coxdilli-sayt-nece-hazirlanir — 28g 63 göstərilmə, 8.7, 0 klik. Sorğular kommersiyadır: "çoxdilli sayt hazırlanması" 35 / 9.5, "iki dilli sayt hazırlanması" 28 / 7.6 (həmçinin /korporativ-sayt 18). Yeni bölmə "İki dilli sayt qiymətə necə təsir edir?" (faktlar /sayt-qiymetleri və /korporativ-sayt FAQ-dan: hər əlavə dil = tərcümə + ayrıca SEO; az/ru/en versiyalar, ayrı ünvan, hreflang); yeni linklər → /sayt-qiymetleri, /bloq/sayt-yaratmaq-neceye-basa-gelir. metaTitle 52 → 55 ("İki Dilli və Çoxdilli Sayt: Qaydalar və Qiymət | Webify"; /sayt-hazirlanmasi testinə toxunmamaq üçün "sayt hazırlanması" ifadəsi title-a qoyulmadı), description 153. build və seo-check: 0 xəta, 1 xəbərdarlıq (404.html).
+- Audit: 54 səhifə, 0 xəta. Canlı: /, /sayt-hazirlanmasi, /seo-xidmeti, /bloq/coxdilli-sayt, /ru, robots.txt, sitemap.xml — 200; webify.az → www 308.
+**Rəqiblər:** "iki dilli sayt hazırlanması Bakı": yerli agentlik səhifəsi yoxdur — lalafo elanları, LinkedIn, akademik PDF-lər; bu sorğuda bizim yazı üçün boşluq var. "seo xidməti Bakı": TechBehemoths, workspace.ru, Clutch, Sortlist kataloqları, Elseo (LinkedIn), lalafo — dəyişməyib. "sayt yaratmaq Azərbaycan": Taplink AI qurucusu, hostragons bloqu ("veb saytın yaradılması dəyəri"), lalafo, WordPress az.
+**Sahibin qərarı lazımdır:** Clutch/GoodFirms/TechBehemoths/Sortlist kataloq profilləri — açıq qalır. /seo-xidmeti üçün "2 həftədə bir" qaydası — 01-04 test nəticəsindən sonra.
+**Növbəti addım:** Cümə (3a, AZ): yeni informativ tələb yoxdursa 3b (/seo-xidmeti yalnız 01-04-dən sonra). 01-02 /sayt-sifarisi, 01-04 test nəticəsi + /sayt-nece-yaradilir, 01-05 /onlayn-magaza, 01-06 /ru, 01-07 /seo-xidmeti, 01-08 /korporativ-sayt, 01-12 /sayt-nece-yaradilir, 01-13 /ru/internet-magazin, 01-14 /bloq/coxdilli-sayt CTR müqayisəsi.
+
 ## 2026-12-30
 **Sıra** (Search Console, son gün 2026-12-29): 7g 4 klik (əvvəl 5), 381 göstərilmə (382), orta mövqe 11.0 (10.5) ↓.
 - ↑ sayt sifarişi 6.0 (7g əvvəl 8.4; 7g 7.9, 28 göstərilmə) — bu gün ən yaxşı səhifə yenə /korporativ-sayt (28g-də 3 səhifə: /sayt-sifarisi, /korporativ-sayt, /ru). sayt sifarisi 7g 7.4.
