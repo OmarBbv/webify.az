@@ -5,6 +5,7 @@
   "metaTitle": "Saytın Yenilənməsi: Nə Vaxt Redizayn Lazımdır? | Webify",
   "description": "Saytın yenilənməsi nə vaxt vacibdir? Redizayn zamanı Google mövqelərini necə qorumaq və köhnə ünvanları düzgün yönləndirmək barədə bələdçi.",
   "date": "2026-09-08",
+  "updated": "2027-01-01",
   "cta": "Saytınızı yeniləmək istəyirsiniz?",
   "sections": [
     {
@@ -25,10 +26,31 @@
       ]
     },
     {
+      "h2": "Saytın yenilənməsi hansı formada olur?",
+      "paras": [
+        "“Saytın yenilənməsi” deyəndə hər kəs fərqli şey nəzərdə tutur. Birinə yeni qiymət cədvəli lazımdır, digərinə köhnəlmiş idarəetmə sistemini dəyişmək, üçüncüsünə isə tam yeni dizayn. İşin həcmi, müddəti və riski bu seçimdən asılıdır, ona görə əvvəlcə hansı yeniləmənin lazım olduğunu müəyyən edin."
+      ],
+      "list": [
+        "<strong>Məzmunun yenilənməsi.</strong> Xidmətlər, qiymətlər, əlaqə məlumatları, şəkillər və mətnlər. Dizayna və ünvanlara toxunulmur, risk ən azdır. Mətnləri necə yeniləmək barədə: <a href=\"/bloq/sayt-ucun-metn-nece-yazilir\">sayt üçün mətn necə yazılır</a>.",
+        "<strong>Texniki yenilənmə.</strong> İdarəetmə sistemi, plaginlər, server proqramları, SSL sertifikatı və sürət. Ziyarətçi fərqi görməyə bilər, amma təhlükəsizlik və sabitlik buna bağlıdır. Bu iş adətən <a href=\"/bloq/saytin-texniki-desteyi\">saytın texniki dəstəyi</a> çərçivəsində görülür.",
+        "<strong>Dizaynın qismən yenilənməsi.</strong> Ana səhifə, menyu, rənglər, mobil görünüş və ya müraciət forması yenidən qurulur, qalan səhifələr və ünvanlar olduğu kimi qalır.",
+        "<strong>Tam redizayn.</strong> Struktur, dizayn və çox vaxt texniki baza birlikdə dəyişir. Ən çox fayda verə bilən, amma SEO baxımından ən riskli yoldur — aşağıdakı qaydalar əsasən bu hal üçündür."
+      ]
+    },
+    {
       "h2": "Əvvəlcə ölçün, sonra dəyişin",
       "paras": [
         "Redizayna başlamazdan əvvəl mövcud vəziyyəti yazın: hansı səhifələr ən çox ziyarət alır, hansı sorğulardan trafik gəlir, müraciətlər haradan gəlir.",
         "Bu məlumat olmasa, yeni saytın daha yaxşı və ya pis olduğunu müqayisə edə bilməzsiniz. Çox vaxt ən çox trafik gətirən səhifə redizayn zamanı təsadüfən silinir."
+      ]
+    },
+    {
+      "h2": "Yeniləməyə başlamazdan əvvəl",
+      "list": [
+        "Saytın tam yedəyini (fayllar və verilənlər bazası) alın və bərpa oluna bildiyini yoxlayın. Nə üçün vacib olduğunu <a href=\"/bloq/sayt-yedekleme-nedir\">yedəkləmə nədir</a> yazısında izah etmişik.",
+        "Domen, hostinq və idarəetmə panelinə girişlərin sizdə olduğuna əmin olun. Giriş köhnə icraçıdadırsa, işə başlamazdan əvvəl təhvil alın.",
+        "Dəyişiklikləri canlı saytda deyil, ayrıca test nüsxəsində edin və yalnız yoxlanandan sonra yayıma verin.",
+        "Hansı səhifələrin trafik və müraciət gətirdiyini qeyd edin ki, yeniləmədən sonra müqayisə edə biləsiniz."
       ]
     },
     {
@@ -69,6 +91,14 @@
     {
       "q": "Köhnə məzmunu saxlamaq lazımdırmı?",
       "a": "Trafik gətirən səhifələri mütləq. Onları yenidən yazmaq olar, amma mövzunu və ünvanı saxlamaq daha təhlükəsizdir."
+    },
+    {
+      "q": "Köhnə saytı yeniləmək, yoxsa yenisini sifariş etmək?",
+      "a": "Sayt sürətlidir, telefonda yaxşı işləyir və məzmunu özünüz dəyişə bilirsinizsə, məzmun və dizaynı yeniləmək kifayətdir. İdarəetmə sistemi köhnəlibsə, yeni bölmə əlavə etmək mümkün deyilsə və ya sayt mobil üçün qurulmayıbsa, çox vaxt yeni sayt daha sərfəli olur. Bu halda <a href=\"/sayt-sifarisi\">sayt sifarişi</a> səhifəsində prosesin necə getdiyini, <a href=\"/korporativ-sayt\">korporativ sayt</a> səhifəsində isə şirkət saytına nələrin daxil olduğunu görə bilərsiniz. Köhnə ünvanların yönləndirilməsi hər iki halda vacibdir."
+    },
+    {
+      "q": "Saytın yenilənməsi nə qədər tez-tez lazımdır?",
+      "a": "Bunun üçün hamıya uyğun müddət yoxdur. Texniki yeniləmələr (idarəetmə sistemi, plaginlər, SSL) davamlı izlənməlidir, məzmun isə biznesdə hər dəyişiklikdən sonra — yeni xidmət, qiymət və ya ünvan — yenilənməlidir. Tam redizayn yuxarıdakı əlamətlər görünəndə, yəni sayt artıq biznesin ehtiyacına cavab vermədikdə düşünülür."
     }
   ],
   "service": {
