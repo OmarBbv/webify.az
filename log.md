@@ -2,6 +2,23 @@
 
 Ən yeni qeyd yuxarıdadır.
 
+## 2027-01-01
+**Sıra** (Search Console, son gün 2026-12-31): 7g 3 klik (əvvəl 5), 344 göstərilmə (392) ↓, orta mövqe 11.4 (11.0) ↓.
+- sayt sifarişi o gün yox (7g əvvəl 9.5; 7g 7.7, 31 göstərilmə; 28g 75 / 9.7, 3 səhifə: /sayt-sifarisi, /korporativ-sayt, /ru). sayt sifarisi 7g 7.3.
+- sayt yaratmaq o gün yox (7g 11.0, 11 göstərilmə; 28g 88 / 10.7, 2 səhifə — kannibalizasiya davam edir).
+- sayt hazırlanması 7g 22.0 (28g 26.0), sayt hazirlanmasi 7g 24.3; ↑ saytların hazırlanması 16.0 (28g 26.9) — /sayt-hazirlanmasi dondurma testi, toxunulmadı.
+- ↑ seo xidməti 23.0 (7g əvvəl 30.4; 7g 27.2, 17 göstərilmə). onlayn mağaza hazırlanması 7g 20.0.
+- ↑ RU: создание сайтов баку 2.0 (7g əvvəl 5.0; 7g 4.7).
+- 28g səhifələr: /sayt-hazirlanmasi 117 (21.3, 3 klik), /sayt-sifarisi 85 (10.4, 0 klik), /bloq/coxdilli-sayt 66 (8.6), /sayt-nece-yaradilir 65 (11.2), /korporativ-sayt 54 (8.1), /ru 51 (8.0), /seo-xidmeti 40 (25.6), /onlayn-magaza 34 (21.7), /bloq/saytin-yenilenmesi-redizayn 32 (14.2), /bloq/sayt-yaratmaq-neceye-basa-gelir 30 (12.3), /mobil-tetbiq 15 (17.3), /sayt-qiymetleri 9 (7.2).
+**Edildi:**
+- Cümə (3a), amma yeni yazı yazılmadı: bütün dövrdə uyğun səhifəsi olmayan informativ sorğu tapılmadı (ssl 6 → /bloq/saytin-tehlukesizliyi, domen almaq → /bloq/domen-ve-hostinq-nedir, yedekleme → /bloq/sayt-yedekleme-nedir, landing page nədir → /bloq/landing-page-nedir; "instagram səhifə satışı" hesab alqı-satqısı niyyətidir, bizim mövzu deyil). → 3b.
+- 3b seçimi: son 7 gündə işlənməyən, mövqeyi 8-dən pis xidmət səhifəsi yoxdur (/korporativ-sayt 12-25, /sayt-sifarisi 12-26, /mobil-tetbiq 12-27, /sayt-nece-yaradilir 12-29, /onlayn-magaza 12-30; /sayt-hazirlanmasi və /seo-xidmeti 01-04-ə qədər gözləyir; /sayt-qiymetleri 7.2). CTR namizədləri: /bloq/google-business-profile (naviqasiya sorğuları), /bloq/sayt-yedekleme-nedir (12-27-də dəyişib), /bloq/instagramdan-sayta-kecid (sorğular uyğun deyil) — toxunulmadı.
+- a6df396: /bloq/saytin-yenilenmesi-redizayn gücləndirildi. Hədəf: "saytın yenilənməsi" (28g 31 göstərilmə, 14.5, 0 klik; bütün dövr 53) — problem title deyil mövqedir, yazı qısa idi (~350 söz, 3 FAQ) və yalnız redizayndan danışırdı, sorğu isə daha genişdir. Yeni bölmələr: "Saytın yenilənməsi hansı formada olur?" (məzmun / texniki / qismən dizayn / tam redizayn; /bloq/sayt-ucun-metn-nece-yazilir, /bloq/saytin-texniki-desteyi linkləri), "Yeniləməyə başlamazdan əvvəl" (yedək, girişlər, test nüsxəsi, ölçmə; /bloq/sayt-yedekleme-nedir linki). 2 yeni FAQ (JSON-LD ilə, 5 FAQ): "Köhnə saytı yeniləmək, yoxsa yenisini sifariş etmək?" (/sayt-sifarisi, /korporativ-sayt linkləri), "Saytın yenilənməsi nə qədər tez-tez lazımdır?". Title/description dəyişmədi, /sayt-hazirlanmasi-yə yeni link əlavə edilmədi (test). Yeni fakt/rəqəm yoxdur. updated 2027-01-01. build və seo-check: 0 xəta, 1 xəbərdarlıq (404.html). Canlıda 200, yeni bölmə görünür. Müqayisə: 01-15.
+- Audit: 54 səhifə, 0 xəta. Canlı: /, /sayt-hazirlanmasi, /bloq/saytin-yenilenmesi-redizayn, robots.txt, sitemap.xml — 200.
+**Rəqiblər:** "saytın yenilənməsi redizayn Bakı": yerli agentlik bələdçisi yoxdur — lalafo elanları ("mövcud saytların yenilənməsi və optimallaşdırılması"), LinkedIn yazısı (idarə olunan saytlarda səhvlər: şəkil ölçüsü, yüklənmiş menyu, 2FA yoxluğu, köhnə sistem), SaytPro (GoodFirms, Clutch), rus bələdçiləri (kokoc, sales-generator) — bizim yazı üçün boşluq var. "sayt sifarişi Bakı": SaytPro (Clutch, Manifest, TechBehemoths), workspace.ru, lalafo (Markup Agency), LinkedIn profilləri, My Digital Home (Sortlist) — dəyişməyib.
+**Sahibin qərarı lazımdır:** Clutch/GoodFirms/TechBehemoths/Sortlist kataloq profilləri — açıq qalır. /seo-xidmeti üçün "2 həftədə bir" qaydası — 01-04 test nəticəsindən sonra.
+**Növbəti addım:** Şənbə (3b): son 7 gündə işlənməyən namizəd yenə yoxdur (/korporativ-sayt 01-01-də 7 gün dolur, 8.1 — ən yaxın namizəd). 01-02 /sayt-sifarisi müqayisəsi, 01-04 test nəticəsi + /sayt-nece-yaradilir, 01-05 /onlayn-magaza, 01-06 /ru, 01-07 /seo-xidmeti, 01-08 /korporativ-sayt, 01-12 /sayt-nece-yaradilir, 01-13 /ru/internet-magazin, 01-14 /bloq/coxdilli-sayt CTR, 01-15 /bloq/saytin-yenilenmesi-redizayn.
+
 ## 2026-12-31
 **Sıra** (Search Console, son gün 2026-12-30): 7g 4 klik (əvvəl 5), 384 göstərilmə (361), orta mövqe 11.8 (10.4) ↓.
 - sayt sifarişi 9.0 (7g əvvəl 10.0; 7g 7.8, 31 göstərilmə) — ən yaxşı səhifə yenə /korporativ-sayt (28g-də 3 səhifə). sayt sifarisi 7g 7.3.
