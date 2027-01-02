@@ -2,9 +2,10 @@
   "slug": "sayt-yaratmaq-neceye-basa-gelir",
   "title": "Sayt yaratmaq neçəyə başa gəlir?",
   "h1": "Sayt yaratmaq <span>neçəyə</span> başa gəlir?",
-  "metaTitle": "Sayt Yaratmaq Neçəyə Başa Gəlir? | Webify",
-  "description": "Saytın qiyməti nədən asılıdır: səhifə sayı, dizayn, funksiyalar, domen və hostinq. Qiymət təklifini oxumağı və gizli xərcləri görməyi izah edirik.",
+  "metaTitle": "Sayt Yaratmaq Neçəyə Başa Gəlir? Qiymət 500 ₼-dan | Webify",
+  "description": "Sayt yaratmaq neçəyə başa gəlir: landing page 500–900 ₼, korporativ sayt 1.000–2.000 ₼, onlayn mağaza 1.000–2.500 ₼. Qiymət nədən asılıdır, gizli xərclər.",
   "date": "2026-09-22",
+  "updated": "2027-01-02",
   "cta": "Layihəniz üçün dəqiq qiymət istəyirsiniz?",
   "sections": [
     {
@@ -24,6 +25,18 @@
         "<strong>Dil sayı.</strong> Hər əlavə dil həm tərcümə, həm də əlavə SEO işi deməkdir.",
         "<strong>Mətn və şəkillər.</strong> Onları siz verirsinizsə, ucuz olur. Peşəkar mətn və çəkiliş ayrıca xərcdir.",
         "<strong>İdarəetmə paneli.</strong> Məzmunu özünüz dəyişmək istəyirsinizsə, arxa tərəfdə ayrıca sistem qurulmalıdır."
+      ]
+    },
+    {
+      "h2": "Qiymət aralıqları: hansı sayt neçəyə başa gəlir?",
+      "paras": [
+        "Amilləri bilmək faydalıdır, amma ilk növbədə hamı rəqəm görmək istəyir. Bizim layihələrimizdə saytın növünə görə qiymət aralıqları aşağıdakı kimidir. Aralığın hansı nöqtəsinə düşəcəyiniz yuxarıdakı amillərdən asılıdır: səhifələrin sayı, dizayn, funksiyalar və dil versiyaları.",
+        "Aşağıdakı rəqəmlərə domen və hostinq daxil deyil: onlar davamlı xərclərdir və təklifdə ayrıca sətirlə göstərilir. Bütün növlərin müqayisəsi və qiymətə nələrin daxil olduğu <a href=\"/sayt-qiymetleri\">sayt qiymətləri</a> səhifəsindədir. Layihənizin dəqiq məbləğini isə pulsuz konsultasiyadan sonra, səhifələrin və funksiyaların siyahısı ilə birlikdə yazılı təklif kimi göndəririk."
+      ],
+      "list": [
+        "<strong>Landing page: 500–900 ₼, 5–7 gün.</strong> Bir məhsul, xidmət və ya reklam kampaniyası üçün tək səhifə. Nə vaxt kifayət etdiyini <a href=\"/bloq/landing-page-nedir\">landing page nədir</a> yazısında izah etmişik.",
+        "<strong>Korporativ sayt: 1.000–2.000 ₼, 10–20 gün.</strong> Şirkətlər və xidmət biznesləri üçün xidmət, haqqımızda və əlaqə səhifələri olan sayt. Ətraflı <a href=\"/korporativ-sayt\">korporativ sayt</a> səhifəsindədir.",
+        "<strong>Onlayn mağaza: 1.000–2.500 ₼, 2–4 həftə.</strong> Məhsul kataloqu, səbət və ödənişlə satış saytı."
       ]
     },
     {
@@ -68,7 +81,7 @@
     },
     {
       "q": "Domen və hostinq qiymətə daxildir?",
-      "a": "Bu, təklifdən asılıdır və mütləq əvvəlcədən dəqiqləşdirilməlidir. Domen hər halda sizin adınıza qeydiyyatdan keçirilməlidir."
+      "a": "Bizim təkliflərdə domen və hostinq davamlı xərc kimi ayrıca sətirlə göstərilir. Başqa təklifləri müqayisə edərkən bunu əvvəlcədən dəqiqləşdirin. Domen hər halda sizin adınıza qeydiyyatdan keçirilməlidir."
     }
   ],
   "serviceHtml": "<a href=\"/sayt-qiymetleri\">Sayt hazırlanması qiymətləri</a> · <a href=\"/sayt-hazirlanmasi\">Sayt hazırlanması</a> · <a href=\"/sayt-sifarisi\">Sayt sifarişi</a>"
